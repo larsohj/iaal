@@ -46,3 +46,18 @@ def test_borgund_shared_ticket_preserves_other_showings():
     assert merged["url"] == BORGUND_TICKET
     assert merged["location_name"] == "Borgund Dyreklubb"
     assert later == other
+
+
+def test_terminalen_shared_ticket_preserves_other_performances():
+    from backend.deduplicate import ZUGLY_TICKET, deduplicate_events
+
+    ticket = dict(source="tikkio", source_id="tikkio-1e75d740dadf41bd664c56ec5448fa41",
+                  title="Zugly // Terminalen", start_at="2026-11-28T19:00:00",
+                  end_at="2026-11-28T23:00:00", location_name="Terminalen")
+    calendar = dict(ticket, source="bypatrioten", source_id="bypatrioten-34811-2026-11-28",
+                    title="Zugly – Support: Daufødt", end_at="2026-11-28T21:00:00")
+    later = dict(calendar, start_at="2026-11-28T20:00:00")
+    merged, separate = deduplicate_events([calendar, ticket, later], [])
+    assert (merged["url"], merged["location_name"], merged["end_at"]) == (
+        ZUGLY_TICKET, "Terminalen Byscene", ticket["end_at"])
+    assert separate == later

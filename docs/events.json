@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T20:54:08.330Z",
-  "total": 1391,
+  "generated_at": "2026-11-28T21:16:35.431Z",
+  "total": 1390,
   "failed_sources": [],
   "events": [
     {
@@ -21157,7 +21157,7 @@
       "end_at": "2026-11-28T23:00:00",
       "is_free": false,
       "price_text": "NOK 425.00",
-      "location_name": "Terminalen",
+      "location_name": "Terminalen Byscene",
       "city": "Ålesund",
       "latitude": 62.4702872,
       "longitude": 6.1533313,
@@ -23478,19 +23478,6 @@
       "location_name": "Thon Hotel Ålesund",
       "city": "Ålesund",
       "url": "https://bypatrioten.com/event/julebord-med-buffet-pa-thon-hotel-alesund/?occurrence=2026-11-28&time=1795888800",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-34811-2026-11-28",
-      "title": "The Good The Bad and The Zugly – Support: Daufødt",
-      "start_at": "2026-11-28T19:00:00",
-      "end_at": "2026-11-28T21:00:00",
-      "location_name": "Terminalen Byscene",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/the-good-the-bad-and-the-zugly/?occurrence=2026-11-28",
       "tags": [],
       "age_groups": [],
       "is_recurring": false

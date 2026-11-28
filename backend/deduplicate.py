@@ -21,8 +21,16 @@ BORGUND_LISTINGS = {
 }
 
 
-def _borgund_listing(event: dict) -> bool:
-    return (event.get("source"), event.get("source_id")) in BORGUND_LISTINGS
+ZUGLY_TICKET = "https://tikkio.com/events/63692-the-good-the-bad-and-the-zugly-terminalen"
+VERIFIED_SHOWS = {
+    **{key: (BORGUND_TICKET, "Borgund Dyreklubb") for key in BORGUND_LISTINGS},
+    ("tikkio", "tikkio-1e75d740dadf41bd664c56ec5448fa41"): (ZUGLY_TICKET, "Terminalen Byscene"),
+    ("bypatrioten", "bypatrioten-34811-2026-11-28"): (ZUGLY_TICKET, "Terminalen Byscene"),
+}
+
+
+def _verified_show(event: dict):
+    return VERIFIED_SHOWS.get((event.get("source"), event.get("source_id")))
 
 
 PARKEN_ROOMS = {"hovedscene", "foajeen", "hovedsal scenehus"}
@@ -97,9 +105,11 @@ def _merge(events: list[dict], failed_sources: set[str]) -> dict:
         values = list(dict.fromkeys(value for event in ranked for value in event.get(field) or []))
         if values:
             primary[field] = values
-    if all(_borgund_listing(event) for event in ranked):
-        primary["url"] = BORGUND_TICKET
-        primary["location_name"] = "Borgund Dyreklubb"
+    show = _verified_show(primary)
+    if show and all(_verified_show(event) == show for event in ranked):
+        primary["url"], primary["location_name"] = show
+        if show[0] == ZUGLY_TICKET:
+            primary["end_at"] = next(event.get("end_at") for event in ranked if event["source"] == "tikkio")
     return primary
 
 
@@ -114,9 +124,9 @@ def deduplicate_events(events: list[dict], failed_sources: list[str]) -> list[di
         if event["source"] == "bypatrioten":
             title = title.removesuffix(f" {year}")
         place = (*_venue(event), _words(event.get("city")))
-        if _borgund_listing(event):
-            title = BORGUND_TICKET
-            place = ("borgund dyreklubb", "", place[2])
+        if show := _verified_show(event):
+            title, venue = show
+            place = (_words(venue), "", place[2])
         groups[title, instant].append((index, place))
 
     merged = {}
