@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T19:48:35.472585+00:00",
-  "total": 1393,
+  "generated_at": "2026-11-28T20:54:08.330Z",
+  "total": 1391,
   "failed_sources": [],
   "events": [
     {
@@ -126,12 +126,12 @@
       "start_at": "2026-11-29T12:00:00",
       "end_at": "2026-11-29T14:00:00",
       "is_free": false,
-      "location_name": "Ålesund",
+      "location_name": "Borgund Dyreklubb",
       "address": "Borgundgavlen 27",
       "city": "Ålesund",
       "organizer": "Borgund Dyreklubb",
       "image_url": "https://ucarecdn.com/15cb66ee-8e1b-4d32-b24c-d6ae3a19136a/-/crop/1020x278/69,503/-/preview/",
-      "url": "https://alesund.friskus.com/events/f0afdcd0-70e8-4f1d-a88b-076ca9b6977f",
+      "url": "https://tikkio.com/events/67286-jul-pa-garden-med-nissebesok-sondag-291126",
       "tags": [],
       "age_groups": [
         "children",
@@ -140,7 +140,8 @@
         "senior",
         "pensioner"
       ],
-      "is_recurring": false
+      "is_recurring": false,
+      "description": "<p>Velkommen til årets jul på gården med aktiviteter for store og små: Åpen stall med juleverksted, nissebesøk, julequiz, tegnekonkurranse, hils på dyra, prøv deg på forskjellige gårdsaktiviteter på ridebane, vinn flotte premier mm. Bål, gløgg, pepperkake, åpen kiosk og skikkelig julestemning for store og små.</p><p>kl. 12.15 Fôring av griser Rampen og Nøffe</p><p>kl. 12.30 Ponnikos med våre hester/ponnier</p><p>kl. 13.15 Nissebesøk</p><p>Begrenset antall plasser pga nissebesøk, kun forhåndsbestilte billetter.</p><p>Pris familienbillett (2+3): 250 kr*</p><p>Pris enkeltbillett: 80 kr*</p><p>Pris familienbillett med årskort (må vises fram): 100 kr*</p><p>Pris enkeltbillett med årskort (må vises fram): 30 kr*</p><p>Barn under 2 år: gratis</p><p>* pluss tikkiogebyr</p><p>Prisen inkluderer inngang og alle aktiviteter, men ikke mat og drikke eller varer som BDFO selges.</p><p>Vi har dessverre ikke mulighet til å refundere billetter, bytte billetter eller endre på tidspunkt. Vi gjør oppmerksom på at all deltakelse skjer på eget ansvar og egen risiko. Borgund Dyreklubb frasier seg alt ansvar for skader på deltakere og deres utstyr/klær.</p>"
     },
     {
       "source": "friskus",
@@ -22085,25 +22086,6 @@
     },
     {
       "source": "tikkio",
-      "source_id": "tikkio-0f60892e93f5d1a0479222a41a7faf84",
-      "title": "Jul på gården med nissebesøk, søndag 29.11.26, Borgund Dyreklubb ",
-      "description": "<p>Velkommen til årets jul på gården med aktiviteter for store og små: Åpen stall med juleverksted, nissebesøk, julequiz, tegnekonkurranse, hils på dyra, prøv deg på forskjellige gårdsaktiviteter på ridebane, vinn flotte premier mm. Bål, gløgg, pepperkake, åpen kiosk og skikkelig julestemning for store og små.</p><p>kl. 12.15 Fôring av griser Rampen og Nøffe</p><p>kl. 12.30 Ponnikos med våre hester/ponnier</p><p>kl. 13.15 Nissebesøk</p><p>Begrenset antall plasser pga nissebesøk, kun forhåndsbestilte billetter.</p><p>Pris familienbillett (2+3): 250 kr*</p><p>Pris enkeltbillett: 80 kr*</p><p>Pris familienbillett med årskort (må vises fram): 100 kr*</p><p>Pris enkeltbillett med årskort (må vises fram): 30 kr*</p><p>Barn under 2 år: gratis</p><p>* pluss tikkiogebyr</p><p>Prisen inkluderer inngang og alle aktiviteter, men ikke mat og drikke eller varer som BDFO selges.</p><p>Vi har dessverre ikke mulighet til å refundere billetter, bytte billetter eller endre på tidspunkt. Vi gjør oppmerksom på at all deltakelse skjer på eget ansvar og egen risiko. Borgund Dyreklubb frasier seg alt ansvar for skader på deltakere og deres utstyr/klær.</p>",
-      "start_at": "2026-11-29T12:00:00",
-      "end_at": "2026-11-29T14:00:00",
-      "is_free": true,
-      "location_name": "Borgund Dyreklubb ",
-      "city": "Ålesund",
-      "latitude": 62.4655268,
-      "longitude": 6.2354144,
-      "organizer": "Borgund Dyreklubb",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_4637b5813be248f3bd66c370481d4a79.jpeg?class=w768",
-      "url": "https://tikkio.com/events/67286-jul-pa-garden-med-nissebesok-sondag-291126",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "tikkio",
       "source_id": "tikkio-fadedb01dd164ad937e14a34f9fc2ffb",
       "title": "Årskort 01.11.26 - 31.10.27",
       "description": "<p>Borgund Dyreklubb er en kommunal aktivitets- og besøksgård i Ålesund og på gården bor det hester og ponnier, griser, kaniner, marsvin,  chinchilla,  høner, kalkuner, vaktler,  fugler og katten Figaro. Dyreklubben ligger sentralt mellom Moa og Ålesund sentrum. Flotte opplevelser for små og store venter på gården - en plass for alle som elsker dyr og natur.</p><p>Kom og hils på dyrene som tasser rundt på tunet, bruk litt tid og slapp av med utsikt over fjord og fjell, ha med niste og kos deg på terrassen eller gapahuk på ridebane, fin en bok på gårdsbibliotek, eller kjøp deg en deilig is, kake og kaffe i kiosken (åpent på helg i sommersesongen/avhengig av vær).</p><p>For de minste har vi lekeområde med hytte og traktor, utebibliotek og tegnebord i ponnistallen. Vi tilbyr spennende aktiviteter og arrangement for hele familien.  Åpen gård hver dag kl. 12-18.</p><p>Med årskort har du gratis inngang hele året i åpningstider (kl. 12-18), inkl. inngang eller rabattert pris til utvalgte arrangement (årskort på tikkio må vises fram) og rabattert pris på barneridning.</p><p>Ingen refusjon eller bytting av årskort ved feilbestilling. Årskort er digitalt og QR-koden fra tikkio vises fram til vakt på gården i tilfelle billettkontroll.</p>",
@@ -23613,19 +23595,6 @@
       "location_name": "Borgund Dyreklubb",
       "city": "Ålesund",
       "url": "https://bypatrioten.com/event/apen-gard-borgund-dyreklubb-2/?occurrence=2026-11-29",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-42708-2026-11-29",
-      "title": "Jul på gården med nissebesøk, søndag 29.11.26 på Borgund Dyreklubb",
-      "start_at": "2026-11-29T12:00:00",
-      "end_at": "2026-11-29T14:00:00",
-      "location_name": "Borgund Dyreklubb",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/jul-pa-garden-med-nissebesok-sondag-29-11-26-pa-borgund-dyreklubb/?occurrence=2026-11-29",
       "tags": [],
       "age_groups": [],
       "is_recurring": false

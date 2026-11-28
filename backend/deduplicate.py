@@ -12,6 +12,19 @@ SOURCE_PRIORITY = {
         "parken", "viti", "bibliotek", "odeon", "aafk", "friskus", "ticketmaster", "tikkio", "bypatrioten",
     ))
 }
+# Alle tre kildesidene peker til samme billettarrangement hos Tikkio.
+BORGUND_TICKET = "https://tikkio.com/events/67286-jul-pa-garden-med-nissebesok-sondag-291126"
+BORGUND_LISTINGS = {
+    ("friskus", "friskus-f0afdcd0-70e8-4f1d-a88b-076ca9b6977f"),
+    ("tikkio", "tikkio-0f60892e93f5d1a0479222a41a7faf84"),
+    ("bypatrioten", "bypatrioten-42708-2026-11-29"),
+}
+
+
+def _borgund_listing(event: dict) -> bool:
+    return (event.get("source"), event.get("source_id")) in BORGUND_LISTINGS
+
+
 PARKEN_ROOMS = {"hovedscene", "foajeen", "hovedsal scenehus"}
 VENUE_ALIASES = {
     "ålesund bibliotek lokalsamlinga": "ålesund bibliotek",
@@ -84,6 +97,9 @@ def _merge(events: list[dict], failed_sources: set[str]) -> dict:
         values = list(dict.fromkeys(value for event in ranked for value in event.get(field) or []))
         if values:
             primary[field] = values
+    if all(_borgund_listing(event) for event in ranked):
+        primary["url"] = BORGUND_TICKET
+        primary["location_name"] = "Borgund Dyreklubb"
     return primary
 
 
@@ -98,6 +114,9 @@ def deduplicate_events(events: list[dict], failed_sources: list[str]) -> list[di
         if event["source"] == "bypatrioten":
             title = title.removesuffix(f" {year}")
         place = (*_venue(event), _words(event.get("city")))
+        if _borgund_listing(event):
+            title = BORGUND_TICKET
+            place = ("borgund dyreklubb", "", place[2])
         groups[title, instant].append((index, place))
 
     merged = {}

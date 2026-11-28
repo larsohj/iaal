@@ -33,3 +33,16 @@ def test_keeps_date_only_and_distinct_instants_on_daylight_saving_transition():
         {**base, "source": "friskus", "start_at": "2026-10-25"},
     ]
     assert deduplicate_events(events, []) == events
+
+
+def test_borgund_shared_ticket_preserves_other_showings():
+    from backend.deduplicate import BORGUND_LISTINGS, BORGUND_TICKET, deduplicate_events
+
+    rows = [dict(source=source, source_id=identifier, title=source, city="Ålesund",
+                 start_at="2026-11-29T12:00:00", location_name=source)
+            for source, identifier in sorted(BORGUND_LISTINGS)]
+    other = dict(rows[0], start_at="2026-11-29T15:00:00")
+    merged, later = deduplicate_events([*rows, other], [])
+    assert merged["url"] == BORGUND_TICKET
+    assert merged["location_name"] == "Borgund Dyreklubb"
+    assert later == other
