@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T21:16:35.431Z",
-  "total": 1390,
+  "generated_at": "2026-11-29T06:17:28.224533+00:00",
+  "total": 1378,
   "failed_sources": [],
   "events": [
     {
@@ -16825,69 +16825,6 @@
     },
     {
       "source": "friskus",
-      "source_id": "friskus-0deef70d-24b1-4f09-acb7-cabea6fbcb17-09fcb3e0-c1bb-408f-a420-3278e5b7700a",
-      "title": "Connect",
-      "start_at": "2026-11-28T20:30:00",
-      "end_at": "2026-11-28T23:59:00",
-      "is_free": true,
-      "location_name": "Holsvegen, 6030 Langevåg, Norge",
-      "address": "Holsvegen, 6030 Langevåg, Norge",
-      "city": "Sula",
-      "latitude": 62.4414517,
-      "longitude": 6.2303712,
-      "organizer": "Sula Frikirke",
-      "image_url": "https://ucarecdn.com/4c115c49-6349-4447-abbf-fb8c70300fd1/-/crop/2045x559/0,0/-/preview/",
-      "url": "https://alesund.friskus.com/events/0deef70d-24b1-4f09-acb7-cabea6fbcb17",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-0deef70d-24b1-4f09-acb7-cabea6fbcb17-87e845d1-8c71-455c-8527-e5c6352eba4a",
-      "title": "Connect",
-      "start_at": "2026-12-05T20:30:00",
-      "end_at": "2026-12-05T23:59:00",
-      "is_free": true,
-      "location_name": "Holsvegen, 6030 Langevåg, Norge",
-      "address": "Holsvegen, 6030 Langevåg, Norge",
-      "city": "Sula",
-      "latitude": 62.4414517,
-      "longitude": 6.2303712,
-      "organizer": "Sula Frikirke",
-      "image_url": "https://ucarecdn.com/4c115c49-6349-4447-abbf-fb8c70300fd1/-/crop/2045x559/0,0/-/preview/",
-      "url": "https://alesund.friskus.com/events/0deef70d-24b1-4f09-acb7-cabea6fbcb17",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-0deef70d-24b1-4f09-acb7-cabea6fbcb17-e41afd8b-59e3-4c6a-a3d5-a9812a66e373",
-      "title": "Connect",
-      "start_at": "2026-12-12T20:30:00",
-      "end_at": "2026-12-12T23:59:00",
-      "is_free": true,
-      "location_name": "Holsvegen, 6030 Langevåg, Norge",
-      "address": "Holsvegen, 6030 Langevåg, Norge",
-      "city": "Sula",
-      "latitude": 62.4414517,
-      "longitude": 6.2303712,
-      "organizer": "Sula Frikirke",
-      "image_url": "https://ucarecdn.com/4c115c49-6349-4447-abbf-fb8c70300fd1/-/crop/2045x559/0,0/-/preview/",
-      "url": "https://alesund.friskus.com/events/0deef70d-24b1-4f09-acb7-cabea6fbcb17",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true
-    },
-    {
-      "source": "friskus",
       "source_id": "friskus-c84bd24e-7e25-47dc-9de2-5429170a2d30",
       "title": "LysVaken gudsteneste i Indre Sula kyrkje kl. 11.00",
       "start_at": "2026-11-29T11:00:00",
@@ -18045,6 +17982,48 @@
         "pensioner"
       ],
       "is_recurring": false
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-0deef70d-24b1-4f09-acb7-cabea6fbcb17-87e845d1-8c71-455c-8527-e5c6352eba4a",
+      "title": "Connect",
+      "start_at": "2026-12-05T20:30:00",
+      "end_at": "2026-12-05T23:59:00",
+      "is_free": true,
+      "location_name": "Holsvegen, 6030 Langevåg, Norge",
+      "address": "Holsvegen, 6030 Langevåg, Norge",
+      "city": "Sula",
+      "latitude": 62.4414517,
+      "longitude": 6.2303712,
+      "organizer": "Sula Frikirke",
+      "image_url": "https://ucarecdn.com/4c115c49-6349-4447-abbf-fb8c70300fd1/-/crop/2045x559/0,0/-/preview/",
+      "url": "https://alesund.friskus.com/events/0deef70d-24b1-4f09-acb7-cabea6fbcb17",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-0deef70d-24b1-4f09-acb7-cabea6fbcb17-e41afd8b-59e3-4c6a-a3d5-a9812a66e373",
+      "title": "Connect",
+      "start_at": "2026-12-12T20:30:00",
+      "end_at": "2026-12-12T23:59:00",
+      "is_free": true,
+      "location_name": "Holsvegen, 6030 Langevåg, Norge",
+      "address": "Holsvegen, 6030 Langevåg, Norge",
+      "city": "Sula",
+      "latitude": 62.4414517,
+      "longitude": 6.2303712,
+      "organizer": "Sula Frikirke",
+      "image_url": "https://ucarecdn.com/4c115c49-6349-4447-abbf-fb8c70300fd1/-/crop/2045x559/0,0/-/preview/",
+      "url": "https://alesund.friskus.com/events/0deef70d-24b1-4f09-acb7-cabea6fbcb17",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true
     },
     {
       "source": "friskus",
@@ -20103,6 +20082,31 @@
     },
     {
       "source": "friskus",
+      "source_id": "friskus-b5cce56f-e1c6-4fa2-b24c-a6256865b323",
+      "title": "Julekonsert med Vigra og Valderøy skulekorps",
+      "start_at": "2026-12-13T17:00:00",
+      "end_at": "2026-12-13T19:00:00",
+      "is_free": false,
+      "location_name": "Valderøy kyrkje",
+      "address": "6050 Valderhaugstranda, Norge",
+      "city": "Giske",
+      "latitude": 62.50316589999999,
+      "longitude": 6.130175599999999,
+      "organizer": "Vigra og Valderøy skulekorps",
+      "image_url": "https://ucarecdn.com/9e31f508-c693-4783-bc8e-b72ee8a6310a/-/crop/1078x335/0,105/-/preview/",
+      "url": "https://alesund.friskus.com/events/b5cce56f-e1c6-4fa2-b24c-a6256865b323",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false
+    },
+    {
+      "source": "friskus",
       "source_id": "friskus-d04c8ab2-7136-40b7-8b0f-4bf2c07d790a",
       "title": "JULEKONSERT",
       "start_at": "2026-12-13T18:00:00",
@@ -20359,25 +20363,6 @@
       "organizer": "Racoon Coffee",
       "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_892d709411df13836b971eb34875bd5f.webp?class=w768",
       "url": "https://tikkio.com/events/67740-sip-and-decorate",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "tikkio",
-      "source_id": "tikkio-75b3515de3f6bf63799c4afc02cc6c3d",
-      "title": "Ekstrashow! Juleshow på Løvenvold Vol. 4 / 28.11",
-      "description": "<p><em>Billettsalget starter torsdag 30. april, klokken 12:00!</em></p><p><strong>Et drømmelag inntar Løvenvold Theater julen 2026! </strong></p><p>Når du ikke trodde juleshow kunne bli bedre, så serverer vi dere tre av Norges alle beste komikere:</p><p>Møt Ørjan Liavåg, Are Kalvø og Marit Voldsæter når de for første gang står på samme scene. Det skjer på Løvenvold Theater! I et show skrevet for oss og til vårt publikum.</p><p>Juleshow på Løvenvold Vol 4 byr på alt dette! Det blir garantert latter, følelse av høytid og morsomme overraskelser. Det blir mye jul, det blir litt alvor, det blir definitivt sang og musikk. Med en trio som behersker alt, fra revy til dans - her kan jo alt skje! Are, Ørjan og Marit har alle et stort repertoar av sketsjer, parodier og karakterer, dette blir tidenes show! Når tre av våre aller beste komikere som bare gleder seg til å dele scenen med akkurat hverandre, er kjemien til å ta og føle på.</p><p>Og som ikke tre julestjerner var nok: På piano og vokal får du Elise Nærø, en av landets aller beste stemmer, som vil løfte taket og inviterer til allsang.</p><p><strong>MARIT VOLDSÆTER</strong> fra Bergen en av landets mest populære scenekomikere, med flere gigantsuksesser både som soloartist og som en del av Kvinner på randen i et tiår. Hennes siste show «Hei, jeg heter Marit» spilte for utsolgte hus i hjembyen Bergen hele 2024. Marit har mottatt flere Komipriser og fikk Leif Juster sin ærespris i 2025. Marit har et stort og variert repertoar av sketsjer, parodier, sang og mimikk, og tar med hele bagasjen til Ålesund.</p><p><strong>ARE KALVØ</strong> er en av våre fremste komikere, og i over tretti år har han briljert enten det er med humør, som satiriker, forfatter eller programleder. Are skriver musikaler, teater og satire, og gjør standup. Hans siste suksesser «Berre bønder lengar heim» og «Hyttebok frå helvete», toppet alle salgslister. Han har fått flere priser, noen av de er fortjent. Are Kalvø er født og oppvokst på Stranda, og spilte for utsolgte hus på Løvenvold sitt aller første juleshow i 2023.</p><p><strong>ØRJAN LIAVÅG</strong> er en av våre største komikere fra Ålesund, og en levende legende som karakteren «Leif-Per» i humorduoen Hildegunn og Leif-Per. Ørjan er også en fremragende gitarist og leverer musikalske innslag som veksler mellom humor og alvor. Han har samarbeidet med alle i norsk humor-bransje, og det skjønner vi godt: Alle elsker Ørjan!</p><p>Årets musiker er <strong>Elise Nærø </strong>fra Fosnavåg. Elise Nærø er en erfaren sceneartist og pianist med en egen evne til å skape musikalsk magi.</p><p>Regi er ved <strong>Karina Aase.</strong></p>",
-      "start_at": "2026-11-28T20:00:00",
-      "end_at": "2026-11-28T23:00:00",
-      "is_free": true,
-      "location_name": "Løvenvold Theater",
-      "city": "Ålesund",
-      "latitude": 62.4730488,
-      "longitude": 6.1582367,
-      "organizer": "Løvenvold Theater",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_9b64eea784dbf1ddb99d9d51598a3361.webp?class=w768",
-      "url": "https://tikkio.com/events/62701-ekstrashow-juleshow-pa-lovenvold-vol-4-2811",
       "tags": [],
       "age_groups": [],
       "is_recurring": false
@@ -21144,26 +21129,6 @@
       "organizer": "Å studio Dans-Teater- Musikal",
       "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_cd499debdcb5f5d2be80c7cf9630e413.webp?class=w768",
       "url": "https://tikkio.com/events/66800-notteknekkeren-gr-2",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "tikkio",
-      "source_id": "tikkio-1e75d740dadf41bd664c56ec5448fa41",
-      "title": "The Good The Bad and The Zugly | Support: Daufødt // Terminalen",
-      "description": "<p>The Good The Bad and The Zugly kommer endelig tilbake til Terminalen i Ålesund 28. november! Dette blir en kveld med rask, rå og nådeløs punkrock.</p><p>The Good The Bad and The Zugly (GBZ) startet som bastardbarnet fra 90-tallets punkscene i Oslo – unge sjeler som bar faklen videre etter Turbonegro, Gluecifer og Anal Babes. De minnet oss på en tid da punkrock var et løfte om infantil nihilisme og rendyrket, ondskapsfull moro.</p><p>Nå, etter seks studioalbum og et tiår med beryktede liveopptredener, har de en gang så virile nordmennene krasjet inn i det uunngåelige vogntoget som er middelalderen. For et hvilket som helst produktivt punkband skulle man tro dette betydde den sikre død – drukning i selvmedlidenhet, bleieskift, heteronormativ mannlig usikkerhet som følge av endrede kjønnsroller, boliglån, ekteskap og fysisk forfall.</p><p>Selv om mye av dette fortsatt stemmer, virker det som om den bekmørke, satiriske humoren som alltid har preget GBZ bare får ny næring fra bitterheten som vokser i disse fem hemoroidebefengte skrottene. Låtene blir raskere, riffene grovere, vokalen mer desperat – og låttitlene, som GBZ alltid har fått ros for, er mer treffsikre og latterlige enn noensinne.</p><hr><p><strong>Support: Daufødt</strong><br><br>Daufødt har en fot solid plantet i punken, mens den foten sparker ned dører til støyrock, drone og eksperimentell musikk. Med denne kombinasjonen har Daufødt blitt beryktet som et aggressivt, kontrollert kaos på konsertscener over hele Europa.</p><p>Med en Spellemannspris under beltet for debutalbumet 1000 Island bestemte bandet seg for å gå forventningene midt imot med andrealbumet Aromaterapi som ble laget i samarbeid med støyguru Lasse Marhaug. Tredjealbumet Glitter er en ytterligere skjerping av det som etterhvert har begynt å kjennetegne Daufødts sound: hektisk og støyete punk fremført med eksplosiv intensitet.</p><p>Daufødt har de siste årene turnert over hele Europa, på alt fra små punkekjellere på steder som Köln, Tromsø og Bristol, til større scener som Roskilde Festival, Øyafestivalen og Desertfest Berlin. Gjennom sine intense og tidvis overveldende jobber Daufødt mot sitt hovedmål: publikum skal ikke føle seg trygge</p>",
-      "start_at": "2026-11-28T19:00:00",
-      "end_at": "2026-11-28T23:00:00",
-      "is_free": false,
-      "price_text": "NOK 425.00",
-      "location_name": "Terminalen Byscene",
-      "city": "Ålesund",
-      "latitude": 62.4702872,
-      "longitude": 6.1533313,
-      "organizer": "TERMINALEN BYSCENE AS",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_0ff8a80506dec31eecb7ced66d132ecb.webp?class=w768",
-      "url": "https://tikkio.com/events/63692-the-good-the-bad-and-the-zugly-terminalen",
       "tags": [],
       "age_groups": [],
       "is_recurring": false
@@ -23406,97 +23371,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-28717-2026-11-28",
-      "title": "Helgeprogram i Atlanterhavsparken – akvarium og vitensenter",
-      "start_at": "2026-11-28",
-      "location_name": "Atlanterhavsparken Akvarium og Vitensenter",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/helgeprogram-i-atlanterhavsparken-akvarium-og-vitensenter-2/?occurrence=2026-11-28",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43013-2026-11-28",
-      "title": "Valeria Duca «Home» – Kunstutstilling på Forum",
-      "start_at": "2026-11-28",
-      "location_name": "Forum Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/valeria-duca-home-kunstutstilling-pa-forum/?occurrence=2026-11-28",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-32516-2026-11-28",
-      "title": "Krystall Bar – Hotel 1904",
-      "start_at": "2026-11-28T17:00:00",
-      "end_at": "2026-11-28T23:55:00",
-      "location_name": "Hotel 1904",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/krystall-hotel-1904-358/?occurrence=2026-11-28",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-39821-2026-11-28",
-      "title": "Afterwork Christmas Edition",
-      "start_at": "2026-11-28T18:00:00",
-      "end_at": "2026-11-28T22:00:00",
-      "location_name": "Quality Hotel Waterfront",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/afterwork-christmas-edition-7/?occurrence=2026-11-28",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43555-2026-11-28",
-      "title": "Juleinspirert tapasbuffét – Hotel 1904",
-      "start_at": "2026-11-28T18:00:00",
-      "end_at": "2026-11-28T22:00:00",
-      "location_name": "Hotel 1904",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/juleinspirert-tapasbuffet-hotel-1904/?occurrence=2026-11-28",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43780-2026-11-28-1795888800",
-      "title": "Julebord med buffet på Thon Hotel Ålesund",
-      "start_at": "2026-11-28T18:00:00",
-      "end_at": "2026-11-28T21:30:00",
-      "location_name": "Thon Hotel Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/julebord-med-buffet-pa-thon-hotel-alesund/?occurrence=2026-11-28&time=1795888800",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-31337-2026-11-28-1795906800",
-      "title": "Damp Natt",
-      "start_at": "2026-11-28T23:00:00",
-      "location_name": "Dampsentralen",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/damp-natt-3/?occurrence=2026-11-28&time=1795906800",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-28717-2026-11-29",
       "title": "Helgeprogram i Atlanterhavsparken – akvarium og vitensenter",
       "start_at": "2026-11-29",
@@ -25093,59 +24967,6 @@
       "tags": [],
       "age_groups": [],
       "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-69269558-9009-46c3-9321-c3bcad6c9384",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "start_at": "2026-11-28T21:00:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
-      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
-      "tags": [
-        "isense",
-        "action",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-bcbe49ac-ff63-4996-ab1e-052340c83d51",
-      "title": "Ebenezer",
-      "start_at": "2026-11-28T21:10:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
-      "url": "https://www.odeonkino.no/film/ebenezer/",
-      "tags": [
-        "sort komedie",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-7faa7076-ee55-4b5b-adb4-455d79afa612",
-      "title": "Buddy",
-      "start_at": "2026-11-28T21:15:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/5b73ea5a313c45ad8ce0ada167af9362.jpg?w=1440&version=6D04EF442BE8FFF26CE584EBAFEFC8ED",
-      "url": "https://www.odeonkino.no/film/buddy/",
-      "tags": [
-        "luxe",
-        "sort komedie",
-        "skrekkfilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "end_at": null
     },
     {
       "source": "odeon",
