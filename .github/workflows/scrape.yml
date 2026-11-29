@@ -21,8 +21,20 @@ jobs:
       - name: Install dependencies
         run: pip install -r backend/requirements.txt
 
+      - name: Select weekly Friskus geography cache
+        id: geo
+        run: echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/cache@v4
+        continue-on-error: true
+        with:
+          path: .cache/friskus/municipalities.json
+          key: friskus-geo-v1-${{ steps.geo.outputs.week }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: friskus-geo-v1-${{ steps.geo.outputs.week }}-
+
       - name: Run scrapers
         env:
+          FRISKUS_GEO_CACHE: .cache/friskus/municipalities.json
           TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
           ODEON_PROXY_URL: ${{ secrets.ODEON_PROXY_URL }}
         run: python -m backend.generate

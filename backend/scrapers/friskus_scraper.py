@@ -1,7 +1,11 @@
+import json
+import os
 import re
 from collections import defaultdict
 from collections.abc import Iterator
 from datetime import datetime, timezone
+from pathlib import Path
+from tempfile import NamedTemporaryFile
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
@@ -238,6 +242,41 @@ def _location_quality(event: EventData) -> tuple[bool, ...]:
 class FriskusScraper(BaseScraper):
     source_name = "friskus"
 
+    def __init__(self):
+        super().__init__()
+        path = os.environ.get("FRISKUS_GEO_CACHE")
+        self.cache_path = Path(path) if path else None
+        self.lookup_results = {}
+
+    def _load_lookups(self):
+        self.lookup_results = {}
+        if self.cache_path:
+            try:
+                data = json.loads(self.cache_path.read_text())
+                if isinstance(data, dict):
+                    self.lookup_results = {
+                        key: value for key, value in data.items()
+                        if isinstance(value, str) and re.fullmatch(r"[0-9]{4}", value)
+                    }
+            except FileNotFoundError:
+                pass
+            except (OSError, ValueError) as error:
+                self.logger.warning("Kunne ikke lese geografibuffer: %s", error)
+
+    def _save_lookups(self):
+        if self.cache_path:
+            try:
+                self.cache_path.parent.mkdir(parents=True, exist_ok=True)
+                with NamedTemporaryFile(mode="w", dir=self.cache_path.parent, delete=False) as tmp:
+                    try:
+                        json.dump(self.lookup_results, tmp)
+                        tmp.close()
+                        Path(tmp.name).replace(self.cache_path)
+                    finally:
+                        Path(tmp.name).unlink(missing_ok=True)
+            except OSError as error:
+                self.logger.warning("Kunne ikke lagre geografibuffer: %s", error)
+
     def scrape(self) -> list[EventData]:
         items = {}
         for municipality_id in MUNICIPALITY_NUMBERS:
@@ -259,6 +298,7 @@ class FriskusScraper(BaseScraper):
 
         events = []
         registrations = defaultdict(list)
+        self._load_lookups()
         geocodes = {}
         for item in items.values():
             for event, registration in self._events(item, geocodes):
@@ -266,6 +306,7 @@ class FriskusScraper(BaseScraper):
                     registrations[registration].append((len(events), item.get("event_source") == "dnt"))
                 events.append(event)
 
+        self._save_lookups()
         suppressed = set()
         for entries in registrations.values():
             if len(entries) != 2:
@@ -441,10 +482,20 @@ class FriskusScraper(BaseScraper):
         if key not in geocodes:
             number = None
             if lat is not None and lng is not None:
-                number = point_municipality(self._optional_json, lat, lng)
+                lookup = json.dumps(["point", lat, lng])
+                number = self.lookup_results.get(lookup)
+                if number is None:
+                    number = point_municipality(self._optional_json, lat, lng)
+                    if number:
+                        self.lookup_results[lookup] = number
 
             if number is None and address:
-                number = address_municipality(self._optional_json, address, LOCALITY_NUMBERS.keys())
+                lookup = json.dumps(["address", address])
+                number = self.lookup_results.get(lookup)
+                if number is None:
+                    number = address_municipality(self._optional_json, address, LOCALITY_NUMBERS.keys())
+                    if number:
+                        self.lookup_results[lookup] = number
 
             if number is None and locality:
                 # DNT oppgir noen ganger bare et stedsnavn, f.eks. «Giske».

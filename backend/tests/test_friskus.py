@@ -104,7 +104,8 @@ class TestFriskusScraper:
         assert "tur" in events[0].tags
 
 
-def test_sula_library_events_use_real_address_across_municipality_searches():
+def test_sula_library_events_use_real_address_across_municipality_searches(tmp_path, monkeypatch):
+    monkeypatch.setenv("FRISKUS_GEO_CACHE", str(tmp_path / "geo.json"))
     reading = {
         "id": "af9f7a1f-c6ec-4e05-95b8-7659e3ca423b",
         "name": "Samlesing / Shared reading",
@@ -159,6 +160,14 @@ def test_sula_library_events_use_real_address_across_municipality_searches():
     assert workshop_event.address == "Fyllingvegen 11, 6030 Langevåg, Norge"
     assert workshop_event.latitude == 62.442167
     assert sum(call.args[0] == f"{API_URL}/events/{reading['id']}" for call in fetch.call_args_list) == 1
+
+    assert fetch.call_count == 8
+    next_run = FriskusScraper()
+    with patch.object(next_run, "_get", side_effect=get) as warm_fetch:
+        rows = next_run.scrape()
+    assert [row.to_dict() for row in rows] == [reading_event.to_dict(), workshop_event.to_dict()]
+    assert warm_fetch.call_count == 6
+    assert all(not call.args[0].startswith(KARTVERKET_URL) for call in warm_fetch.call_args_list)
 
 
 def test_giske_dnt_event_uses_matching_occurrence_across_municipality_searches():
