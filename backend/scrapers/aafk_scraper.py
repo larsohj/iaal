@@ -1,3 +1,4 @@
+import json
 import re
 from datetime import datetime
 
@@ -25,21 +26,28 @@ class AafkScraper(BaseScraper):
 
     def scrape(self) -> list[EventData]:
         resp = self._get(AAFK_URL)
-        html = resp.text
+        match = re.search(r'"page"\s*:\s*(?=\{)', resp.text)
+        if not match:
+            return []
+        page, _ = json.JSONDecoder().raw_decode(resp.text, match.end())
 
         events = []
         seen_ids = set()
 
         # Hero-event (øverst, annet datoformat)
-        hero = self._parse_hero(html)
+        hero = self._event(page.get("hero"), hero=True)
         if hero:
             events.append(hero)
 
         # Item-events (med location-felt)
-        for event in self._parse_items(html):
-            if event.source_id in seen_ids:
+        listings = [page.get("next"), *page.get("upcoming", []), *page.get("items", []),
+                    *page.get("highlighted", [])]
+        for listing in listings:
+            event = self._event(listing)
+            if event is None or event.source_id in seen_ids:
                 continue
             if hero and event.source_id == hero.source_id:
+                hero.url = hero.url or event.url
                 if event.start_at is None:
                     continue
                 # Kamplisten har eksplisitt årstall, toppoppslaget har bare dag og måned.
@@ -51,70 +59,26 @@ class AafkScraper(BaseScraper):
         self.logger.info(f"Hentet {len(events)} kamper fra AaFK")
         return events
 
-    def _parse_hero(self, html: str) -> EventData | None:
-        """Parse hero-event: {"id":"...","title":"...","startAt":"07 april 19:00",...}"""
-        match = re.search(
-            r'"hero":\{"id":"([^"]+)","title":"([^"]*)","startAt":"([^"]*)",'
-            r'"description":"[^"]*","minPrice":"([^"]*)",'
-            r'"image":"([^"]*)"',
-            html,
-        )
-        if not match:
+    def _event(self, row: dict | None, *, hero: bool = False) -> EventData | None:
+        if not row or not row.get("id") or not row.get("startAt"):
             return None
-
-        eid, title, start_at_raw, price, image = match.groups()
-        title = title.strip()
-        if self._should_skip(title):
+        title = (row.get("title") or "").strip()
+        if not title or self._should_skip(title):
             return None
-
-        start_at = self._parse_hero_date(start_at_raw)
-        image_url = image.replace("\\u002F", "/") if image else None
-
+        parse_date = self._parse_hero_date if hero else self._parse_item_date
         return EventData(
             source="aafk",
-            source_id=f"aafk-{eid}",
+            source_id=f"aafk-{row['id']}",
             title=title,
-            start_at=start_at,
-            location_name="Color Line Stadion",
+            start_at=parse_date(row["startAt"]),
+            location_name=row.get("location") or "Color Line Stadion",
             city="Ålesund",
-            price_text=price if price else None,
+            price_text=row.get("minPrice") or None,
             is_free=False,
-            image_url=image_url,
-            url=f"{AAFK_URL}/no/nb/e/{self._slugify(title)}",
+            image_url=row.get("image") or None,
+            url=row.get("detailsUrl") or row.get("purchaseUrl") or None,
             tags=["fotball"],
         )
-
-    def _parse_items(self, html: str) -> list[EventData]:
-        """Parse item-events med location-felt."""
-        pattern = (
-            r'"id":"([^"]+)","title":"([^"]*)","startAt":"([^"]*)",'
-            r'"minPrice":"([^"]*)","location":"([^"]*)",'
-            r'"image":"([^"]*)"'
-        )
-        events = []
-        for match in re.finditer(pattern, html):
-            eid, title, start_at_raw, price, location, image = match.groups()
-            title = title.strip()
-            if self._should_skip(title):
-                continue
-
-            start_at = self._parse_item_date(start_at_raw)
-            image_url = image.replace("\\u002F", "/") if image else None
-
-            events.append(EventData(
-                source="aafk",
-                source_id=f"aafk-{eid}",
-                title=title,
-                start_at=start_at,
-                location_name=location or "Color Line Stadion",
-                city="Ålesund",
-                price_text=price if price else None,
-                is_free=False,
-                image_url=image_url,
-                url=f"{AAFK_URL}/no/nb/e/{self._slugify(title)}",
-                tags=["fotball"],
-            ))
-        return events
 
     @staticmethod
     def _should_skip(title: str) -> bool:
@@ -153,11 +117,3 @@ class AafkScraper(BaseScraper):
             return datetime(year, month, day, hour, minute).isoformat()
         except ValueError:
             return None
-
-    @staticmethod
-    def _slugify(title: str) -> str:
-        """Enkel slug for URL."""
-        slug = title.lower().strip()
-        slug = re.sub(r"[^a-zæøå0-9\s-]", "", slug)
-        slug = re.sub(r"\s+", "_", slug)
-        return slug

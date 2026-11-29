@@ -79,10 +79,10 @@ class TestAafkScraper:
     ])
     def test_hero_date_with_matching_list_entry(self, listed_date, expected):
         html = (
-            '"hero":{"id":"same-id","title":"Kamp","startAt":"07 januar 18:00",'
+            '{"page":{"hero":{"id":"same-id","title":"Kamp","startAt":"07 januar 18:00",'
             '"description":"","minPrice":"50 kr","image":""},'
             '"items":[{"id":"same-id","title":"Kamp","startAt":"' + listed_date + '",'
-            '"minPrice":"50 kr","location":"Color Line Stadion","image":""}]'
+            '"minPrice":"50 kr","location":"Color Line Stadion","image":""}]}}'
         )
         now = datetime(2026, 11, 29, 12, tzinfo=timezone.utc)
         scraper = AafkScraper()
@@ -110,3 +110,14 @@ class TestAafkScraper:
         assert AafkScraper._parse_item_date("søndag, 12 apr. 2026, 17:00") == "2026-04-12T17:00:00"
         assert AafkScraper._parse_item_date("fredag, 24 apr. 2026, 18:00") == "2026-04-24T18:00:00"
         assert AafkScraper._parse_item_date("ugyldig") is None
+
+    @pytest.mark.parametrize("section", ["hero", "upcoming"])
+    def test_ticketco_escaped_title_and_source_url(self, section):
+        row = r'{"title":" Eliteserien: Aalesund - Bodø\u002FGlimt","id":"kamp","startAt":"05 desember 16:00","detailsUrl":"https:\u002F\u002Faafk.ticketco.events\u002Fno\u002Fnb\u002Fe\u002Feliteserien_aalesund__bodoeglimt"}'
+        value = row if section == "hero" else "[" + row + "]"
+        html = '{"page":{"' + section + '":' + value + '}}'
+        scraper = AafkScraper()
+        with patch.object(scraper, "_get", return_value=_mock_response(text=html)):
+            event, = scraper.scrape()
+        assert event.title == "Eliteserien: Aalesund - Bodø/Glimt"
+        assert event.url == "https://aafk.ticketco.events/no/nb/e/eliteserien_aalesund__bodoeglimt"
