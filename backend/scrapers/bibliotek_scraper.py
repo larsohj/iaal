@@ -85,16 +85,12 @@ class BibliotekScraper(BaseScraper):
         except (ValueError, IndexError):
             return None
 
-        hour, minute = 0, 0
-        if time_tag:
-            time_text = time_tag.get_text(strip=True)
-            time_match = re.search(r"(\d{1,2}):(\d{2})", time_text)
-            if time_match:
-                hour = int(time_match.group(1))
-                minute = int(time_match.group(2))
-
+        time_text = time_tag.get_text(strip=True) if time_tag else ""
+        time_match = re.search(r"(\d{1,2}):(\d{2})", time_text)
         try:
-            dt = datetime(year, month, day, hour, minute)
-            return dt.isoformat()
+            dt = datetime(year, month, day)
+            if not time_match:
+                return dt.date().isoformat()
+            return dt.replace(hour=int(time_match[1]), minute=int(time_match[2])).isoformat()
         except ValueError:
             return None

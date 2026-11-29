@@ -1,6 +1,9 @@
+from datetime import datetime
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from unittest.mock import MagicMock, patch
 
+from backend.generate import filter_past_events
 from backend.scrapers.bibliotek_scraper import BibliotekScraper
 
 FIXTURES = Path(__file__).parent / "fixtures"
@@ -61,3 +64,21 @@ class TestBibliotekScraper:
         assert e.location_name == "Ålesund bibliotek"
         assert e.start_at == "2026-03-22T14:30:00"
         assert e.image_url.endswith("/test.png")
+
+    def test_date_only_and_explicit_midnight(self):
+        def listing(event_id, time_html):
+            return f"""
+                <li class="event"><a href="?Id={event_id}">
+                <span class="event-date-day">29.</span><span class="event-date-month">11.</span>
+                <span class="event-date-month">2026</span>{time_html}</a></li>
+            """
+
+        html = listing(1, "") + listing(2, '<div class="event-time">kl. 00:00</div>')
+        scraper = BibliotekScraper()
+        with patch.object(scraper, "_get", return_value=_mock_response(text=html)):
+            rows = [event.to_dict() for event in scraper.scrape()]
+
+        assert [row["start_at"] for row in rows] == ["2026-11-29", "2026-11-29T00:00:00"]
+        oslo = ZoneInfo("Europe/Oslo")
+        assert filter_past_events(rows, now=datetime(2026, 11, 29, 23, 59, tzinfo=oslo)) == rows[:1]
+        assert filter_past_events(rows, now=datetime(2026, 11, 30, 0, 0, tzinfo=oslo)) == []
