@@ -269,7 +269,7 @@ def test_main_merges_cross_source_duplicates_and_keeps_separate_showtimes(tmp_pa
                    "title": "Putti Plutti Pott 2099"}
 
     with patch("backend.generate.run_scrapers", return_value=([friskus, parken, late, bypatrioten], [])), \
-            patch("backend.generate.OUTPUT_DIR", tmp_path):
+            patch("backend.generate.OUTPUT_DIR", tmp_path / "docs"):
         from backend.generate import main
         path = main()
 
@@ -278,3 +278,33 @@ def test_main_merges_cross_source_duplicates_and_keeps_separate_showtimes(tmp_pa
     assert events[0]["url"] == parken["url"]
     assert events[0]["address"] == friskus["address"]
     assert events[0]["tags"] == ["teater", "barn"]
+
+
+def test_source_snapshot_survives_failures_recovery_and_cancellations(tmp_path):
+    from backend.generate import main
+
+    common = {"title": "Putti Plutti Pott", "location_name": "Parken kulturhus",
+              "start_at": "2099-11-28T13:00:00"}
+    friskus = dict(common, source="friskus", source_id="f", tags=["barn"])
+    parken = dict(common, source="parken", source_id="p", tags=["teater"])
+
+    def run(rows, failures):
+        with patch("backend.generate.run_scrapers", return_value=(rows, failures)), \
+                patch("backend.generate.OUTPUT_DIR", tmp_path / "docs"):
+            feed = json.loads(main().read_text())
+        assert set(feed) == {"generated_at", "total", "failed_sources", "events"}
+        assert feed["failed_sources"] == failures
+        assert feed["total"] == len(feed["events"])
+        return [(row["source_id"], row["tags"]) for row in feed["events"]]
+
+    assert run([friskus, parken], []) == [("p", ["teater", "barn"])]
+    assert run([parken], ["friskus"]) == [("p", ["teater", "barn"])]
+    # Parken fjerner forestillingen mens Friskus fortsatt er utilgjengelig.
+    assert run([], ["friskus"]) == [("f", ["barn"])]
+    assert run([], ["parken", "friskus"]) == [("f", ["barn"])]
+    revised = dict(friskus, tags=["familie"])
+    assert run([revised, parken], []) == [("p", ["teater", "familie"])]
+    assert run([revised], ["parken"]) == [("f", ["familie", "teater"])]
+    # Begge kildene har nå fjernet forestillingen. Senere feil skal bevare tomt resultat.
+    assert run([], []) == []
+    assert run([], ["friskus", "parken"]) == []

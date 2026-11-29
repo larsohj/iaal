@@ -5,6 +5,8 @@ Brukes av GitHub Actions for å generere statisk data
 som serveres via GitHub Pages / jsDelivr.
 """
 
+from collections import defaultdict
+from tempfile import NamedTemporaryFile
 import json
 import logging
 import sys
@@ -59,7 +61,8 @@ def run_scrapers() -> tuple[list[dict], list[str]]:
         try:
             events = scraper.scrape()
             logger.info(f"{scraper.source_name}: {len(events)} hendelser")
-            all_events.extend(e.to_dict() for e in events)
+            rows = [event.to_dict() for event in events]
+            all_events.extend(rows)
         except Exception as e:
             logger.error(f"{scraper.source_name} feilet: {e}")
             failed.append(scraper.source_name)
@@ -68,31 +71,39 @@ def run_scrapers() -> tuple[list[dict], list[str]]:
 
 
 def merge_with_existing(new_events: list[dict], failed_sources: list[str]) -> list[dict]:
-    """Bevar events fra kilder som feilet ved å merge med forrige events.json.
-
-    Hvis en scraper feiler returnerer den 0 events. Uten denne logikken
-    ville alle hendelser fra den kilden forsvinne fra events.json.
-    Vi beholder derfor forrige versjon av events fra feilede kilder.
-    """
-    existing_path = OUTPUT_DIR / "events.json"
-    if not failed_sources or not existing_path.exists():
+    """Hent siste tilgjengelige kildedata for kilder som feilet."""
+    if not failed_sources:
         return new_events
 
-    try:
-        with open(existing_path) as f:
-            existing = json.load(f)
-        old_events = existing.get("events", [])
-    except (json.JSONDecodeError, KeyError):
-        return new_events
-
-    # Behold events fra feilede kilder
-    preserved = [e for e in old_events if e.get("source") in failed_sources]
-    if preserved:
-        logger.info(
-            f"Bevarer {len(preserved)} hendelser fra feilede kilder: {failed_sources}"
-        )
+    snapshot = OUTPUT_DIR.parent / "backend/state/source_events.json"
+    if snapshot.exists():
+        sources = json.loads(snapshot.read_text(encoding="utf-8"))
+        preserved = [row for source in failed_sources for row in sources.get(source, [])]
+    else:
+        # Før første snapshot er bare de publiserte oppføringene tilgjengelige.
+        legacy = OUTPUT_DIR / "events.json"
+        rows = json.loads(legacy.read_text(encoding="utf-8"))["events"] if legacy.exists() else []
+        preserved = [row for row in rows if row["source"] in failed_sources]
 
     return new_events + preserved
+
+
+def save_source_snapshot(events: list[dict]) -> None:
+    """Erstatt alle kildegruppene samlet. En tom gruppe har ingen oppføringer."""
+    groups = defaultdict(list)
+    for event in events:
+        groups[event["source"]].append(event)
+    snapshot = OUTPUT_DIR.parent / "backend/state/source_events.json"
+    snapshot.parent.mkdir(parents=True, exist_ok=True)
+    with NamedTemporaryFile(mode="w", encoding="utf-8", dir=snapshot.parent, delete=False) as tmp:
+        temporary = Path(tmp.name)
+        try:
+            json.dump(groups, tmp, ensure_ascii=False, indent=2)
+            tmp.close()
+            temporary.replace(snapshot)
+        finally:
+            temporary.unlink(missing_ok=True)
+
 
 
 def normalize_datetime(dt_str: str | None) -> str | None:
@@ -169,6 +180,7 @@ def main():
     logger.info("Starter scraping...")
     events, failed = run_scrapers()
     events = merge_with_existing(events, failed)
+    save_source_snapshot(events)
     events = filter_past_events(events)
     events = apply_geography(events)
     before_deduplication = len(events)
