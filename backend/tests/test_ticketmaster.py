@@ -22,11 +22,13 @@ def _scrape_events(*items):
 
 
 class TestTicketmasterScraper:
-    def test_skips_when_no_api_key(self):
+    def test_fails_before_request_when_no_api_key(self):
         scraper = TicketmasterScraper()
         scraper.api_key = ""
-        events = scraper.scrape()
-        assert events == []
+        with patch.object(scraper, "_get") as get:
+            with pytest.raises(RuntimeError, match="TICKETMASTER_API_KEY"):
+                scraper.scrape()
+        get.assert_not_called()
 
     def test_parses_events(self):
         fixture = {

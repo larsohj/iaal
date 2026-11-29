@@ -27,10 +27,11 @@ class TikkioScraper(BaseScraper):
                 break
 
         if not data:
-            self.logger.warning("Fant ikke ItemList JSON-LD på Tikkio-siden")
-            return []
+            raise ValueError("Fant ikke ItemList JSON-LD på Tikkio-siden")
 
-        items = data.get("itemListElement", {})
+        items = data.get("itemListElement")
+        if not isinstance(items, (dict, list)):
+            raise ValueError("ItemList mangler en gyldig itemListElement")
 
         # itemListElement er en dict med "0", "1", ... som nøkler
         if isinstance(items, dict):

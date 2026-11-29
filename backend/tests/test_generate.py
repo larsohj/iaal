@@ -308,3 +308,49 @@ def test_source_snapshot_survives_failures_recovery_and_cancellations(tmp_path):
     # Begge kildene har nå fjernet forestillingen. Senere feil skal bevare tomt resultat.
     assert run([], []) == []
     assert run([], ["friskus", "parken"]) == []
+
+
+def test_ticketmaster_and_tikkio_fallback_then_confirmed_empty(tmp_path, monkeypatch):
+    from backend import generate
+
+    for scraper in (generate.FriskusScraper, generate.VitiScraper, generate.ParkenScraper,
+                    generate.BibliotekScraper, generate.BypatriotenScraper,
+                    generate.OdeonScraper, generate.AafkScraper):
+        monkeypatch.setattr(scraper, "scrape", lambda self: [])
+
+    monkeypatch.setattr(generate, "OUTPUT_DIR", tmp_path / "docs")
+    monkeypatch.setenv("TICKETMASTER_API_KEY", "test")
+    tm = MagicMock()
+    tm.json.return_value = {
+        "_embedded": {"events": [{"id": "123", "name": "Konsert"}]},
+        "page": {"totalPages": 1},
+    }
+    tikkio = MagicMock()
+
+    def item_list(items):
+        data = {"@type": "ItemList", "itemListElement": items}
+        return f'<script type="application/ld+json">{json.dumps(data)}</script>'
+
+    def run(expected_failed):
+        feed = json.loads(generate.main().read_text())
+        assert set(feed["failed_sources"]) == expected_failed
+        return feed["events"]
+
+    tikkio.text = item_list([{"item": {"@type": "Event", "name": "Festival"}}])
+    monkeypatch.setattr(generate.TicketmasterScraper, "_get", MagicMock(return_value=tm))
+    monkeypatch.setattr(generate.TikkioScraper, "_get", MagicMock(return_value=tikkio))
+    expected = run(set())
+    assert sorted(row["title"] for row in expected) == ["Festival", "Konsert"]
+
+    monkeypatch.delenv("TICKETMASTER_API_KEY")
+    tikkio.text = "<html></html>"
+    assert run({"ticketmaster", "tikkio"}) == expected
+
+    monkeypatch.setenv("TICKETMASTER_API_KEY", "test")
+    tm.json.return_value = {"page": {"totalPages": 0, "totalElements": 0}}
+    tikkio.text = item_list([])
+    assert run(set()) == []
+
+    monkeypatch.delenv("TICKETMASTER_API_KEY")
+    tikkio.text = '<script type="application/ld+json">{"@type":"ItemList"}</script>'
+    assert run({"ticketmaster", "tikkio"}) == []

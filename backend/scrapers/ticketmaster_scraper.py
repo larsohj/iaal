@@ -99,8 +99,7 @@ class TicketmasterScraper(BaseScraper):
 
     def scrape(self) -> list[EventData]:
         if not self.api_key:
-            self.logger.warning("TICKETMASTER_API_KEY ikke satt, hopper over")
-            return []
+            raise RuntimeError("TICKETMASTER_API_KEY er ikke satt")
 
         events = []
         page = 0
