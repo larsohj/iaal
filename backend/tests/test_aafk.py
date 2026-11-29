@@ -1,5 +1,9 @@
+from datetime import datetime, timezone
 from unittest.mock import MagicMock, patch
 
+import pytest
+
+from backend.generate import filter_past_events
 from backend.scrapers.aafk_scraper import AafkScraper
 
 
@@ -69,20 +73,27 @@ class TestAafkScraper:
 
         assert events[0].image_url == "https://example.com/img.jpg"
 
-    def test_deduplicates_hero_and_items(self):
-        """Hvis hero-ID også dukker opp i items, ikke dupliser."""
-        html = '''
-        <script>
-        {"page":{"hero":{"id":"same-id","title":"Kamp","startAt":"07 april 19:00","description":"","minPrice":"50 kr","image":""},"items":[
-        {"id":"same-id","title":"Kamp","startAt":"søndag, 7 apr. 2026, 19:00","minPrice":"50 kr","location":"Color Line Stadion","image":""}
-        ]}}
-        </script>
-        '''
+    @pytest.mark.parametrize(("listed_date", "expected"), [
+        ("torsdag, 7 jan. 2027, 19:00", "2027-01-07T19:00:00"),
+        ("tidspunkt kommer", "2026-01-07T18:00:00"),
+    ])
+    def test_hero_date_with_matching_list_entry(self, listed_date, expected):
+        html = (
+            '"hero":{"id":"same-id","title":"Kamp","startAt":"07 januar 18:00",'
+            '"description":"","minPrice":"50 kr","image":""},'
+            '"items":[{"id":"same-id","title":"Kamp","startAt":"' + listed_date + '",'
+            '"minPrice":"50 kr","location":"Color Line Stadion","image":""}]'
+        )
+        now = datetime(2026, 11, 29, 12, tzinfo=timezone.utc)
         scraper = AafkScraper()
-        with patch.object(scraper, "_get", return_value=_mock_response(text=html)):
-            events = scraper.scrape()
+        with patch.object(scraper, "_get", return_value=_mock_response(text=html)), \
+                patch("backend.scrapers.aafk_scraper.datetime", wraps=datetime) as clock:
+            clock.now.return_value = now
+            rows = [event.to_dict() for event in scraper.scrape()]
 
-        assert len(events) == 1
+        assert [(row["source_id"], row["start_at"]) for row in rows] == [("aafk-same-id", expected)]
+        if expected.startswith("2027"):
+            assert filter_past_events(rows, now=now) == rows
 
     def test_handles_empty_page(self):
         scraper = AafkScraper()

@@ -32,15 +32,21 @@ class AafkScraper(BaseScraper):
 
         # Hero-event (øverst, annet datoformat)
         hero = self._parse_hero(html)
-        if hero and hero.source_id not in seen_ids:
-            seen_ids.add(hero.source_id)
+        if hero:
             events.append(hero)
 
         # Item-events (med location-felt)
         for event in self._parse_items(html):
-            if event.source_id not in seen_ids:
-                seen_ids.add(event.source_id)
+            if event.source_id in seen_ids:
+                continue
+            if hero and event.source_id == hero.source_id:
+                if event.start_at is None:
+                    continue
+                # Kamplisten har eksplisitt årstall, toppoppslaget har bare dag og måned.
+                hero.start_at = event.start_at
+            else:
                 events.append(event)
+            seen_ids.add(event.source_id)
 
         self.logger.info(f"Hentet {len(events)} kamper fra AaFK")
         return events
