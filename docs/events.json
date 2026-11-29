@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T16:36:15.822708+00:00",
-  "total": 1343,
+  "generated_at": "2026-11-29T20:10:19.605634+00:00",
+  "total": 1319,
   "failed_sources": [],
   "events": [
     {
@@ -20,422 +20,6 @@
       "url": "https://alesund.friskus.com/events/6fe8aabb-b7b4-4ecb-927e-cc4941d7baf2",
       "tags": [],
       "age_groups": [
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f6f4107a-0a25-457e-91d8-a007320a046b-c1935f6b-2334-4356-af1e-f1d0dd3f538a",
-      "title": "ÅPEN GÅRD",
-      "start_at": "2026-11-29T12:00:00",
-      "end_at": "2026-11-29T18:00:00",
-      "is_free": false,
-      "location_name": "Borgundgavlen 27",
-      "address": "Borgundgavlen 27",
-      "city": "Ålesund",
-      "organizer": "Borgund Dyreklubb",
-      "image_url": "https://ucarecdn.com/d7a03a0b-dfaa-4125-9da8-19c55f96de47/-/crop/1536x805/0,935/-/preview/",
-      "url": "https://alesund.friskus.com/events/f6f4107a-0a25-457e-91d8-a007320a046b",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f6f4107a-0a25-457e-91d8-a007320a046b-6cb9f852-63df-4b8f-98c3-2c52fc345e69",
-      "title": "ÅPEN GÅRD",
-      "start_at": "2026-11-30T12:00:00",
-      "end_at": "2026-11-30T18:00:00",
-      "is_free": false,
-      "location_name": "Borgundgavlen 27",
-      "address": "Borgundgavlen 27",
-      "city": "Ålesund",
-      "organizer": "Borgund Dyreklubb",
-      "image_url": "https://ucarecdn.com/d7a03a0b-dfaa-4125-9da8-19c55f96de47/-/crop/1536x805/0,935/-/preview/",
-      "url": "https://alesund.friskus.com/events/f6f4107a-0a25-457e-91d8-a007320a046b",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f6f4107a-0a25-457e-91d8-a007320a046b-b6105549-d203-4d93-bd1d-c7c9b4a746ee",
-      "title": "ÅPEN GÅRD",
-      "start_at": "2026-12-01T12:00:00",
-      "end_at": "2026-12-01T18:00:00",
-      "is_free": false,
-      "location_name": "Borgundgavlen 27",
-      "address": "Borgundgavlen 27",
-      "city": "Ålesund",
-      "organizer": "Borgund Dyreklubb",
-      "image_url": "https://ucarecdn.com/d7a03a0b-dfaa-4125-9da8-19c55f96de47/-/crop/1536x805/0,935/-/preview/",
-      "url": "https://alesund.friskus.com/events/f6f4107a-0a25-457e-91d8-a007320a046b",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f6f4107a-0a25-457e-91d8-a007320a046b-7fd0f423-ae3c-4c81-b110-946fbf18b790",
-      "title": "ÅPEN GÅRD",
-      "start_at": "2026-12-02T12:00:00",
-      "end_at": "2026-12-02T18:00:00",
-      "is_free": false,
-      "location_name": "Borgundgavlen 27",
-      "address": "Borgundgavlen 27",
-      "city": "Ålesund",
-      "organizer": "Borgund Dyreklubb",
-      "image_url": "https://ucarecdn.com/d7a03a0b-dfaa-4125-9da8-19c55f96de47/-/crop/1536x805/0,935/-/preview/",
-      "url": "https://alesund.friskus.com/events/f6f4107a-0a25-457e-91d8-a007320a046b",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f6f4107a-0a25-457e-91d8-a007320a046b-dee02bc2-ac02-462d-992f-7228e51ccb42",
-      "title": "ÅPEN GÅRD",
-      "start_at": "2026-12-03T12:00:00",
-      "end_at": "2026-12-03T18:00:00",
-      "is_free": false,
-      "location_name": "Borgundgavlen 27",
-      "address": "Borgundgavlen 27",
-      "city": "Ålesund",
-      "organizer": "Borgund Dyreklubb",
-      "image_url": "https://ucarecdn.com/d7a03a0b-dfaa-4125-9da8-19c55f96de47/-/crop/1536x805/0,935/-/preview/",
-      "url": "https://alesund.friskus.com/events/f6f4107a-0a25-457e-91d8-a007320a046b",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f6f4107a-0a25-457e-91d8-a007320a046b-8bb49be7-38c3-44d8-b59d-e7b8b1a36b67",
-      "title": "ÅPEN GÅRD",
-      "start_at": "2026-12-04T12:00:00",
-      "end_at": "2026-12-04T18:00:00",
-      "is_free": false,
-      "location_name": "Borgundgavlen 27",
-      "address": "Borgundgavlen 27",
-      "city": "Ålesund",
-      "organizer": "Borgund Dyreklubb",
-      "image_url": "https://ucarecdn.com/d7a03a0b-dfaa-4125-9da8-19c55f96de47/-/crop/1536x805/0,935/-/preview/",
-      "url": "https://alesund.friskus.com/events/f6f4107a-0a25-457e-91d8-a007320a046b",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f6f4107a-0a25-457e-91d8-a007320a046b-6d0c4c68-ea77-423b-9b16-824e47dd7f60",
-      "title": "ÅPEN GÅRD",
-      "start_at": "2026-12-05T12:00:00",
-      "end_at": "2026-12-05T18:00:00",
-      "is_free": false,
-      "location_name": "Borgundgavlen 27",
-      "address": "Borgundgavlen 27",
-      "city": "Ålesund",
-      "organizer": "Borgund Dyreklubb",
-      "image_url": "https://ucarecdn.com/d7a03a0b-dfaa-4125-9da8-19c55f96de47/-/crop/1536x805/0,935/-/preview/",
-      "url": "https://alesund.friskus.com/events/f6f4107a-0a25-457e-91d8-a007320a046b",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f6f4107a-0a25-457e-91d8-a007320a046b-dda16c97-b308-4d5a-a510-1b2423a395a9",
-      "title": "ÅPEN GÅRD",
-      "start_at": "2026-12-06T12:00:00",
-      "end_at": "2026-12-06T18:00:00",
-      "is_free": false,
-      "location_name": "Borgundgavlen 27",
-      "address": "Borgundgavlen 27",
-      "city": "Ålesund",
-      "organizer": "Borgund Dyreklubb",
-      "image_url": "https://ucarecdn.com/d7a03a0b-dfaa-4125-9da8-19c55f96de47/-/crop/1536x805/0,935/-/preview/",
-      "url": "https://alesund.friskus.com/events/f6f4107a-0a25-457e-91d8-a007320a046b",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f6f4107a-0a25-457e-91d8-a007320a046b-72d989af-f688-4e70-8cb6-bc3fc349d153",
-      "title": "ÅPEN GÅRD",
-      "start_at": "2026-12-07T12:00:00",
-      "end_at": "2026-12-07T18:00:00",
-      "is_free": false,
-      "location_name": "Borgundgavlen 27",
-      "address": "Borgundgavlen 27",
-      "city": "Ålesund",
-      "organizer": "Borgund Dyreklubb",
-      "image_url": "https://ucarecdn.com/d7a03a0b-dfaa-4125-9da8-19c55f96de47/-/crop/1536x805/0,935/-/preview/",
-      "url": "https://alesund.friskus.com/events/f6f4107a-0a25-457e-91d8-a007320a046b",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "parken",
-      "source_id": "parken-49740-putti-plutti-pott-20261203T1800",
-      "title": "Putti Plutti Pott",
-      "start_at": "2026-12-03T18:00:00",
-      "end_at": "2026-12-03T20:00:00",
-      "location_name": "Parken kulturhus – Hovedscene",
-      "city": "Ålesund",
-      "organizer": "Jugendteateret/Ålesund kulturskole",
-      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F49740%2Fweb-square.webp?version=zvYBUnZ8mAZ7BHGhtP1rNw==",
-      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/49740/99677/",
-      "tags": [
-        "teater",
-        "få billetter igjen"
-      ],
-      "age_groups": [
-        "children",
-        "family"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ],
-      "address": "Parkgata 3B, 6003 Ålesund, Norway"
-    },
-    {
-      "source": "parken",
-      "source_id": "parken-49740-putti-plutti-pott-20261204T1800",
-      "title": "Putti Plutti Pott",
-      "start_at": "2026-12-04T18:00:00",
-      "end_at": "2026-12-04T20:00:00",
-      "location_name": "Parken kulturhus – Hovedscene",
-      "city": "Ålesund",
-      "organizer": "Jugendteateret/Ålesund kulturskole",
-      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F49740%2Fweb-square.webp?version=zvYBUnZ8mAZ7BHGhtP1rNw==",
-      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/49740/99678/",
-      "tags": [
-        "teater",
-        "få billetter igjen"
-      ],
-      "age_groups": [
-        "children",
-        "family"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ],
-      "address": "Parkgata 3B, 6003 Ålesund, Norway"
-    },
-    {
-      "source": "parken",
-      "source_id": "parken-49740-putti-plutti-pott-20261205T1300",
-      "title": "Putti Plutti Pott",
-      "start_at": "2026-12-05T13:00:00",
-      "end_at": "2026-12-05T15:00:00",
-      "location_name": "Parken kulturhus – Hovedscene",
-      "city": "Ålesund",
-      "organizer": "Jugendteateret/Ålesund kulturskole",
-      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F49740%2Fweb-square.webp?version=zvYBUnZ8mAZ7BHGhtP1rNw==",
-      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/49740/99679/",
-      "tags": [
-        "teater",
-        "få billetter igjen"
-      ],
-      "age_groups": [
-        "children",
-        "family"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ],
-      "address": "Parkgata 3B, 6003 Ålesund, Norway"
-    },
-    {
-      "source": "parken",
-      "source_id": "parken-49740-putti-plutti-pott-20261205T1600",
-      "title": "Putti Plutti Pott",
-      "start_at": "2026-12-05T16:00:00",
-      "end_at": "2026-12-05T18:00:00",
-      "location_name": "Parken kulturhus – Hovedscene",
-      "city": "Ålesund",
-      "organizer": "Jugendteateret/Ålesund kulturskole",
-      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F49740%2Fweb-square.webp?version=zvYBUnZ8mAZ7BHGhtP1rNw==",
-      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/49740/99680/",
-      "tags": [
-        "teater",
-        "få billetter igjen"
-      ],
-      "age_groups": [
-        "children",
-        "family"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ],
-      "address": "Parkgata 3B, 6003 Ålesund, Norway"
-    },
-    {
-      "source": "parken",
-      "source_id": "parken-49740-putti-plutti-pott-20261206T1300",
-      "title": "Putti Plutti Pott",
-      "start_at": "2026-12-06T13:00:00",
-      "end_at": "2026-12-06T15:00:00",
-      "location_name": "Parken kulturhus – Hovedscene",
-      "city": "Ålesund",
-      "organizer": "Jugendteateret/Ålesund kulturskole",
-      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F49740%2Fweb-square.webp?version=zvYBUnZ8mAZ7BHGhtP1rNw==",
-      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/49740/99681/",
-      "tags": [
-        "teater",
-        "få billetter igjen"
-      ],
-      "age_groups": [
-        "children",
-        "family"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ],
-      "address": "Parkgata 3B, 6003 Ålesund, Norway"
-    },
-    {
-      "source": "parken",
-      "source_id": "parken-49740-putti-plutti-pott-20261206T1600",
-      "title": "Putti Plutti Pott",
-      "start_at": "2026-12-06T16:00:00",
-      "end_at": "2026-12-06T18:00:00",
-      "location_name": "Parken kulturhus – Hovedscene",
-      "city": "Ålesund",
-      "organizer": "Jugendteateret/Ålesund kulturskole",
-      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F49740%2Fweb-square.webp?version=zvYBUnZ8mAZ7BHGhtP1rNw==",
-      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/49740/99682/",
-      "tags": [
-        "teater",
-        "få billetter igjen"
-      ],
-      "age_groups": [
-        "children",
-        "family"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ],
-      "address": "Parkgata 3B, 6003 Ålesund, Norway"
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-372f1ddb-5d7b-4010-8865-5bebf3ea5cbf",
-      "title": "Julegrantenning ved Sandøytunet",
-      "start_at": "2026-11-29T17:00:00",
-      "end_at": "2026-11-29T18:00:00",
-      "is_free": true,
-      "location_name": "Harøy",
-      "address": "Austrevegen 15, 6296 Harøy, Norge",
-      "city": "Ålesund",
-      "latitude": 62.7805973,
-      "longitude": 6.4707519,
-      "organizer": "Sandøy Frivilligsentral",
-      "image_url": "https://ucarecdn.com/8b53c201-c585-4155-a77e-3f7e0d21e654/-/crop/1142x598/22,219/-/preview/",
-      "url": "https://alesund.friskus.com/events/372f1ddb-5d7b-4010-8865-5bebf3ea5cbf",
-      "tags": [],
-      "age_groups": [
-        "children",
         "teenager",
         "family",
         "senior",
@@ -2224,6 +1808,214 @@
       "is_recurring": true,
       "category_ids": [
         "kultur"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f6f4107a-0a25-457e-91d8-a007320a046b-6cb9f852-63df-4b8f-98c3-2c52fc345e69",
+      "title": "ÅPEN GÅRD",
+      "start_at": "2026-11-30T12:00:00",
+      "end_at": "2026-11-30T18:00:00",
+      "is_free": false,
+      "location_name": "Borgundgavlen 27",
+      "address": "Borgundgavlen 27",
+      "city": "Ålesund",
+      "organizer": "Borgund Dyreklubb",
+      "image_url": "https://ucarecdn.com/d7a03a0b-dfaa-4125-9da8-19c55f96de47/-/crop/1536x805/0,935/-/preview/",
+      "url": "https://alesund.friskus.com/events/f6f4107a-0a25-457e-91d8-a007320a046b",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f6f4107a-0a25-457e-91d8-a007320a046b-b6105549-d203-4d93-bd1d-c7c9b4a746ee",
+      "title": "ÅPEN GÅRD",
+      "start_at": "2026-12-01T12:00:00",
+      "end_at": "2026-12-01T18:00:00",
+      "is_free": false,
+      "location_name": "Borgundgavlen 27",
+      "address": "Borgundgavlen 27",
+      "city": "Ålesund",
+      "organizer": "Borgund Dyreklubb",
+      "image_url": "https://ucarecdn.com/d7a03a0b-dfaa-4125-9da8-19c55f96de47/-/crop/1536x805/0,935/-/preview/",
+      "url": "https://alesund.friskus.com/events/f6f4107a-0a25-457e-91d8-a007320a046b",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f6f4107a-0a25-457e-91d8-a007320a046b-7fd0f423-ae3c-4c81-b110-946fbf18b790",
+      "title": "ÅPEN GÅRD",
+      "start_at": "2026-12-02T12:00:00",
+      "end_at": "2026-12-02T18:00:00",
+      "is_free": false,
+      "location_name": "Borgundgavlen 27",
+      "address": "Borgundgavlen 27",
+      "city": "Ålesund",
+      "organizer": "Borgund Dyreklubb",
+      "image_url": "https://ucarecdn.com/d7a03a0b-dfaa-4125-9da8-19c55f96de47/-/crop/1536x805/0,935/-/preview/",
+      "url": "https://alesund.friskus.com/events/f6f4107a-0a25-457e-91d8-a007320a046b",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f6f4107a-0a25-457e-91d8-a007320a046b-dee02bc2-ac02-462d-992f-7228e51ccb42",
+      "title": "ÅPEN GÅRD",
+      "start_at": "2026-12-03T12:00:00",
+      "end_at": "2026-12-03T18:00:00",
+      "is_free": false,
+      "location_name": "Borgundgavlen 27",
+      "address": "Borgundgavlen 27",
+      "city": "Ålesund",
+      "organizer": "Borgund Dyreklubb",
+      "image_url": "https://ucarecdn.com/d7a03a0b-dfaa-4125-9da8-19c55f96de47/-/crop/1536x805/0,935/-/preview/",
+      "url": "https://alesund.friskus.com/events/f6f4107a-0a25-457e-91d8-a007320a046b",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f6f4107a-0a25-457e-91d8-a007320a046b-8bb49be7-38c3-44d8-b59d-e7b8b1a36b67",
+      "title": "ÅPEN GÅRD",
+      "start_at": "2026-12-04T12:00:00",
+      "end_at": "2026-12-04T18:00:00",
+      "is_free": false,
+      "location_name": "Borgundgavlen 27",
+      "address": "Borgundgavlen 27",
+      "city": "Ålesund",
+      "organizer": "Borgund Dyreklubb",
+      "image_url": "https://ucarecdn.com/d7a03a0b-dfaa-4125-9da8-19c55f96de47/-/crop/1536x805/0,935/-/preview/",
+      "url": "https://alesund.friskus.com/events/f6f4107a-0a25-457e-91d8-a007320a046b",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f6f4107a-0a25-457e-91d8-a007320a046b-6d0c4c68-ea77-423b-9b16-824e47dd7f60",
+      "title": "ÅPEN GÅRD",
+      "start_at": "2026-12-05T12:00:00",
+      "end_at": "2026-12-05T18:00:00",
+      "is_free": false,
+      "location_name": "Borgundgavlen 27",
+      "address": "Borgundgavlen 27",
+      "city": "Ålesund",
+      "organizer": "Borgund Dyreklubb",
+      "image_url": "https://ucarecdn.com/d7a03a0b-dfaa-4125-9da8-19c55f96de47/-/crop/1536x805/0,935/-/preview/",
+      "url": "https://alesund.friskus.com/events/f6f4107a-0a25-457e-91d8-a007320a046b",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f6f4107a-0a25-457e-91d8-a007320a046b-dda16c97-b308-4d5a-a510-1b2423a395a9",
+      "title": "ÅPEN GÅRD",
+      "start_at": "2026-12-06T12:00:00",
+      "end_at": "2026-12-06T18:00:00",
+      "is_free": false,
+      "location_name": "Borgundgavlen 27",
+      "address": "Borgundgavlen 27",
+      "city": "Ålesund",
+      "organizer": "Borgund Dyreklubb",
+      "image_url": "https://ucarecdn.com/d7a03a0b-dfaa-4125-9da8-19c55f96de47/-/crop/1536x805/0,935/-/preview/",
+      "url": "https://alesund.friskus.com/events/f6f4107a-0a25-457e-91d8-a007320a046b",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f6f4107a-0a25-457e-91d8-a007320a046b-72d989af-f688-4e70-8cb6-bc3fc349d153",
+      "title": "ÅPEN GÅRD",
+      "start_at": "2026-12-07T12:00:00",
+      "end_at": "2026-12-07T18:00:00",
+      "is_free": false,
+      "location_name": "Borgundgavlen 27",
+      "address": "Borgundgavlen 27",
+      "city": "Ålesund",
+      "organizer": "Borgund Dyreklubb",
+      "image_url": "https://ucarecdn.com/d7a03a0b-dfaa-4125-9da8-19c55f96de47/-/crop/1536x805/0,935/-/preview/",
+      "url": "https://alesund.friskus.com/events/f6f4107a-0a25-457e-91d8-a007320a046b",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "barn"
       ]
     },
     {
@@ -13425,6 +13217,162 @@
       ]
     },
     {
+      "source": "parken",
+      "source_id": "parken-49740-putti-plutti-pott-20261203T1800",
+      "title": "Putti Plutti Pott",
+      "start_at": "2026-12-03T18:00:00",
+      "end_at": "2026-12-03T20:00:00",
+      "location_name": "Parken kulturhus – Hovedscene",
+      "city": "Ålesund",
+      "organizer": "Jugendteateret/Ålesund kulturskole",
+      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F49740%2Fweb-square.webp?version=zvYBUnZ8mAZ7BHGhtP1rNw==",
+      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/49740/99677/",
+      "tags": [
+        "teater",
+        "få billetter igjen"
+      ],
+      "age_groups": [
+        "children",
+        "family"
+      ],
+      "is_recurring": false,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ],
+      "address": "Parkgata 3B, 6003 Ålesund, Norway"
+    },
+    {
+      "source": "parken",
+      "source_id": "parken-49740-putti-plutti-pott-20261204T1800",
+      "title": "Putti Plutti Pott",
+      "start_at": "2026-12-04T18:00:00",
+      "end_at": "2026-12-04T20:00:00",
+      "location_name": "Parken kulturhus – Hovedscene",
+      "city": "Ålesund",
+      "organizer": "Jugendteateret/Ålesund kulturskole",
+      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F49740%2Fweb-square.webp?version=zvYBUnZ8mAZ7BHGhtP1rNw==",
+      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/49740/99678/",
+      "tags": [
+        "teater",
+        "få billetter igjen"
+      ],
+      "age_groups": [
+        "children",
+        "family"
+      ],
+      "is_recurring": false,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ],
+      "address": "Parkgata 3B, 6003 Ålesund, Norway"
+    },
+    {
+      "source": "parken",
+      "source_id": "parken-49740-putti-plutti-pott-20261205T1300",
+      "title": "Putti Plutti Pott",
+      "start_at": "2026-12-05T13:00:00",
+      "end_at": "2026-12-05T15:00:00",
+      "location_name": "Parken kulturhus – Hovedscene",
+      "city": "Ålesund",
+      "organizer": "Jugendteateret/Ålesund kulturskole",
+      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F49740%2Fweb-square.webp?version=zvYBUnZ8mAZ7BHGhtP1rNw==",
+      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/49740/99679/",
+      "tags": [
+        "teater",
+        "få billetter igjen"
+      ],
+      "age_groups": [
+        "children",
+        "family"
+      ],
+      "is_recurring": false,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ],
+      "address": "Parkgata 3B, 6003 Ålesund, Norway"
+    },
+    {
+      "source": "parken",
+      "source_id": "parken-49740-putti-plutti-pott-20261205T1600",
+      "title": "Putti Plutti Pott",
+      "start_at": "2026-12-05T16:00:00",
+      "end_at": "2026-12-05T18:00:00",
+      "location_name": "Parken kulturhus – Hovedscene",
+      "city": "Ålesund",
+      "organizer": "Jugendteateret/Ålesund kulturskole",
+      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F49740%2Fweb-square.webp?version=zvYBUnZ8mAZ7BHGhtP1rNw==",
+      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/49740/99680/",
+      "tags": [
+        "teater",
+        "få billetter igjen"
+      ],
+      "age_groups": [
+        "children",
+        "family"
+      ],
+      "is_recurring": false,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ],
+      "address": "Parkgata 3B, 6003 Ålesund, Norway"
+    },
+    {
+      "source": "parken",
+      "source_id": "parken-49740-putti-plutti-pott-20261206T1300",
+      "title": "Putti Plutti Pott",
+      "start_at": "2026-12-06T13:00:00",
+      "end_at": "2026-12-06T15:00:00",
+      "location_name": "Parken kulturhus – Hovedscene",
+      "city": "Ålesund",
+      "organizer": "Jugendteateret/Ålesund kulturskole",
+      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F49740%2Fweb-square.webp?version=zvYBUnZ8mAZ7BHGhtP1rNw==",
+      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/49740/99681/",
+      "tags": [
+        "teater",
+        "få billetter igjen"
+      ],
+      "age_groups": [
+        "children",
+        "family"
+      ],
+      "is_recurring": false,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ],
+      "address": "Parkgata 3B, 6003 Ålesund, Norway"
+    },
+    {
+      "source": "parken",
+      "source_id": "parken-49740-putti-plutti-pott-20261206T1600",
+      "title": "Putti Plutti Pott",
+      "start_at": "2026-12-06T16:00:00",
+      "end_at": "2026-12-06T18:00:00",
+      "location_name": "Parken kulturhus – Hovedscene",
+      "city": "Ålesund",
+      "organizer": "Jugendteateret/Ålesund kulturskole",
+      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F49740%2Fweb-square.webp?version=zvYBUnZ8mAZ7BHGhtP1rNw==",
+      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/49740/99682/",
+      "tags": [
+        "teater",
+        "få billetter igjen"
+      ],
+      "age_groups": [
+        "children",
+        "family"
+      ],
+      "is_recurring": false,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ],
+      "address": "Parkgata 3B, 6003 Ålesund, Norway"
+    },
+    {
       "source": "friskus",
       "source_id": "friskus-oaamIScP3csRk",
       "title": "Bålkveld og julegrøt med DNT Unge Voksne (20-35)",
@@ -20486,58 +20434,6 @@
     },
     {
       "source": "friskus",
-      "source_id": "friskus-81bd5497-0580-4b72-9254-07343389e913",
-      "title": "Førjulskos på Johansbuda",
-      "start_at": "2026-11-29T16:00:00",
-      "end_at": "2026-11-29T18:00:00",
-      "is_free": false,
-      "location_name": "Losvegen 1, 6050 Valderøya, Norge",
-      "address": "Losvegen 1, 6050 Valderøya, Norge",
-      "city": "Giske",
-      "latitude": 62.4963045,
-      "longitude": 6.1290211,
-      "organizer": "Johansbuda",
-      "image_url": "https://ucarecdn.com/65f69768-c10a-4fbf-ae68-d7768be9d6c4/-/crop/1200x327/0,95/-/preview/",
-      "url": "https://alesund.friskus.com/events/81bd5497-0580-4b72-9254-07343389e913",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-cbbe66d5-1af7-43d3-80c2-78e42ea7a90d",
-      "title": "EKSTRA// Syng nynorske julesongar på Søndagsskulehuset //EKSTRA",
-      "start_at": "2026-11-29T19:00:00",
-      "end_at": "2026-11-29T20:30:00",
-      "is_free": false,
-      "location_name": "Roald Søndagsskulehus",
-      "address": "Postvegen 534, 6040 Vigra, Norge",
-      "city": "Giske",
-      "latitude": 62.5761481,
-      "longitude": 6.1158246,
-      "organizer": "Giske mållag",
-      "image_url": "https://ucarecdn.com/f420a8fa-f7e1-469b-90ba-d0d52c9c164d/-/crop/2198x600/10,0/-/preview/",
-      "url": "https://alesund.friskus.com/events/cbbe66d5-1af7-43d3-80c2-78e42ea7a90d",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
       "source_id": "friskus-4099e8e2-02df-4c0a-880e-02130c8fd1c7-d8814722-2351-43cd-aa4e-7a5016e2b689",
       "title": "Biblioteket er ope :)",
       "start_at": "2026-11-30T13:00:00",
@@ -22156,24 +22052,6 @@
     },
     {
       "source": "viti",
-      "source_id": "viti-foredrag-spor-etter-dei-foerste-sunnmoeringane-0",
-      "title": "Foredrag: Spor etter dei første Sunnmøringane",
-      "description": "Foredrag",
-      "start_at": "2026-11-29T17:00:00",
-      "end_at": "2026-11-29T18:00:00",
-      "location_name": "Sunnmøre museum",
-      "city": "Ålesund",
-      "image_url": "https://cdn.sanity.io/images/1fl8byel/production/f9099da29b62075fe9e599486b40df09c64e3c51-5184x3456.jpg",
-      "url": "https://www.vitimusea.no/arrangement/foredrag-spor-etter-dei-foerste-sunnmoeringane",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "viti",
       "source_id": "viti-lansering-aarbok-for-sunnmoere-2026-102-aargang-0",
       "title": "Lansering: Årbok for Sunnmøre 2026, 102. årgang",
       "start_at": "2026-12-03T18:00:00",
@@ -22352,28 +22230,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "tikkio",
-      "source_id": "tikkio-87829b38d7c51d6f410212e2711e521d",
-      "title": "Ekstrakonsert! Zimmermann - Julekonsert ",
-      "description": "<p><strong>Billettene raste ut, det blir EKSTRAKONSERT 29. november, kl. 18:00!</strong></p><p><strong>Sikre deg billetter NÅ før det blir utsolgt igjen!</strong></p><p>Denne konserten har fri alder.</p><p></p><p>Når Zimmermann nå legger ut på juleturné, kommer han selvfølgelig til Ålesund og Løvenvold Theater.</p><p>Det er bare å glede seg! Sist solgte han ut raskt, så her må du være kjapp!</p><p>Dette blir en intim kveld, der julemusikk møter egne låter og historier. Publikum får høre både julefavoritter og det Amund selv kaller «hverdagsmusikk» – låter fra hans egne plater.</p><p>Etter en lang festivalsommer, er Zimmermann klar for å gi oss julestemning. <br>Han har vagt seg ut 16 byer over hele landet, og Ålesund er heldigvis en av dem!</p><p>Julekonsertene har blitt en tradisjon for den 26 år gamle artisten. De siste tre årene har han spilt for utsolgte hus, og hvert år har konserten fått vokse litt. I 2023 sto han alene på scenen med gitaren. Året etter fikk han med seg en gitarist, før en pianist også ble en del av laget i 2025. Nå tar han julekonserten videre rundt i landet.</p><p>&quot;Det som er så magisk ved å reise rundt på juleturné, er at vi får møte publikum på så nært hold! Jeg elsker å gjøre akustiske versjoner av låtene og la tekstene få enda bedre plass. Dessuten har alle glede av å samles rundt musikken i årets mørkeste tid. Det har jeg merket de siste årene. Dette skal bli så gøy!&quot;», sier Amund Zimmermann.</p><p>Siden debuten med «Månen» i 2022 har det gått fort for sandefjordingen. Låten lå 16uker på A-lista til NRK P1, og siden har han gitt ut låter som «Ta med deg døra», «Ole Lukkøye» og «Griper etter halmstrå». Debutalbumet In medias resble nominerttil Spellemannprisen for «Årets gjennombrudd», og i 2025 solgte han over 10.000 konsertbilletter. På kort tid har han rukket å bli publikumsfavoritt, og i august slapp han «I takt med deg» sammen med selveste Bjørn Eidsvåg. Duetten gikk rett til topps på den norske singellista.</p><p>Med låter som spenner fra drømmende og sentimentale ballader til fengende poplåter, har historiefortelling blitt en viktig del av uttrykket hans. Det er låter som inviterer til både allsang og de litt stillere øyeblikkene.</p>",
-      "start_at": "2026-11-29T17:00:00",
-      "end_at": "2026-11-29T19:30:00",
-      "is_free": true,
-      "location_name": "Løvenvold Theater",
-      "city": "Ålesund",
-      "latitude": 62.4730488,
-      "longitude": 6.1582367,
-      "organizer": "Løvenvold Theater",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_237327ed0ee56f14a32d5aa9d52b38fb.webp?class=w768",
-      "url": "https://tikkio.com/events/66251-ekstra-zimmermann-julekonsert",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
     },
     {
       "source": "tikkio",
@@ -24139,29 +23995,6 @@
     },
     {
       "source": "tikkio",
-      "source_id": "tikkio-aefc1f9f2585b16ca93d1032837b2bfe",
-      "title": "Mannskoret Varde Julekonsert",
-      "description": "<p><strong>Opplev en stemningsfull julekonsert i Borgund kirke.</strong></p><p>Mannskoret Varde med gjester Ytre Suløens Jass-ensemble og Tricia Boutté inviterer til en musikalsk førjulskveld.</p><p>Sikre deg billetter i dag.</p><p>Mannskoret Vardes avslutter 100 års jubileet med denne Julekonserten.</p><p>Konserten støttes av</p><ul><li><p>Stiftelsen Kjell Holm</p></li><li><p>Sparebanken Møre - TEFT midler</p></li><li><p>Aktivitetsmidler for Kor</p></li></ul><p></p>",
-      "start_at": "2026-11-29T17:30:00",
-      "end_at": "2026-11-29T20:00:00",
-      "is_free": false,
-      "price_text": "NOK 300.00",
-      "location_name": "Borgund Kirke",
-      "city": "Ålesund",
-      "latitude": 62.466295,
-      "longitude": 6.2338823,
-      "organizer": "MANNSKORET VARDE",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_cbb3092161a1d118eeb9200b5c741bae.webp?class=w768",
-      "url": "https://tikkio.com/events/67215-mannskoret-varde-julekonsert",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
-    },
-    {
-      "source": "tikkio",
       "source_id": "tikkio-20fbba74ef06541a3f36e0aaf6a3fd5e",
       "title": "Myokard medlemsskap 2026/2027",
       "description": "<p>Myokard er linjeforeningen for helsevitenskap ved NTNU Ålesund -her får du både faglig påfyll og sosiale høydepunkter gjennom skoleåret! Bli medlem  i dag og få tilgang til spennende arrangementer, nye venner og unike muligheter til å vokse både faglig og sosialt. Ikke gå glipp av sjansen til å bli en del av fellesskapet -meld deg inn nå!</p>",
@@ -24222,6 +24055,28 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
+    },
+    {
+      "source": "tikkio",
+      "source_id": "tikkio-6a7d2f8a5f48647a3976e8b172ba557c",
+      "title": "Jul på gården - dyrekos og juleverksted ",
+      "description": "<p>Velkommen til førjulstiden på gården med fôring av hester, griser, kaninkos og juleverksted 🐷🐰🐴🐓🦃🪄🎄⭐️🎅 Fine opplevelser for store og små ❤️</p><p>Barn under 10 år må ha med en voksen. Hver deltaker (også voksne) trenger egen billett. Oppmøte foran stallen 10 min før aktiviteten starter.</p><p>Begrenset antall plasser, gratis arrangement. Barnehager, SFO og andre grupper er velkommen dersom vi har ledig kapasitet, men ta helst kontakt med oss på forhånd 📩 judith.damm@alesund.kommune.no.</p><p>Vi takker så mye Kjell Holm Stiftelsen og Borgund Dyreklubb Frivillig Organisasjon for tilskuddet til aktiviteten ❤️</p><p>Vi gjør oppmerksom på at all deltakelse skjer på eget ansvar og egen risiko. Borgund Dyreklubb frasier seg alt ansvar for skader på deltakere og deres utstyr/kklær. Det tas bilder under arrangementet som brukes til markedsføring. Dersom du ikke ønsker å være med på bilder, si fra på forhånd!</p>",
+      "start_at": "2026-12-01T14:00:00",
+      "end_at": "2026-12-22T13:45:00",
+      "is_free": true,
+      "location_name": "Borgund Dyreklubb ",
+      "city": "Ålesund",
+      "latitude": 62.4655268,
+      "longitude": 6.2354144,
+      "organizer": "Borgund Dyreklubb",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_76ff26a53c70d384fa13aa70735d56c8.jpg?class=w768",
+      "url": "https://tikkio.com/events/67895-jul-pa-garden-dyrekos-og-juleverksted",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kultur"
+      ]
     },
     {
       "source": "tikkio",
@@ -24421,48 +24276,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "parken",
-      "source_id": "parken-49740-putti-plutti-pott-20261129T1600",
-      "title": "Putti Plutti Pott",
-      "start_at": "2026-11-29T16:00:00",
-      "end_at": "2026-11-29T18:00:00",
-      "location_name": "Parken kulturhus – Hovedscene",
-      "city": "Ålesund",
-      "organizer": "Jugendteateret/Ålesund kulturskole",
-      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F49740%2Fweb-square.webp?version=zvYBUnZ8mAZ7BHGhtP1rNw==",
-      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/49740/99675/",
-      "tags": [
-        "teater",
-        "få billetter igjen"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "parken",
-      "source_id": "parken-43180-alesund-symfoniorkester",
-      "title": "Ålesund symfoniorkester",
-      "start_at": "2026-11-29T17:00:00",
-      "end_at": "2026-11-29T19:00:00",
-      "location_name": "Parken kulturhus – Ålesund kirke",
-      "city": "Ålesund",
-      "organizer": "Adventskonsert",
-      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F43180%2Fweb-square.webp?version=59DmCLArLzXRR+mAFIr00g==",
-      "url": "https://www.parkenkulturhus.no/program/43180-alesund-symfoniorkester/",
-      "tags": [
-        "klassisk",
-        "utsolgt"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
     },
     {
       "source": "parken",
@@ -25757,22 +25570,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-43622-2026-11-29",
-      "title": "Salgsutstilling Tone Thingnæs",
-      "start_at": "2026-11-29T10:00:00",
-      "end_at": "2026-11-29T18:00:00",
-      "location_name": "Alnes Fyr og Opplevelsessenter",
-      "city": "Giske",
-      "url": "https://bypatrioten.com/event/salgsutstilling-tone-thingnaes/?occurrence=2026-11-29",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-43013-2026-11-29",
       "title": "Valeria Duca «Home» – Kunstutstilling på Forum",
       "start_at": "2026-11-29",
@@ -25789,86 +25586,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-30716-2026-11-29",
-      "title": "Åpen gård – Borgund Dyreklubb",
-      "start_at": "2026-11-29T12:00:00",
-      "end_at": "2026-11-29T18:00:00",
-      "location_name": "Borgund Dyreklubb",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/apen-gard-borgund-dyreklubb-2/?occurrence=2026-11-29",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-31135-2026-11-29",
-      "title": "Ålesund symfoniorkester: Adventskonsert",
-      "start_at": "2026-11-29T17:00:00",
-      "end_at": "2026-11-29T19:00:00",
-      "location_name": "Parken kulturhus",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/alesund-symfoniorkester-adventskonsert-2026/?occurrence=2026-11-29",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-42673-2026-11-29",
-      "title": "Ålesund Symfoniorkester: Adventskonsert 2026",
-      "start_at": "2026-11-29T17:00:00",
-      "end_at": "2026-11-29T18:15:00",
-      "location_name": "Ålesund kirke",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/alesund-symfoniorkester-adventskonsert-2026-2/?occurrence=2026-11-29",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-42354-2026-11-29-1795975200",
-      "title": "Zimmermann – Julekonsert",
-      "start_at": "2026-11-29T18:00:00",
-      "end_at": "2026-11-29T19:30:00",
-      "location_name": "Løvenvold Theater",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/zimmermann-julekonsert/?occurrence=2026-11-29&time=1795975200",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-42479-2026-11-29",
-      "title": "Julekonsert – Mannskoret Varde gjester Ytre Suløen Jass-Ensemble med Tricia Bouttè",
-      "start_at": "2026-11-29T18:00:00",
-      "end_at": "2026-11-29T20:00:00",
-      "location_name": "Borgund kirke",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/julekonsert-mannskoret-varde-gjester-ytre-suloen-jass-ensemble-med-tricia-boutte/?occurrence=2026-11-29",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-24474-2026-11-29",
       "title": "Brettspillkveld",
       "start_at": "2026-11-29T19:00:00",
@@ -25880,22 +25597,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-44271-2026-11-29",
-      "title": "Taretausenes Julekonsert, Vigra kirke",
-      "start_at": "2026-11-29T19:00:00",
-      "end_at": "2026-11-29T21:00:00",
-      "location_name": "Vigra kirke",
-      "city": "Giske",
-      "url": "https://bypatrioten.com/event/taretausenes-julekonsert-vigra-kirke/?occurrence=2026-11-29",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
     },
     {
       "source": "bypatrioten",
@@ -27513,192 +27214,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-532c179d-c21a-44a1-94a5-ff2809ee35a4",
-      "title": "Ebenezer",
-      "start_at": "2026-11-29T17:45:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
-      "url": "https://www.odeonkino.no/film/ebenezer/",
-      "tags": [
-        "luxe",
-        "sort komedie",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-09712e50-2135-4d72-ad65-edd137fb3e2b",
-      "title": "Focker In-Law",
-      "start_at": "2026-11-29T18:15:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/c8dbf5ce369d4c4bac79002ba0230e3a.jpg?w=1440&version=CC293F06BA153DD5A6CAE02660EFB211",
-      "url": "https://www.odeonkino.no/film/focker-in-law/",
-      "tags": [
-        "luxe",
-        "komedie"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-a54f8971-ba49-4771-b37b-b77b37db3111",
-      "title": "Hexe: det magiske riket",
-      "start_at": "2026-11-29T18:30:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/b86f0e379cb14d4c8bf5b1ee8ded36b4.jpg?w=1440&version=3F6DE4BC51E1ABF2044B1889C6BEF005",
-      "url": "https://www.odeonkino.no/film/hexe-det-magiske-riket/",
-      "tags": [
-        "animasjon",
-        "familiefilm",
-        "eventyr",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-6305857a-58a3-49ab-b364-cbb20dafc7ab",
-      "title": "Pensjonskuppet",
-      "description": "Årets villeste komedie!",
-      "start_at": "2026-11-29T18:45:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15cc2d5b62ab48d4a8408cd332b400d3.jpg?w=1440&version=03F71CCE2C2D36F23AF7C505F8C7D18D",
-      "url": "https://www.odeonkino.no/film/pensjonskuppet/",
-      "tags": [
-        "luxe",
-        "komedie"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-7e65ec74-5783-407a-9164-c00af88b7ea4",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "start_at": "2026-11-29T19:15:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
-      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
-      "tags": [
-        "action",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-ead12ba4-09c2-437f-8c46-bc3eb91faae5",
-      "title": "You Can See Everything",
-      "start_at": "2026-11-29T20:30:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2b118f8cce79421998b4443e38a6cda8.jpg?w=1440&version=736D6B0C6724FDCAEF3E7D19123626F5",
-      "url": "https://www.odeonkino.no/film/you-can-see-everything/",
-      "tags": [
-        "luxe",
-        "dokumentar",
-        "biografi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-211209fb-9b17-417d-8ac4-a8fe91702493",
-      "title": "Focker In-Law",
-      "start_at": "2026-11-29T20:45:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/c8dbf5ce369d4c4bac79002ba0230e3a.jpg?w=1440&version=CC293F06BA153DD5A6CAE02660EFB211",
-      "url": "https://www.odeonkino.no/film/focker-in-law/",
-      "tags": [
-        "luxe",
-        "komedie"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-7071f22c-2f64-489c-8243-eb0390c74bf4",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "start_at": "2026-11-29T21:00:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
-      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
-      "tags": [
-        "isense",
-        "action",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-121916d0-1642-4347-b338-aa36d7e68dc6",
-      "title": "Ebenezer",
-      "start_at": "2026-11-29T21:10:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
-      "url": "https://www.odeonkino.no/film/ebenezer/",
-      "tags": [
-        "sort komedie",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
     },
     {
       "source": "odeon",
