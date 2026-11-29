@@ -33,7 +33,8 @@ class OdeonScraper(BaseScraper):
         # Hent filmdata (titler, poster, beskrivelse)
         movies_resp = self._get(MOVIES_URL)
         movies_data = movies_resp.json()
-        movie_lookup = self._build_movie_lookup(movies_data.get("items", []))
+        movies = self._items(movies_data, "filmkatalogen")
+        movie_lookup = self._build_movie_lookup(movies)
 
         # Hent visninger for Ålesund
         shows_resp = self._get(SHOWS_URL, params={
@@ -41,10 +42,10 @@ class OdeonScraper(BaseScraper):
             "CityAlias": CITY_ALIAS,
             "Channel": "Web",
         })
-        shows_data = shows_resp.json()
+        shows = self._items(shows_resp.json(), "visningslisten")
 
         events = []
-        for show in shows_data.get("items", []):
+        for show in shows:
             movie_id = show.get("mId", "")
             movie = movie_lookup.get(movie_id, {})
 
@@ -75,8 +76,20 @@ class OdeonScraper(BaseScraper):
                 tags=tags,
             ))
 
+        if shows and not events:
+            raise ValueError("Ingen ODEON-visninger kunne kobles til en filmtittel")
+
         self.logger.info(f"Hentet {len(events)} visninger fra Odeon Ålesund")
         return events
+
+    @staticmethod
+    def _items(payload: object, name: str) -> list[dict]:
+        items = payload.get("items") if isinstance(payload, dict) else None
+        if not isinstance(items, list):
+            raise ValueError(f"Ugyldig svar fra ODEON: {name} mangler en liste i items")
+        if not items and payload.get("totalNbrOfItems", 0):
+            raise ValueError(f"Ugyldig svar fra ODEON: {name} oppgir treff uten innhold")
+        return items
 
     @staticmethod
     def _proxy_image_url(url: str | None) -> str | None:

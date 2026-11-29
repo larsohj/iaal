@@ -1,4 +1,7 @@
+import json
 from unittest.mock import MagicMock, patch
+
+import pytest
 
 from backend.scrapers.odeon_scraper import OdeonScraper
 
@@ -128,8 +131,10 @@ class TestOdeonScraper:
                 "utc": "2026-04-01T17:00:00Z",
             }],
         }
-        events = self._run_scraper(shows=shows)
-        assert len(events) == 0
+        with pytest.raises(ValueError, match="filmtittel"):
+            self._run_scraper(shows=shows)
+        shows["items"].append(SHOWS_FIXTURE["items"][0])
+        assert [e.source_id for e in self._run_scraper(shows=shows)] == ["odeon-show-1"]
 
     def test_handles_empty_shows(self):
         events = self._run_scraper(shows={"totalNbrOfItems": 0, "items": []})
@@ -151,3 +156,38 @@ class TestOdeonScraper:
         events = self._run_scraper(shows=shows)
         assert len(events) == 1
         assert events[0].title == "Testfilmen"
+
+
+@pytest.mark.parametrize("bad", [{}, {"items": None}, {"items": {}}, {"items": [], "totalNbrOfItems": 1}])
+def test_invalid_catalog_or_show_list_is_a_source_failure(bad):
+    scraper = OdeonScraper()
+    for movies, shows in [(bad, SHOWS_FIXTURE), (MOVIES_FIXTURE, bad)]:
+        with patch.object(scraper, "_get", side_effect=[_mock_response(movies), _mock_response(shows)]):
+            with pytest.raises(ValueError, match="Ugyldig svar"):
+                scraper.scrape()
+
+
+def test_odeon_snapshot_after_failure_recovery_and_empty_schedule(tmp_path, monkeypatch):
+    from backend import generate
+
+    monkeypatch.setattr(generate, "OUTPUT_DIR", tmp_path / "docs")
+    for scraper in (generate.FriskusScraper, generate.VitiScraper, generate.ParkenScraper,
+                    generate.BibliotekScraper, generate.BypatriotenScraper, generate.TikkioScraper,
+                    generate.TicketmasterScraper, generate.AafkScraper):
+        monkeypatch.setattr(scraper, "scrape", lambda self: [])
+
+    def run(movies, shows, failed):
+        with patch.object(OdeonScraper, "_get", side_effect=[_mock_response(movies), _mock_response(shows)]):
+            feed = json.loads(generate.main().read_text())
+        assert feed["failed_sources"] == failed
+        return [row["source_id"] for row in feed["events"]]
+
+    show = dict(SHOWS_FIXTURE["items"][0], utc="2099-04-01T17:00:00Z")
+    shows = {"items": [show]}
+    assert run(MOVIES_FIXTURE, shows, []) == ["odeon-show-1"]
+    assert run({}, shows, ["odeon"]) == ["odeon-show-1"]
+    assert run({"items": []}, shows, ["odeon"]) == ["odeon-show-1"]
+    show["reId"] = "new"
+    assert run(MOVIES_FIXTURE, shows, []) == ["odeon-new"]
+    assert run(MOVIES_FIXTURE, {"items": []}, []) == []
+    assert run(MOVIES_FIXTURE, {}, ["odeon"]) == []
