@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:17:28.224533+00:00",
+  "generated_at": "2026-11-29T07:20:27.022337+00:00",
   "total": 1378,
   "failed_sources": [],
   "events": [
@@ -27389,14 +27389,14 @@
     {
       "source": "aafk",
       "source_id": "aafk-12a539df-d617-4487-b02f-c626e86e7a35",
-      "title": "Eliteserien: Aalesund - Bodø\\u002FGlimt",
+      "title": "Eliteserien: Aalesund - Bodø/Glimt",
       "start_at": "2026-12-05T16:00:00",
       "is_free": false,
       "price_text": "50 kr",
       "location_name": "Color Line Stadion",
       "city": "Ålesund",
       "image_url": "https://tuploads.s3.amazonaws.com/production/uploads/event/image/1067231/default_file-1795524180.jpeg",
-      "url": "https://aafk.ticketco.events/no/nb/e/eliteserien_aalesund_-_bodøu002fglimt",
+      "url": "https://aafk.ticketco.events/no/nb/e/eliteserien_aalesund__bodoeglimt",
       "tags": [
         "fotball"
       ],
