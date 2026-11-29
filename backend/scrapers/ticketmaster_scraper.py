@@ -2,6 +2,7 @@ import os
 from datetime import date, datetime, time
 from zoneinfo import ZoneInfo
 
+from backend.categories import TICKETMASTER_SEGMENTS
 from backend.models import EventData
 from backend.scrapers.base import BaseScraper
 
@@ -144,13 +145,19 @@ class TicketmasterScraper(BaseScraper):
                         is_free = False
                         price_text = f"{currency} {min_p}" if min_p == max_p else f"{currency} {min_p}–{max_p}"
 
-                # Tags fra genre
-                tags = []
-                classifications = item.get("classifications", [])
-                if classifications:
-                    genre = classifications[0].get("genre", {}).get("name")
-                    if genre and genre != "Undefined":
-                        tags.append(genre.lower())
+                # Segment angir hovedkategori også når sjanger mangler.
+                classifications = item.get("classifications") or []
+                classification = next(
+                    (entry for entry in classifications if entry.get("primary")),
+                    classifications[0] if classifications else {},
+                )
+                genre = (classification.get("genre") or {}).get("name")
+                segment = (classification.get("segment") or {}).get("name") or ""
+                subgenre = (classification.get("subGenre") or {}).get("name") or ""
+                category = TICKETMASTER_SEGMENTS.get(segment.strip().casefold())
+                if subgenre.strip().casefold() == "comedy" or (genre or "").casefold() == "comedy":
+                    category = "humor"
+                tags = [genre.lower()] if genre and genre.casefold() != "undefined" else []
 
                 # Koordinater
                 location = venue.get("location", {})
@@ -178,6 +185,7 @@ class TicketmasterScraper(BaseScraper):
                     image_url=item.get("images", [{}])[0].get("url") if item.get("images") else None,
                     url=item.get("url"),
                     tags=tags,
+                    category_ids=[category] if category else None,
                 ))
 
             # Paginering

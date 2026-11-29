@@ -2,6 +2,7 @@ from unittest.mock import MagicMock, patch
 
 import pytest
 
+from backend.categories import category_ids
 from backend.generate import normalize_events
 from backend.scrapers.ticketmaster_scraper import TicketmasterScraper
 
@@ -70,6 +71,7 @@ class TestTicketmasterScraper:
         assert e.location_name == "Parken kulturhus"
         assert e.latitude == 62.47
         assert "rock" in e.tags
+        assert category_ids(e.to_dict()) == ["konsert"]
 
     def test_handles_empty_response(self):
         fixture = {"page": {"totalPages": 1, "number": 0}}
@@ -167,3 +169,16 @@ class TestTicketmasterScraper:
             ("2027-06-25", None),
             (None, None),
         ]
+
+
+def test_uses_primary_ticketmaster_segment_without_genre():
+    [event] = _scrape_events({
+        "id": "show", "name": "Artistnavn",
+        "classifications": [
+            {"segment": {"name": "Miscellaneous"}},
+            {"primary": True, "segment": {"name": "Music"}, "genre": None},
+        ],
+    })
+
+    assert event.tags == []
+    assert category_ids(event.to_dict()) == ["konsert"]

@@ -278,6 +278,8 @@ def test_main_merges_cross_source_duplicates_and_keeps_separate_showtimes(tmp_pa
     assert events[0]["url"] == parken["url"]
     assert events[0]["address"] == friskus["address"]
     assert events[0]["tags"] == ["teater", "barn"]
+    assert events[0]["category_ids"] == ["kultur", "barn"]
+    assert events[1]["category_ids"] == ["kultur"]
 
 
 def test_source_snapshot_survives_failures_recovery_and_cancellations(tmp_path):

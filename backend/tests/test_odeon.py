@@ -3,6 +3,7 @@ from unittest.mock import MagicMock, patch
 
 import pytest
 
+from backend.categories import category_ids
 from backend.scrapers.odeon_scraper import OdeonScraper
 
 
@@ -118,6 +119,7 @@ class TestOdeonScraper:
     def test_imax_tag(self):
         events = self._run_scraper()
         assert "imax" in events[2].tags
+        assert category_ids(events[2].to_dict()) == ["kino"]
 
     def test_skips_unknown_movie_ids(self):
         shows = {
@@ -180,6 +182,7 @@ def test_odeon_snapshot_after_failure_recovery_and_empty_schedule(tmp_path, monk
         with patch.object(OdeonScraper, "_get", side_effect=[_mock_response(movies), _mock_response(shows)]):
             feed = json.loads(generate.main().read_text())
         assert feed["failed_sources"] == failed
+        assert all(row["category_ids"] == ["kino"] for row in feed["events"])
         return [row["source_id"] for row in feed["events"]]
 
     show = dict(SHOWS_FIXTURE["items"][0], utc="2099-04-01T17:00:00Z")

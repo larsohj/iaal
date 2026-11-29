@@ -17,6 +17,7 @@ from zoneinfo import ZoneInfo
 # Sørg for at prosjektroten (parent av backend/) er i sys.path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+from backend.categories import apply_categories
 from backend.deduplicate import deduplicate_events
 from backend.geography import apply_geography
 from backend.scrapers.friskus_scraper import FriskusScraper
@@ -182,7 +183,7 @@ def main():
     events = merge_with_existing(events, failed)
     save_source_snapshot(events)
     events = filter_past_events(events)
-    events = apply_geography(events)
+    events = apply_categories(apply_geography(events))
     before_deduplication = len(events)
     events = deduplicate_events(events, failed)
     logger.info("Slo sammen %d dublettoppføringer", before_deduplication - len(events))

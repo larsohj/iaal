@@ -5,6 +5,7 @@ from unittest.mock import MagicMock, patch
 import pytest
 from requests import Timeout
 
+from backend.categories import category_ids
 from backend.geography import KARTVERKET_URL
 from backend.scrapers.friskus_scraper import API_URL, BASE_URL, FriskusScraper
 
@@ -51,6 +52,8 @@ class TestFriskusScraper:
         assert first.organizer == "Moa Bibliotek"
         assert first.start_at is not None
         assert "friskus.com/events/" in first.url
+        assert first.tags == []
+        assert category_ids(first.to_dict()) == ["barn"]
 
     def test_maps_age_groups(self):
         with open(FIXTURES / "friskus_page1.json") as f:

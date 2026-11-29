@@ -101,7 +101,7 @@ def _merge(events: list[dict], failed_sources: set[str]) -> dict:
             value = next((event[field] for event in ranked[1:] if event.get(field)), None)
             if value is not None:
                 primary[field] = value
-    for field in ("tags", "age_groups"):
+    for field in ("tags", "age_groups", "category_ids"):
         values = list(dict.fromkeys(value for event in ranked for value in event.get(field) or []))
         if values:
             primary[field] = values

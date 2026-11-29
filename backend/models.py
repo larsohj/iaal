@@ -24,6 +24,7 @@ class EventData:
     tags: list[str] = field(default_factory=list)
     age_groups: list[str] = field(default_factory=list)
     is_recurring: bool = False
+    category_ids: list[str] | None = None
 
     def to_dict(self) -> dict:
         """Konverter til dict for Supabase upsert. Fjerner None-verdier."""
