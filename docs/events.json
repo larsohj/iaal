@@ -1,33 +1,8 @@
 {
-  "generated_at": "2026-11-29T20:10:19.605634+00:00",
-  "total": 1319,
+  "generated_at": "2026-11-30T06:58:54.937586+00:00",
+  "total": 1313,
   "failed_sources": [],
   "events": [
-    {
-      "source": "friskus",
-      "source_id": "friskus-6fe8aabb-b7b4-4ecb-927e-cc4941d7baf2",
-      "title": "Frivillig for Stikk UT!",
-      "start_at": "2026-11-27",
-      "end_at": "2026-11-30",
-      "is_free": true,
-      "location_name": "Austrevegen 15, 6296 Harøy, Norge",
-      "address": "Austrevegen 15, 6296 Harøy, Norge",
-      "city": "Ålesund",
-      "latitude": 62.7805973,
-      "longitude": 6.4707519,
-      "organizer": "Sandøy Frivilligsentral",
-      "image_url": "https://ucarecdn.com/046c8762-e369-455e-b31b-1628e336ac28/-/crop/886x465/0,645/-/preview/",
-      "url": "https://alesund.friskus.com/events/6fe8aabb-b7b4-4ecb-927e-cc4941d7baf2",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
     {
       "source": "friskus",
       "source_id": "friskus-338e3950-7597-4d2a-bb68-da497689f9da-c09f66d4-c516-4d32-b97f-f96381e11399",
@@ -1026,6 +1001,31 @@
         "pensioner"
       ],
       "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-6fe8aabb-b7b4-4ecb-927e-cc4941d7baf2",
+      "title": "Frivillig for Stikk UT!",
+      "start_at": "2026-11-27",
+      "end_at": "2026-11-30",
+      "is_free": true,
+      "location_name": "Austrevegen 15, 6296 Harøy, Norge",
+      "address": "Austrevegen 15, 6296 Harøy, Norge",
+      "city": "Ålesund",
+      "latitude": 62.7805973,
+      "longitude": 6.4707519,
+      "organizer": "Sandøy Frivilligsentral",
+      "image_url": "https://ucarecdn.com/046c8762-e369-455e-b31b-1628e336ac28/-/crop/886x465/0,645/-/preview/",
+      "url": "https://alesund.friskus.com/events/6fe8aabb-b7b4-4ecb-927e-cc4941d7baf2",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false,
       "category_ids": []
     },
     {
@@ -22233,28 +22233,6 @@
     },
     {
       "source": "tikkio",
-      "source_id": "tikkio-c18db4945e98478e9e859b470ab9af7f",
-      "title": "Zimmermann - Julekonsert",
-      "description": "<p>FÅ BILLETTER IGJEN!</p><p><a href=\"https://tikkio.com/events/66251\" target=\"_blank\"><u>EKSTRAKONSERT 29. november, kl. 18:00</u></a></p><p></p><p>Merk: Denne konserten har fri alder</p><p><strong>Zimmermann kommer tilbake til Løvenvold Theater søndag 29.november! </strong></p><p>Når Zimmermann nå legger ut på juleturné, kommer han selvfølgelig til Ålesund og Løvenvold Theater.</p><p>Det er bare å glede seg! Sist solgte han ut raskt, så her må du være kjapp!</p><p>Dette blir en intim kveld, der julemusikk møter egne låter og historier. Publikum får høre både julefavoritter og det Amund selv kaller «hverdagsmusikk» – låter fra hans egne plater.</p><p>Etter en lang festivalsommer, er Zimmermann klar for å gi oss julestemning. <br>Han har vagt seg ut 16 byer over hele landet, og Ålesund er heldigvis en av dem!</p><p>Julekonsertene har blitt en tradisjon for den 26 år gamle artisten. De siste tre årene har han spilt for utsolgte hus, og hvert år har konserten fått vokse litt. I 2023 sto han alene på scenen med gitaren. Året etter fikk han med seg en gitarist, før en pianist også ble en del av laget i 2025. Nå tar han julekonserten videre rundt i landet.</p><p>&quot;Det som er så magisk ved å reise rundt på juleturné, er at vi får møte publikum på så nært hold! Jeg elsker å gjøre akustiske versjoner av låtene og la tekstene få enda bedre plass. Dessuten har alle glede av å samles rundt musikken i årets mørkeste tid. Det har jeg merket de siste årene. Dette skal bli så gøy!&quot;», sier Amund Zimmermann.</p><p>Siden debuten med «Månen» i 2022 har det gått fort for sandefjordingen. Låten lå 16uker på A-lista til NRK P1, og siden har han gitt ut låter som «Ta med deg døra», «Ole Lukkøye» og «Griper etter halmstrå». Debutalbumet In medias resble nominerttil Spellemannprisen for «Årets gjennombrudd», og i 2025 solgte han over 10.000 konsertbilletter. På kort tid har han rukket å bli publikumsfavoritt, og i august slapp han «I takt med deg» sammen med selveste Bjørn Eidsvåg. Duetten gikk rett til topps på den norske singellista.</p><p>Med låter som spenner fra drømmende og sentimentale ballader til fengende poplåter, har historiefortelling blitt en viktig del av uttrykket hans. Det er låter som inviterer til både allsang og de litt stillere øyeblikkene.</p>",
-      "start_at": "2026-11-29T19:30:00",
-      "end_at": "2026-11-29T23:00:00",
-      "is_free": true,
-      "location_name": "Løvenvold Theater",
-      "city": "Ålesund",
-      "latitude": 62.4730488,
-      "longitude": 6.1582367,
-      "organizer": "Løvenvold Theater",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_0029cb56205e88c551f973a33cc8715f.webp?class=w768",
-      "url": "https://tikkio.com/events/66082-zimmermann-juleturne",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
-    },
-    {
-      "source": "tikkio",
       "source_id": "tikkio-f85b05893f695d29ec77ab1f128273ca",
       "title": "Juleshow på Løvenvold Vol. 4 / 03.12",
       "description": "<p><strong>Et drømmelag inntar Løvenvold Theater julen 2026! </strong></p><p>Når du ikke trodde juleshow kunne bli bedre, så serverer vi dere tre av Norges alle beste komikere:</p><p>Møt Ørjan Liavåg, Are Kalvø og Marit Voldsæter når de for første gang står på samme scene. Det skjer på Løvenvold Theater! I et show skrevet for oss og til vårt publikum.</p><p>Juleshow på Løvenvold Vol 4 byr på alt dette! Det blir garantert latter, følelse av høytid og morsomme overraskelser. Det blir mye jul, det blir litt alvor, det blir definitivt sang og musikk. Med en trio som behersker alt, fra revy til dans - her kan jo alt skje! Are, Ørjan og Marit har alle et stort repertoar av sketsjer, parodier og karakterer, dette blir tidenes show! Når tre av våre aller beste komikere som bare gleder seg til å dele scenen med akkurat hverandre, er kjemien til å ta og føle på.</p><p>Og som ikke tre julestjerner var nok: På piano og vokal får du Elise Nærø, en av landets aller beste stemmer, som vil løfte taket og inviterer til allsang.</p><p><strong>MARIT VOLDSÆTER</strong> fra Bergen en av landets mest populære scenekomikere, med flere gigantsuksesser både som soloartist og som en del av Kvinner på randen i et tiår. Hennes siste show «Hei, jeg heter Marit» spilte for utsolgte hus i hjembyen Bergen hele 2024. Marit har mottatt flere Komipriser og fikk Leif Juster sin ærespris i 2025. Marit har et stort og variert repertoar av sketsjer, parodier, sang og mimikk, og tar med hele bagasjen til Ålesund.</p><p><strong>ARE KALVØ</strong> er en av våre fremste komikere, og i over tretti år har han briljert enten det er med humør, som satiriker, forfatter eller programleder. Are skriver musikaler, teater og satire, og gjør standup. Hans siste suksesser «Berre bønder lengar heim» og «Hyttebok frå helvete», toppet alle salgslister. Han har fått flere priser, noen av de er fortjent. Are Kalvø er født og oppvokst på Stranda, og spilte for utsolgte hus på Løvenvold sitt aller første juleshow i 2023.</p><p><strong>ØRJAN LIAVÅG</strong> er en av våre største komikere fra Ålesund, og en levende legende som karakteren «Leif-Per» i humorduoen Hildegunn og Leif-Per. Ørjan er også en fremragende gitarist og leverer musikalske innslag som veksler mellom humor og alvor. Han har samarbeidet med alle i norsk humor-bransje, og det skjønner vi godt: Alle elsker Ørjan!</p><p>Årets musiker er <strong>Elise Nærø </strong>fra Fosnavåg. Elise Nærø er en erfaren sceneartist og pianist med en egen evne til å skape musikalsk magi.</p><p>Regi er ved <strong>Karina Aase.</strong></p>",
@@ -25556,66 +25534,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-28717-2026-11-29",
-      "title": "Helgeprogram i Atlanterhavsparken – akvarium og vitensenter",
-      "start_at": "2026-11-29",
-      "location_name": "Atlanterhavsparken Akvarium og Vitensenter",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/helgeprogram-i-atlanterhavsparken-akvarium-og-vitensenter-2/?occurrence=2026-11-29",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43013-2026-11-29",
-      "title": "Valeria Duca «Home» – Kunstutstilling på Forum",
-      "start_at": "2026-11-29",
-      "location_name": "Forum Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/valeria-duca-home-kunstutstilling-pa-forum/?occurrence=2026-11-29",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-24474-2026-11-29",
-      "title": "Brettspillkveld",
-      "start_at": "2026-11-29T19:00:00",
-      "end_at": "2026-11-29T23:55:00",
-      "location_name": "O'Connor's Irish Pub",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/brettspillkveld/?occurrence=2026-11-29",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-42354-2026-11-29-1795984200",
-      "title": "Zimmermann – Julekonsert",
-      "start_at": "2026-11-29T20:30:00",
-      "end_at": "2026-11-29T22:00:00",
-      "location_name": "Løvenvold Theater",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/zimmermann-julekonsert/?occurrence=2026-11-29&time=1795984200",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-23231-2026-11-30",
       "title": "Seniorsvømming",
       "start_at": "2026-11-30T08:00:00",
@@ -27214,27 +27132,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-96012316-68fc-4369-b756-ddf4c687b1b0",
-      "title": "Buddy",
-      "start_at": "2026-11-29T21:15:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/5b73ea5a313c45ad8ce0ada167af9362.jpg?w=1440&version=6D04EF442BE8FFF26CE584EBAFEFC8ED",
-      "url": "https://www.odeonkino.no/film/buddy/",
-      "tags": [
-        "luxe",
-        "sort komedie",
-        "skrekkfilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
     },
     {
       "source": "odeon",
