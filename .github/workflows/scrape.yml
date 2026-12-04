@@ -2,7 +2,7 @@ name: Scrape events
 
 on:
   schedule:
-    - cron: "0 */6 * * *"  # Hver 6. time
+    - cron: "17 */6 * * *"  # Hver 6. time, 17 minutter over hel time (UTC)
   workflow_dispatch: {}      # Manuell kjøring
 
 permissions:
