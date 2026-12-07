@@ -1,33 +1,8 @@
 {
-  "generated_at": "2026-12-06T20:38:07.086665+00:00",
-  "total": 1421,
+  "generated_at": "2026-12-07T08:18:58.671054+00:00",
+  "total": 1419,
   "failed_sources": [],
   "events": [
-    {
-      "source": "friskus",
-      "source_id": "friskus-stikk-ut-vinter-2026-12-01-ålesund",
-      "title": "Stikk UT! Vinter",
-      "start_at": "2026-12-01",
-      "end_at": "2027-04-15",
-      "is_free": true,
-      "location_name": "Ålesund kommune",
-      "city": "Ålesund",
-      "organizer": "Ålesund frivilligsentral",
-      "image_url": "https://ucarecdn.com/9e585dac-9bc3-4cc6-850a-5f568c6f1985/-/crop/1910x522/0,65/-/preview/",
-      "url": "https://alesund.friskus.com/events/ab9dde43-e525-4767-9345-c2e6be70270e",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "sport"
-      ]
-    },
     {
       "source": "friskus",
       "source_id": "friskus-338e3950-7597-4d2a-bb68-da497689f9da-19b5e33c-c59c-4d50-a8e2-b89745885b72",
@@ -14530,6 +14505,31 @@
     },
     {
       "source": "friskus",
+      "source_id": "friskus-stikk-ut-vinter-2026-12-01-ålesund",
+      "title": "Stikk UT! Vinter",
+      "start_at": "2026-12-01",
+      "end_at": "2027-04-15",
+      "is_free": true,
+      "location_name": "Ålesund kommune",
+      "city": "Ålesund",
+      "organizer": "Ålesund frivilligsentral",
+      "image_url": "https://ucarecdn.com/9e585dac-9bc3-4cc6-850a-5f568c6f1985/-/crop/1910x522/0,65/-/preview/",
+      "url": "https://alesund.friskus.com/events/ab9dde43-e525-4767-9345-c2e6be70270e",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
       "source_id": "friskus-eb4c899b-fc9a-42b1-a8e5-cf7f74a7b4c5",
       "title": "\"Julete\" dagar på Steinshamn innbyggartorg frå 14 til 18 desember!",
       "start_at": "2026-12-13T08:00:00",
@@ -16243,6 +16243,32 @@
         "pensioner",
         "children",
         "teenager"
+      ],
+      "is_recurring": false,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-oaaLLn5d8sZv1",
+      "title": "Kom deg ut-dagen på Skodje",
+      "start_at": "2027-02-07T12:00:00",
+      "end_at": "2027-02-07T14:00:00",
+      "is_free": true,
+      "location_name": "Skodje",
+      "address": "Skodje, Skodje",
+      "organizer": "DNT Sunnmøre",
+      "image_url": "https://deltagerfiles.blob.core.windows.net/apistorage/event_title_image_633747",
+      "url": "https://alesund.friskus.com/events/dnt/oaaLLn5d8sZv1",
+      "tags": [
+        "friluftsliv",
+        "tur"
+      ],
+      "age_groups": [
+        "senior",
+        "pensioner",
+        "children"
       ],
       "is_recurring": false,
       "category_ids": [
@@ -20361,7 +20387,7 @@
       "latitude": 62.4731855,
       "longitude": 6.1566945,
       "organizer": "Racoon Coffee",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-1.jpeg?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-2.jpeg?class=w768",
       "url": "https://tikkio.com/events/68028-gingerbread-decorating-night",
       "tags": [],
       "age_groups": [],
@@ -21862,7 +21888,7 @@
       "latitude": 62.4407847,
       "longitude": 6.1915121,
       "organizer": "LANGEVÅG RØDE KORS",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-3.jpeg?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-2.jpeg?class=w768",
       "url": "https://tikkio.com/events/67353-di-derre-pa-langevagsdagane",
       "tags": [],
       "age_groups": [],
@@ -23432,50 +23458,6 @@
         "barn"
       ],
       "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-28717-2026-12-06",
-      "title": "Helgeprogram i Atlanterhavsparken – akvarium og vitensenter",
-      "start_at": "2026-12-06",
-      "location_name": "Atlanterhavsparken Akvarium og Vitensenter",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/helgeprogram-i-atlanterhavsparken-akvarium-og-vitensenter-2/?occurrence=2026-12-06",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43013-2026-12-06",
-      "title": "Valeria Duca «Home» – Kunstutstilling på Forum",
-      "start_at": "2026-12-06",
-      "location_name": "Forum Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/valeria-duca-home-kunstutstilling-pa-forum/?occurrence=2026-12-06",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-24474-2026-12-06",
-      "title": "Brettspillkveld",
-      "start_at": "2026-12-06T19:00:00",
-      "end_at": "2026-12-06T23:55:00",
-      "location_name": "O'Connor's Irish Pub",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/brettspillkveld/?occurrence=2026-12-06",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
     },
     {
       "source": "bypatrioten",

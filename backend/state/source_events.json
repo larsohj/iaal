@@ -2,28 +2,6 @@
   "friskus": [
     {
       "source": "friskus",
-      "source_id": "friskus-stikk-ut-vinter-2026-12-01-ålesund",
-      "title": "Stikk UT! Vinter",
-      "start_at": "2026-12-01",
-      "end_at": "2027-04-15",
-      "is_free": true,
-      "location_name": "Ålesund kommune",
-      "city": "Ålesund",
-      "organizer": "Ålesund frivilligsentral",
-      "image_url": "https://ucarecdn.com/9e585dac-9bc3-4cc6-850a-5f568c6f1985/-/crop/1910x522/0,65/-/preview/",
-      "url": "https://alesund.friskus.com/events/ab9dde43-e525-4767-9345-c2e6be70270e",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false
-    },
-    {
-      "source": "friskus",
       "source_id": "friskus-338e3950-7597-4d2a-bb68-da497689f9da-52a06f4b-e055-4edb-a203-d15f61520809",
       "title": "Ressursgruppa til Frivilligsentralane i Ålesund kommune",
       "start_at": "2026-11-02T07:00:00+0000",
@@ -40989,6 +40967,28 @@
     },
     {
       "source": "friskus",
+      "source_id": "friskus-stikk-ut-vinter-2026-12-01-ålesund",
+      "title": "Stikk UT! Vinter",
+      "start_at": "2026-12-01",
+      "end_at": "2027-04-15",
+      "is_free": true,
+      "location_name": "Ålesund kommune",
+      "city": "Ålesund",
+      "organizer": "Ålesund frivilligsentral",
+      "image_url": "https://ucarecdn.com/9e585dac-9bc3-4cc6-850a-5f568c6f1985/-/crop/1910x522/0,65/-/preview/",
+      "url": "https://alesund.friskus.com/events/ab9dde43-e525-4767-9345-c2e6be70270e",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false
+    },
+    {
+      "source": "friskus",
       "source_id": "friskus-eb4c899b-fc9a-42b1-a8e5-cf7f74a7b4c5",
       "title": "\"Julete\" dagar på Steinshamn innbyggartorg frå 14 til 18 desember!",
       "start_at": "2026-12-13T07:00:00+0000",
@@ -44866,6 +44866,29 @@
         "pensioner",
         "children",
         "teenager"
+      ],
+      "is_recurring": false
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-oaaLLn5d8sZv1",
+      "title": "Kom deg ut-dagen på Skodje",
+      "start_at": "2027-02-07T11:00:00.000000Z",
+      "end_at": "2027-02-07T13:00:00.000000Z",
+      "is_free": true,
+      "location_name": "Skodje",
+      "address": "Skodje, Skodje",
+      "organizer": "DNT Sunnmøre",
+      "image_url": "https://deltagerfiles.blob.core.windows.net/apistorage/event_title_image_633747",
+      "url": "https://alesund.friskus.com/events/dnt/oaaLLn5d8sZv1",
+      "tags": [
+        "friluftsliv",
+        "tur"
+      ],
+      "age_groups": [
+        "senior",
+        "pensioner",
+        "children"
       ],
       "is_recurring": false
     },
@@ -61227,7 +61250,7 @@
       "latitude": 62.4731855,
       "longitude": 6.1566945,
       "organizer": "Racoon Coffee",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-1.jpeg?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-2.jpeg?class=w768",
       "url": "https://tikkio.com/events/68028-gingerbread-decorating-night",
       "tags": [],
       "age_groups": [],
@@ -62596,7 +62619,7 @@
       "latitude": 62.4407847,
       "longitude": 6.1915121,
       "organizer": "LANGEVÅG RØDE KORS",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-3.jpeg?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-2.jpeg?class=w768",
       "url": "https://tikkio.com/events/67353-di-derre-pa-langevagsdagane",
       "tags": [],
       "age_groups": [],
@@ -62996,6 +63019,26 @@
       "organizer": "VELLEDALSKORET",
       "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_4bcf0271c9ee055638250b9f0c5057e4.webp?class=w768",
       "url": "https://tikkio.com/events/67480-julenattine-laurdag-1912-kl-2200",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false
+    },
+    {
+      "source": "tikkio",
+      "source_id": "tikkio-39a8d70e6acbc293b90af1da64625d50",
+      "title": "4 ETG på Børsen Scene ",
+      "description": "<p>På laurdag blir stemning med det lokale og nystarta bandet fra Sykkylven, 4.etg.</p><p>Bandet er kanskje nystarta, men karane bak instrumenta og mikrofonane er meget erfarne og har spelt i fleire forskjellige band opp igjennom åra. <br>Dei spelar eit bredt repertoar med latar frå artistar som; Johnny Cash, Elvis Presley, The Eagles, Gary Moore, D.D.E, Helbillies, Eric Clapton og mykje, mykje meir!</p><p>Bandet består av;</p><p>Arnstein Johannessen<br>Gitar og vokal</p><p>Jarle Grøvlen<br>Gitar og vokal</p><p>Peder Lundanes<br>Bass</p><p>Sindre Hellebostad<br>Tromme og vokal</p><p>Tord Bronken<br>Keyboard</p>",
+      "start_at": "2026-12-12T19:30:00+00:00",
+      "end_at": "2026-12-13T01:00:00+00:00",
+      "is_free": false,
+      "price_text": "NOK 250.00",
+      "location_name": "Bankplassen",
+      "city": "Ålesund",
+      "latitude": 62.3917269,
+      "longitude": 6.5803557,
+      "organizer": "Bankplassen",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_7aa9272d32633930586f28738d1e0abd.webp?class=w768",
+      "url": "https://tikkio.com/events/67937-4-etg-pa-borsen-scene",
       "tags": [],
       "age_groups": [],
       "is_recurring": false
@@ -70381,73 +70424,6 @@
     }
   ],
   "odeon": [
-    {
-      "source": "odeon",
-      "source_id": "odeon-5749cdbe-df30-440f-9f8d-0dd4d78e294a",
-      "title": "Velkommen til familien",
-      "description": "Oscar-nominerte Inga Ibsdotter Lilleaas inviterer til julens klammeste og morsomste familieselskap.",
-      "start_at": "2026-12-06T19:40:00Z",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/7b10325ddf2d4aa4996ea5be35707bac.jpg?w=1440&version=EAE45DA652E2A919CB45EC52F0A86F2F",
-      "url": "https://www.odeonkino.no/film/velkommen-til-familien/",
-      "tags": [
-        "luxe",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-5fe44446-34a9-4018-a163-ccba831e5078",
-      "title": "Wild Horse Nine",
-      "start_at": "2026-12-06T20:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/a5c76ccc78e044728366ccf99a51f8a3.jpg?w=1440&version=82D402B0D82CD84473D39498F456DE22",
-      "url": "https://www.odeonkino.no/film/wild-horse-nine/",
-      "tags": [
-        "luxe",
-        "sort komedie",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-a67a6119-14aa-4daa-b090-d06c5847e0a3",
-      "title": "Ebenezer",
-      "start_at": "2026-12-06T20:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
-      "url": "https://www.odeonkino.no/film/ebenezer/",
-      "tags": [
-        "sort komedie",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-d06fc9b9-323f-448f-af0a-b17a4230fcaa",
-      "title": "Violent Night 2",
-      "start_at": "2026-12-06T20:35:00Z",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0caa225ea96340079565ea36468b0ce1.jpg?w=1440&version=A54FFAEE3628A0E3A15B1C03232D85BF",
-      "url": "https://www.odeonkino.no/film/violent-night-2/",
-      "tags": [
-        "isense",
-        "action",
-        "skrekkfilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
     {
       "source": "odeon",
       "source_id": "odeon-a96b8de3-ac4d-4d56-8309-882c972d91a7",
