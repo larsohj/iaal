@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T18:32:37.818404+00:00",
-  "total": 1427,
+  "generated_at": "2026-12-09T11:28:33.613596+00:00",
+  "total": 1508,
   "failed_sources": [],
   "events": [
     {
@@ -25,821 +25,6 @@
       ],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-63b33528-3bbe-4765-b051-f501cbab635e",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2026-12-08T18:30:00",
-      "end_at": "2026-12-08T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-dd4729e3-c08a-4c41-ab7a-b53f6ca3e8d9",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2026-12-15T18:30:00",
-      "end_at": "2026-12-15T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b04715ef-3895-4305-a67e-16b056171654",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2026-12-22T18:30:00",
-      "end_at": "2026-12-22T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-97834f6e-22ce-40f8-97f0-3cb60b8ca0d1",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2026-12-29T18:30:00",
-      "end_at": "2026-12-29T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-219fad23-bf7a-4ed9-9461-a6df8e1fb469",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-01-05T18:30:00",
-      "end_at": "2027-01-05T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-de41eda7-568d-4e35-a994-341af6ac7f67",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-01-12T18:30:00",
-      "end_at": "2027-01-12T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-96799a2d-dea6-4237-93f9-fd069c56e66c",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-01-19T18:30:00",
-      "end_at": "2027-01-19T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-328700e6-fc4e-4fdf-a1c0-0f7c8bf668cc",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-01-26T18:30:00",
-      "end_at": "2027-01-26T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b9736dbd-0dd9-4aba-b1b5-58e2ee71a693",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-02-02T18:30:00",
-      "end_at": "2027-02-02T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-7a6b7b00-6559-44f7-a138-b6d579a39653",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-02-09T18:30:00",
-      "end_at": "2027-02-09T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-f2d9b05f-91dd-48f3-ad19-17799ce66a79",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-02-16T18:30:00",
-      "end_at": "2027-02-16T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-4005e87d-a88e-42c0-b0b0-57ae7b954f46",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-02-23T18:30:00",
-      "end_at": "2027-02-23T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b51dcd82-2a44-4cdf-ab55-ee03ab7af60e",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-03-02T18:30:00",
-      "end_at": "2027-03-02T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-6a0cfb81-b138-472c-a3a7-c28bbaf6eddb",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-03-09T18:30:00",
-      "end_at": "2027-03-09T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-1de93d1c-aa5a-42c6-b94a-4b7009bbfe3d",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-03-16T18:30:00",
-      "end_at": "2027-03-16T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-73abff9a-b7a1-4326-b3ec-a19163e85d82",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-03-23T18:30:00",
-      "end_at": "2027-03-23T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-2959ac92-e907-4ddb-9bad-b965dca12513",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-03-30T18:30:00",
-      "end_at": "2027-03-30T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-869ae4fb-1ae0-47e2-b529-d9a76cf3f13f",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-04-06T18:30:00",
-      "end_at": "2027-04-06T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-70d1fb4a-ac3d-4710-9de4-e644cb6de268",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-04-13T18:30:00",
-      "end_at": "2027-04-13T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-627aa4f6-2006-4d99-8e95-f197de5f2f1b",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-04-20T18:30:00",
-      "end_at": "2027-04-20T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b806240a-5365-492c-bf97-5a3c1c9ce080",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-04-27T18:30:00",
-      "end_at": "2027-04-27T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-238c3d00-9e53-424d-a685-7230f8784f88",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-05-04T18:30:00",
-      "end_at": "2027-05-04T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b773757c-b883-4f5a-94ca-eed56c1efa76",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-05-11T18:30:00",
-      "end_at": "2027-05-11T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-23bd1185-5186-406f-80c0-366ab487fe99",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-05-18T18:30:00",
-      "end_at": "2027-05-18T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-1084dd58-07f4-4af1-a8a9-1e500848cf3d",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-05-25T18:30:00",
-      "end_at": "2027-05-25T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-9bd5f9c4-6ec3-4cf5-945b-c7b985b09e2e",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-06-01T18:30:00",
-      "end_at": "2027-06-01T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b145bc4a-8ec7-496d-a78e-05587e12bea2",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-06-08T18:30:00",
-      "end_at": "2027-06-08T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-493683c9-85e1-40ba-98e9-bcef6578ffd4",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-06-15T18:30:00",
-      "end_at": "2027-06-15T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-81048849-c0aa-4071-a3cc-62b3e98f2fb1",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-06-22T18:30:00",
-      "end_at": "2027-06-22T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-3fa58870-16b4-43a3-9d89-7d5392b83a67",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-06-29T18:30:00",
-      "end_at": "2027-06-29T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3fa816f7-e563-4d1b-9a91-3a5b4eea8bb9-14a98632-33cc-4fee-b833-282f44f509e3",
-      "title": "LHL -Vanntrim på Aspøy",
-      "start_at": "2026-12-08T19:15:00",
-      "end_at": "2026-12-08T21:00:00",
-      "is_free": true,
-      "location_name": "Ålesund",
-      "address": "Aspøy skole",
-      "city": "Ålesund",
-      "organizer": "LHL Ålesund Sula og Giske",
-      "image_url": "https://ucarecdn.com/4781f658-3116-45a5-af31-3cedd1dbefcd/-/crop/3216x1684/378,452/-/preview/",
-      "url": "https://alesund.friskus.com/events/3fa816f7-e563-4d1b-9a91-3a5b4eea8bb9",
-      "tags": [],
-      "age_groups": [
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "bibliotek",
-      "source_id": "bibliotek-33853",
-      "title": "Les Vegas, baby!",
-      "start_at": "2026-12-09T10:30:00",
-      "is_free": true,
-      "location_name": "Moa bibliotek",
-      "city": "Ålesund",
-      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/i7e7771da-66ae-4fb2-a109-5d0ada8496b3/w300/k416cd83a5e3d/les-vegas-moa.png",
-      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33853&lang=1&MId1=18377",
-      "tags": [],
-      "age_groups": [
-        "family"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ],
-      "end_at": "2026-12-09T11:30:00",
-      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
-      "organizer": "Moa Bibliotek"
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-b4adf087-1415-492d-828b-4ca27a074aad-79ea296c-2ab0-467f-aa08-2db657384b43",
-      "title": "Les Vegas, baby!",
-      "start_at": "2027-01-13T10:30:00",
-      "end_at": "2027-01-13T11:30:00",
-      "is_free": true,
-      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
-      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46543209999999,
-      "longitude": 6.3537491,
-      "organizer": "Moa Bibliotek",
-      "image_url": "https://ucarecdn.com/27cd1f22-ba69-4359-bdf3-2032a2ffdbde/-/crop/1920x523/0,152/-/preview/",
-      "url": "https://alesund.friskus.com/events/b4adf087-1415-492d-828b-4ca27a074aad",
-      "tags": [],
-      "age_groups": [
-        "family"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-oaaCFTqf5Oza5",
-      "title": "Onsdagstur: Borgungavla og kaffe på naustet",
-      "start_at": "2026-12-09T11:00:00",
-      "end_at": "2026-12-09T14:00:00",
-      "is_free": false,
-      "location_name": "Ålesund",
-      "city": "Ålesund",
-      "organizer": "DNT Sunnmøre",
-      "image_url": "https://deltagerfiles.blob.core.windows.net/apistorage/event_title_image_630528",
-      "url": "https://alesund.friskus.com/events/dnt/oaaCFTqf5Oza5",
-      "tags": [
-        "friluftsliv",
-        "tur"
-      ],
-      "age_groups": [
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "sport"
-      ]
     },
     {
       "source": "friskus",
@@ -1382,34 +567,11 @@
       "category_ids": []
     },
     {
-      "source": "bibliotek",
-      "source_id": "bibliotek-33687",
+      "source": "friskus",
+      "source_id": "friskus-7b710e7a-a926-4f9f-be94-4fc3feea2f88-1d801335-4512-41fa-90bf-9236e58d9608",
       "title": "Strikkekafé på Ålesund bibliotek",
       "start_at": "2026-12-09T12:00:00",
-      "is_free": true,
-      "location_name": "Ålesund bibliotek",
-      "city": "Ålesund",
-      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/ibdc80dc8-eedf-4725-8980-89f3deb906f4/w300/k96e2d73351c6/528383080_1156380683182511_2996537421956682035_n.jpg",
-      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33687&lang=1&MId1=18377",
-      "tags": [],
-      "age_groups": [
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ],
       "end_at": "2026-12-09T14:00:00",
-      "address": "Keiser Wilhelms g., Ålesund, Norge",
-      "organizer": "Ålesund bibliotek"
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-7b710e7a-a926-4f9f-be94-4fc3feea2f88-d4c2d227-ef0f-48f3-a0f5-b41d2d336223",
-      "title": "Strikkekafé på Ålesund bibliotek",
-      "start_at": "2026-12-16T12:00:00",
-      "end_at": "2026-12-16T14:00:00",
       "is_free": true,
       "location_name": "Ålesund bibliotek",
       "address": "Keiser Wilhelms g., Ålesund, Norge",
@@ -1428,6 +590,29 @@
       "category_ids": [
         "kultur"
       ]
+    },
+    {
+      "source": "bibliotek",
+      "source_id": "bibliotek-33688",
+      "title": "Strikkekafé på Ålesund bibliotek",
+      "start_at": "2026-12-16T12:00:00",
+      "is_free": true,
+      "location_name": "Ålesund bibliotek",
+      "city": "Ålesund",
+      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/ibdc80dc8-eedf-4725-8980-89f3deb906f4/w300/k96e2d73351c6/528383080_1156380683182511_2996537421956682035_n.jpg",
+      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33688&lang=1&MId1=18377",
+      "tags": [],
+      "age_groups": [
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false,
+      "category_ids": [
+        "kultur"
+      ],
+      "end_at": "2026-12-16T14:00:00",
+      "address": "Keiser Wilhelms g., Ålesund, Norge",
+      "organizer": "Ålesund bibliotek"
     },
     {
       "source": "friskus",
@@ -9523,6 +8708,28 @@
     },
     {
       "source": "friskus",
+      "source_id": "friskus-2a3a6636-6bab-4b9d-9259-e994c69d0e31",
+      "title": "Juleavslutning for jobbegjengen på ungdomsklubben Kvalen",
+      "start_at": "2026-12-11T17:00:00",
+      "end_at": "2026-12-11T18:30:00",
+      "is_free": true,
+      "location_name": "Ungdomsklubben Kvalen",
+      "address": "Harøya, Ålesund Municipality, Noreg",
+      "city": "Ålesund",
+      "latitude": 62.76974989999999,
+      "longitude": 6.4415559,
+      "organizer": "Sandøy Frivilligsentral",
+      "image_url": "https://ucarecdn.com/3558bb28-9411-4059-b810-55762e8231c6/-/crop/1080x690/0,237/-/preview/-/resize/x300/-/crop/1100x300/center/",
+      "url": "https://alesund.friskus.com/events/2a3a6636-6bab-4b9d-9259-e994c69d0e31",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
       "source_id": "friskus-63d79c0a-8e18-4d0e-9fd3-3a99a7865cc1",
       "title": "Den store julekonserten",
       "start_at": "2026-12-11T18:30:00",
@@ -13911,6 +13118,702 @@
     },
     {
       "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-dd4729e3-c08a-4c41-ab7a-b53f6ca3e8d9",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2026-12-15T18:30:00",
+      "end_at": "2026-12-15T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b04715ef-3895-4305-a67e-16b056171654",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2026-12-22T18:30:00",
+      "end_at": "2026-12-22T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-97834f6e-22ce-40f8-97f0-3cb60b8ca0d1",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2026-12-29T18:30:00",
+      "end_at": "2026-12-29T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-219fad23-bf7a-4ed9-9461-a6df8e1fb469",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-01-05T18:30:00",
+      "end_at": "2027-01-05T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-de41eda7-568d-4e35-a994-341af6ac7f67",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-01-12T18:30:00",
+      "end_at": "2027-01-12T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-96799a2d-dea6-4237-93f9-fd069c56e66c",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-01-19T18:30:00",
+      "end_at": "2027-01-19T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-328700e6-fc4e-4fdf-a1c0-0f7c8bf668cc",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-01-26T18:30:00",
+      "end_at": "2027-01-26T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b9736dbd-0dd9-4aba-b1b5-58e2ee71a693",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-02-02T18:30:00",
+      "end_at": "2027-02-02T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-7a6b7b00-6559-44f7-a138-b6d579a39653",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-02-09T18:30:00",
+      "end_at": "2027-02-09T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-f2d9b05f-91dd-48f3-ad19-17799ce66a79",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-02-16T18:30:00",
+      "end_at": "2027-02-16T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-4005e87d-a88e-42c0-b0b0-57ae7b954f46",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-02-23T18:30:00",
+      "end_at": "2027-02-23T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b51dcd82-2a44-4cdf-ab55-ee03ab7af60e",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-03-02T18:30:00",
+      "end_at": "2027-03-02T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-6a0cfb81-b138-472c-a3a7-c28bbaf6eddb",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-03-09T18:30:00",
+      "end_at": "2027-03-09T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-1de93d1c-aa5a-42c6-b94a-4b7009bbfe3d",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-03-16T18:30:00",
+      "end_at": "2027-03-16T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-73abff9a-b7a1-4326-b3ec-a19163e85d82",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-03-23T18:30:00",
+      "end_at": "2027-03-23T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-2959ac92-e907-4ddb-9bad-b965dca12513",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-03-30T18:30:00",
+      "end_at": "2027-03-30T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-869ae4fb-1ae0-47e2-b529-d9a76cf3f13f",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-04-06T18:30:00",
+      "end_at": "2027-04-06T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-70d1fb4a-ac3d-4710-9de4-e644cb6de268",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-04-13T18:30:00",
+      "end_at": "2027-04-13T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-627aa4f6-2006-4d99-8e95-f197de5f2f1b",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-04-20T18:30:00",
+      "end_at": "2027-04-20T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b806240a-5365-492c-bf97-5a3c1c9ce080",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-04-27T18:30:00",
+      "end_at": "2027-04-27T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-238c3d00-9e53-424d-a685-7230f8784f88",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-05-04T18:30:00",
+      "end_at": "2027-05-04T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b773757c-b883-4f5a-94ca-eed56c1efa76",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-05-11T18:30:00",
+      "end_at": "2027-05-11T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-23bd1185-5186-406f-80c0-366ab487fe99",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-05-18T18:30:00",
+      "end_at": "2027-05-18T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-1084dd58-07f4-4af1-a8a9-1e500848cf3d",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-05-25T18:30:00",
+      "end_at": "2027-05-25T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-9bd5f9c4-6ec3-4cf5-945b-c7b985b09e2e",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-06-01T18:30:00",
+      "end_at": "2027-06-01T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b145bc4a-8ec7-496d-a78e-05587e12bea2",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-06-08T18:30:00",
+      "end_at": "2027-06-08T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-493683c9-85e1-40ba-98e9-bcef6578ffd4",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-06-15T18:30:00",
+      "end_at": "2027-06-15T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-81048849-c0aa-4071-a3cc-62b3e98f2fb1",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-06-22T18:30:00",
+      "end_at": "2027-06-22T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-3fa58870-16b4-43a3-9d89-7d5392b83a67",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-06-29T18:30:00",
+      "end_at": "2027-06-29T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
       "source_id": "friskus-c7371a6c-ecc6-4dfd-8feb-963bcf4cf72b",
       "title": "Musikk under julestjernen - en julefortelling",
       "start_at": "2026-12-15T18:30:00",
@@ -14279,6 +14182,150 @@
       "is_recurring": false,
       "category_ids": [
         "konsert"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-e2842664-84c2-4c60-bba6-dd8bd6fb1e4c-3b733e04-2769-436c-aa39-793ea8c1d939",
+      "title": "Samlesing i Ålesund bibliotek",
+      "start_at": "2027-01-05T17:00:00",
+      "end_at": "2027-01-05T18:30:00",
+      "is_free": true,
+      "location_name": "Ålesund bibliotek, lokalsamlinga",
+      "address": "Keiser Wilhelms g. 15, 6003 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4714219,
+      "longitude": 6.1549194,
+      "organizer": "Ålesund bibliotek",
+      "image_url": "https://ucarecdn.com/2c2894e4-5ad3-430c-808f-7083d7a79c85/-/crop/2048x559/0,563/-/preview/",
+      "url": "https://alesund.friskus.com/events/e2842664-84c2-4c60-bba6-dd8bd6fb1e4c",
+      "tags": [],
+      "age_groups": [
+        "senior"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-e2842664-84c2-4c60-bba6-dd8bd6fb1e4c-f89e4b8f-418e-4a1d-af88-d7bab564f672",
+      "title": "Samlesing i Ålesund bibliotek",
+      "start_at": "2027-02-02T17:00:00",
+      "end_at": "2027-02-02T18:30:00",
+      "is_free": true,
+      "location_name": "Ålesund bibliotek, lokalsamlinga",
+      "address": "Keiser Wilhelms g. 15, 6003 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4714219,
+      "longitude": 6.1549194,
+      "organizer": "Ålesund bibliotek",
+      "image_url": "https://ucarecdn.com/2c2894e4-5ad3-430c-808f-7083d7a79c85/-/crop/2048x559/0,563/-/preview/",
+      "url": "https://alesund.friskus.com/events/e2842664-84c2-4c60-bba6-dd8bd6fb1e4c",
+      "tags": [],
+      "age_groups": [
+        "senior"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-e2842664-84c2-4c60-bba6-dd8bd6fb1e4c-8abd5884-63de-4ebb-8182-866aa57f75a6",
+      "title": "Samlesing i Ålesund bibliotek",
+      "start_at": "2027-03-02T17:00:00",
+      "end_at": "2027-03-02T18:30:00",
+      "is_free": true,
+      "location_name": "Ålesund bibliotek, lokalsamlinga",
+      "address": "Keiser Wilhelms g. 15, 6003 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4714219,
+      "longitude": 6.1549194,
+      "organizer": "Ålesund bibliotek",
+      "image_url": "https://ucarecdn.com/2c2894e4-5ad3-430c-808f-7083d7a79c85/-/crop/2048x559/0,563/-/preview/",
+      "url": "https://alesund.friskus.com/events/e2842664-84c2-4c60-bba6-dd8bd6fb1e4c",
+      "tags": [],
+      "age_groups": [
+        "senior"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-e2842664-84c2-4c60-bba6-dd8bd6fb1e4c-4e3f25fd-f2de-4f51-8bfb-f976ae7aa74b",
+      "title": "Samlesing i Ålesund bibliotek",
+      "start_at": "2027-04-06T17:00:00",
+      "end_at": "2027-04-06T18:30:00",
+      "is_free": true,
+      "location_name": "Ålesund bibliotek, lokalsamlinga",
+      "address": "Keiser Wilhelms g. 15, 6003 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4714219,
+      "longitude": 6.1549194,
+      "organizer": "Ålesund bibliotek",
+      "image_url": "https://ucarecdn.com/2c2894e4-5ad3-430c-808f-7083d7a79c85/-/crop/2048x559/0,563/-/preview/",
+      "url": "https://alesund.friskus.com/events/e2842664-84c2-4c60-bba6-dd8bd6fb1e4c",
+      "tags": [],
+      "age_groups": [
+        "senior"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-e2842664-84c2-4c60-bba6-dd8bd6fb1e4c-bb694888-846d-4789-ae2d-e5af00344ce2",
+      "title": "Samlesing i Ålesund bibliotek",
+      "start_at": "2027-05-04T17:00:00",
+      "end_at": "2027-05-04T18:30:00",
+      "is_free": true,
+      "location_name": "Ålesund bibliotek, lokalsamlinga",
+      "address": "Keiser Wilhelms g. 15, 6003 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4714219,
+      "longitude": 6.1549194,
+      "organizer": "Ålesund bibliotek",
+      "image_url": "https://ucarecdn.com/2c2894e4-5ad3-430c-808f-7083d7a79c85/-/crop/2048x559/0,563/-/preview/",
+      "url": "https://alesund.friskus.com/events/e2842664-84c2-4c60-bba6-dd8bd6fb1e4c",
+      "tags": [],
+      "age_groups": [
+        "senior"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-e2842664-84c2-4c60-bba6-dd8bd6fb1e4c-d8348aca-1292-4417-824f-295ca09a87ea",
+      "title": "Samlesing i Ålesund bibliotek",
+      "start_at": "2027-06-01T17:00:00",
+      "end_at": "2027-06-01T18:30:00",
+      "is_free": true,
+      "location_name": "Ålesund bibliotek, lokalsamlinga",
+      "address": "Keiser Wilhelms g. 15, 6003 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4714219,
+      "longitude": 6.1549194,
+      "organizer": "Ålesund bibliotek",
+      "image_url": "https://ucarecdn.com/2c2894e4-5ad3-430c-808f-7083d7a79c85/-/crop/2048x559/0,563/-/preview/",
+      "url": "https://alesund.friskus.com/events/e2842664-84c2-4c60-bba6-dd8bd6fb1e4c",
+      "tags": [],
+      "age_groups": [
+        "senior"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur"
       ]
     },
     {
@@ -15578,6 +15625,150 @@
       "tags": [],
       "age_groups": [
         "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-b4adf087-1415-492d-828b-4ca27a074aad-79ea296c-2ab0-467f-aa08-2db657384b43",
+      "title": "Les Vegas, baby!",
+      "start_at": "2027-01-13T10:30:00",
+      "end_at": "2027-01-13T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/27cd1f22-ba69-4359-bdf3-2032a2ffdbde/-/crop/1920x523/0,152/-/preview/",
+      "url": "https://alesund.friskus.com/events/b4adf087-1415-492d-828b-4ca27a074aad",
+      "tags": [],
+      "age_groups": [
+        "family"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-abfea56d-6768-4302-aa47-be5fdd84e438-0ea98044-f7fc-4c71-a859-80a27230b5ef",
+      "title": "Samlesing i Sjøholt bibliotek",
+      "start_at": "2027-01-14T12:00:00",
+      "end_at": "2027-01-14T13:30:00",
+      "is_free": true,
+      "location_name": "Kommunehuset på Sjøholt",
+      "address": "Øyravegen 1, 6240 Ørskog, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4811941,
+      "longitude": 6.814928800000001,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/295d9e84-6222-4237-96b3-8d33d74772d3/-/crop/2048x559/0,206/-/preview/",
+      "url": "https://alesund.friskus.com/events/abfea56d-6768-4302-aa47-be5fdd84e438",
+      "tags": [],
+      "age_groups": [
+        "senior"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-abfea56d-6768-4302-aa47-be5fdd84e438-55b582a9-f56f-4d84-af7c-e1053d33bba7",
+      "title": "Samlesing i Sjøholt bibliotek",
+      "start_at": "2027-02-11T12:00:00",
+      "end_at": "2027-02-11T13:30:00",
+      "is_free": true,
+      "location_name": "Kommunehuset på Sjøholt",
+      "address": "Øyravegen 1, 6240 Ørskog, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4811941,
+      "longitude": 6.814928800000001,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/295d9e84-6222-4237-96b3-8d33d74772d3/-/crop/2048x559/0,206/-/preview/",
+      "url": "https://alesund.friskus.com/events/abfea56d-6768-4302-aa47-be5fdd84e438",
+      "tags": [],
+      "age_groups": [
+        "senior"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-abfea56d-6768-4302-aa47-be5fdd84e438-1f3974a3-850f-4173-9bc0-1dd851098be2",
+      "title": "Samlesing i Sjøholt bibliotek",
+      "start_at": "2027-03-11T12:00:00",
+      "end_at": "2027-03-11T13:30:00",
+      "is_free": true,
+      "location_name": "Kommunehuset på Sjøholt",
+      "address": "Øyravegen 1, 6240 Ørskog, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4811941,
+      "longitude": 6.814928800000001,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/295d9e84-6222-4237-96b3-8d33d74772d3/-/crop/2048x559/0,206/-/preview/",
+      "url": "https://alesund.friskus.com/events/abfea56d-6768-4302-aa47-be5fdd84e438",
+      "tags": [],
+      "age_groups": [
+        "senior"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-abfea56d-6768-4302-aa47-be5fdd84e438-ba2402a4-036b-45d3-91c7-ac05e192c0ca",
+      "title": "Samlesing i Sjøholt bibliotek",
+      "start_at": "2027-04-08T12:00:00",
+      "end_at": "2027-04-08T13:30:00",
+      "is_free": true,
+      "location_name": "Kommunehuset på Sjøholt",
+      "address": "Øyravegen 1, 6240 Ørskog, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4811941,
+      "longitude": 6.814928800000001,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/295d9e84-6222-4237-96b3-8d33d74772d3/-/crop/2048x559/0,206/-/preview/",
+      "url": "https://alesund.friskus.com/events/abfea56d-6768-4302-aa47-be5fdd84e438",
+      "tags": [],
+      "age_groups": [
+        "senior"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-abfea56d-6768-4302-aa47-be5fdd84e438-aa7e3767-012c-4dcb-b984-f0e5ce3e1e20",
+      "title": "Samlesing i Sjøholt bibliotek",
+      "start_at": "2027-05-13T12:00:00",
+      "end_at": "2027-05-13T13:30:00",
+      "is_free": true,
+      "location_name": "Kommunehuset på Sjøholt",
+      "address": "Øyravegen 1, 6240 Ørskog, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4811941,
+      "longitude": 6.814928800000001,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/295d9e84-6222-4237-96b3-8d33d74772d3/-/crop/2048x559/0,206/-/preview/",
+      "url": "https://alesund.friskus.com/events/abfea56d-6768-4302-aa47-be5fdd84e438",
+      "tags": [],
+      "age_groups": [
+        "senior"
       ],
       "is_recurring": true,
       "category_ids": [
@@ -16958,6 +17149,30 @@
       "category_ids": [
         "sport"
       ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-e714c14d-2325-4c18-a161-9c6a90a64da7",
+      "title": "Kodenavn Jakob - Historien om Norges ukjente krigshelt",
+      "start_at": "2027-02-11T18:00:00",
+      "end_at": "2027-02-11T19:00:00",
+      "is_free": true,
+      "location_name": "1.etasje Thon Senter Moa Nye Syd",
+      "address": "Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46554880000001,
+      "longitude": 6.3533709,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/df67ed38-9918-41a0-baf9-a7e0a949d43f/-/crop/1099x300/0,0/-/preview/",
+      "url": "https://alesund.friskus.com/events/e714c14d-2325-4c18-a161-9c6a90a64da7",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false,
+      "category_ids": []
     },
     {
       "source": "friskus",
@@ -20859,7 +21074,7 @@
       "latitude": 62.4731855,
       "longitude": 6.1566945,
       "organizer": "Racoon Coffee",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-1.jpeg?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-3.jpeg?class=w768",
       "url": "https://tikkio.com/events/68028-gingerbread-decorating-night",
       "tags": [],
       "age_groups": [],
@@ -21526,7 +21741,7 @@
       "latitude": 62.4702872,
       "longitude": 6.1533313,
       "organizer": "TERMINALEN BYSCENE AS",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_17697b9328f1e6545f38173e1a0d34fe.webp?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_2314b82849ec50488d8011c3e025ce56.webp?class=w768",
       "url": "https://tikkio.com/events/64795-leprous-terminalen-byscene",
       "tags": [],
       "age_groups": [],
@@ -22447,7 +22662,7 @@
       "latitude": 62.4407847,
       "longitude": 6.1915121,
       "organizer": "LANGEVÅG RØDE KORS",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-3.jpeg?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-2.jpeg?class=w768",
       "url": "https://tikkio.com/events/67353-di-derre-pa-langevagsdagane",
       "tags": [],
       "age_groups": [],
@@ -22692,48 +22907,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "parken",
-      "source_id": "parken-48003-ylvis-calle-20261208T1900",
-      "title": "Ylvis & Calle",
-      "start_at": "2026-12-08T19:00:00",
-      "end_at": "2026-12-08T20:15:00",
-      "location_name": "Parken kulturhus – Hovedscene",
-      "city": "Ålesund",
-      "organizer": "Et juleshow",
-      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F48003%2Fweb-square.webp?version=d3cBCvZECkbuW0DhWI31zQ==",
-      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/48003/96985/",
-      "tags": [
-        "humor",
-        "få billetter igjen"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "humor"
-      ]
-    },
-    {
-      "source": "parken",
-      "source_id": "parken-48003-ylvis-calle-20261208T2100",
-      "title": "Ylvis & Calle",
-      "start_at": "2026-12-08T21:00:00",
-      "end_at": "2026-12-08T22:30:00",
-      "location_name": "Parken kulturhus – Hovedscene",
-      "city": "Ålesund",
-      "organizer": "Et juleshow",
-      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F48003%2Fweb-square.webp?version=d3cBCvZECkbuW0DhWI31zQ==",
-      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/48003/97572/",
-      "tags": [
-        "humor",
-        "få billetter igjen"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "humor"
-      ]
     },
     {
       "source": "parken",
@@ -23773,7 +23946,8 @@
       "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F45656%2Fweb-square.webp?version=0OEAN8YwQvJA2Iq3Ejkrtg==",
       "url": "https://www.parkenkulturhus.no/program/45656-pulse-of-floyd/",
       "tags": [
-        "konsert"
+        "konsert",
+        "få billetter igjen"
       ],
       "age_groups": [],
       "is_recurring": false,
@@ -23951,7 +24125,6 @@
       "is_free": true,
       "location_name": "Moa bibliotek",
       "city": "Ålesund",
-      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/id1420dd9-df39-4c8e-b20f-54317b73e1c1/w300/k388147666bd4/fole-kjekt-a-vere-sosial-og-digital-ein-datakafe-for-seniorar-host-26.png",
       "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33615&lang=1&MId1=18377",
       "tags": [],
       "age_groups": [],
@@ -24016,114 +24189,6 @@
         "kultur"
       ],
       "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43013-2026-12-08",
-      "title": "Valeria Duca «Home» – Kunstutstilling på Forum",
-      "start_at": "2026-12-08",
-      "location_name": "Forum Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/valeria-duca-home-kunstutstilling-pa-forum/?occurrence=2026-12-08",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-42629-2026-12-08",
-      "title": "Julekonsert Spjelkavik kirke",
-      "start_at": "2026-12-08T19:00:00",
-      "end_at": "2026-12-08T21:00:00",
-      "location_name": "Spjelkavik kirke",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/julekonsert-spjelkavik-kirke/?occurrence=2026-12-08",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-42654-2026-12-08",
-      "title": "Filosofisk samtalerom – Å være bevisst",
-      "start_at": "2026-12-08T19:00:00",
-      "end_at": "2026-12-08T21:00:00",
-      "location_name": "Humanismens hus",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/filosofisk-samtalerom-a-vare-bevisst/?occurrence=2026-12-08",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-42675-2026-12-08",
-      "title": "Ylvis & Calle: Et juleshow",
-      "start_at": "2026-12-08T19:00:00",
-      "end_at": "2026-12-08T20:30:00",
-      "location_name": "Parken kulturhus",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/ylvis-calle-et-juleshow/?occurrence=2026-12-08",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-41689-2026-12-08",
-      "title": "Fotball – JoinUs",
-      "start_at": "2026-12-08T20:00:00",
-      "end_at": "2026-12-08T21:30:00",
-      "location_name": "Color Line Stadion",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/fotball-joinus/?occurrence=2026-12-08",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-44805-2026-12-08",
-      "title": "EKSTRA // Ylvis & Calle: Et juleshow",
-      "start_at": "2026-12-08T21:00:00",
-      "end_at": "2026-12-08T22:30:00",
-      "location_name": "Parken kulturhus",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/ylvis-calle-et-juleshow-789/?occurrence=2026-12-08",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43299-2026-12-09",
-      "title": "Julefrokost på Skansekaia",
-      "start_at": "2026-12-09T07:00:00",
-      "end_at": "2026-12-09T09:30:00",
-      "location_name": "Quality Hotel Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/julefrokost-pa-skansekaia/?occurrence=2026-12-09",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
     },
     {
       "source": "bypatrioten",
@@ -24228,6 +24293,22 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
+    },
+    {
+      "source": "bypatrioten",
+      "source_id": "bypatrioten-42507-2026-12-09-1796839200",
+      "title": "Brosundet ETTER SEKS – konsert foran peisen",
+      "start_at": "2026-12-09T18:00:00",
+      "end_at": "2026-12-09T20:00:00",
+      "location_name": "Hotel Brosundet",
+      "city": "Ålesund",
+      "url": "https://bypatrioten.com/event/brosundet-etter-seks-5-677/?occurrence=2026-12-09&time=1796839200",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "konsert"
+      ]
     },
     {
       "source": "bypatrioten",
@@ -24434,22 +24515,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-42507-2026-12-10-1796925600",
-      "title": "Brosundet ETTER SEKS – konsert foran peisen",
-      "start_at": "2026-12-10T18:00:00",
-      "end_at": "2026-12-10T20:00:00",
-      "location_name": "Hotel Brosundet",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/brosundet-etter-seks-5-677/?occurrence=2026-12-10&time=1796925600",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
     },
     {
       "source": "bypatrioten",
@@ -25192,6 +25257,20 @@
     },
     {
       "source": "bypatrioten",
+      "source_id": "bypatrioten-44919-2026-12-13",
+      "title": "KreativKlynge Atelierfellesskap – Art Open Ålesund 2026",
+      "start_at": "2026-12-13T12:00:00",
+      "end_at": "2026-12-13T16:00:00",
+      "location_name": "Kreativklynge",
+      "city": "Ålesund",
+      "url": "https://bypatrioten.com/event/kreativklynge-atelierfellesskap-art-open-alesund-2026/?occurrence=2026-12-13",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "bypatrioten",
       "source_id": "bypatrioten-40563-2026-12-13-1797166800",
       "title": "Julemarkedet i Ålesund sentrum 2026",
       "start_at": "2026-12-13T13:00:00",
@@ -25217,6 +25296,22 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
+    },
+    {
+      "source": "bypatrioten",
+      "source_id": "bypatrioten-44921-2026-12-13",
+      "title": "Grafikkverksted – Lag ditt eget trykk, inspirert av grafikken til Dronning Sonja",
+      "start_at": "2026-12-13T13:00:00",
+      "end_at": "2026-12-13T16:00:00",
+      "location_name": "Khåk Kunsthall",
+      "city": "Ålesund",
+      "url": "https://bypatrioten.com/event/grafikkverksted-lag-ditt-eget-trykk-inspirert-av-grafikken-til-dronning-sonja/?occurrence=2026-12-13",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kultur"
+      ]
     },
     {
       "source": "bypatrioten",
@@ -25411,6 +25506,22 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
+    },
+    {
+      "source": "bypatrioten",
+      "source_id": "bypatrioten-44816-2026-12-14",
+      "title": "Hobbyverkstad på Sjøholt bibliotek",
+      "start_at": "2026-12-14T14:30:00",
+      "end_at": "2026-12-14T16:00:00",
+      "location_name": "Sjøholt bibliotek",
+      "city": "Ålesund",
+      "url": "https://bypatrioten.com/event/hobbyverkstad-pa-sjoholt-bibliotek/?occurrence=2026-12-14",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kultur"
+      ]
     },
     {
       "source": "bypatrioten",
@@ -25777,6 +25888,20 @@
     },
     {
       "source": "bypatrioten",
+      "source_id": "bypatrioten-44820-2026-12-16",
+      "title": "Lesesirkel for ungdom: Ord som treffer",
+      "start_at": "2026-12-16T15:00:00",
+      "end_at": "2026-12-16T16:30:00",
+      "location_name": "Fellesverket Ålesund",
+      "city": "Ålesund",
+      "url": "https://bypatrioten.com/event/lesesirkel-for-ungdom-ord-som-treffer/?occurrence=2026-12-16",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "bypatrioten",
       "source_id": "bypatrioten-32363-2026-12-16",
       "title": "Mental Helse Skodje og Ørskog",
       "start_at": "2026-12-16T17:00:00",
@@ -25788,6 +25913,22 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
+    },
+    {
+      "source": "bypatrioten",
+      "source_id": "bypatrioten-42507-2026-12-16-1797444000",
+      "title": "Brosundet ETTER SEKS – konsert foran peisen",
+      "start_at": "2026-12-16T18:00:00",
+      "end_at": "2026-12-16T20:00:00",
+      "location_name": "Hotel Brosundet",
+      "city": "Ålesund",
+      "url": "https://bypatrioten.com/event/brosundet-etter-seks-5-677/?occurrence=2026-12-16&time=1797444000",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "konsert"
+      ]
     },
     {
       "source": "bypatrioten",
@@ -25952,22 +26093,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-42507-2026-12-17-1797530400",
-      "title": "Brosundet ETTER SEKS – konsert foran peisen",
-      "start_at": "2026-12-17T18:00:00",
-      "end_at": "2026-12-17T20:00:00",
-      "location_name": "Hotel Brosundet",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/brosundet-etter-seks-5-677/?occurrence=2026-12-17&time=1797530400",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
     },
     {
       "source": "bypatrioten",
@@ -26420,6 +26545,22 @@
     },
     {
       "source": "bypatrioten",
+      "source_id": "bypatrioten-44818-2026-12-19",
+      "title": "LIVE MUSIKKQUIZ PÅ DAMP!",
+      "start_at": "2026-12-19T19:30:00",
+      "end_at": "2026-12-19T23:00:00",
+      "location_name": "Dampsentralen",
+      "city": "Ålesund",
+      "url": "https://bypatrioten.com/event/live-musikkquiz-pa-damp/?occurrence=2026-12-19",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kultur"
+      ]
+    },
+    {
+      "source": "bypatrioten",
       "source_id": "bypatrioten-42358-2026-12-19",
       "title": "Darling West: Lights – Juleturné 2026",
       "start_at": "2026-12-19T20:00:00",
@@ -26746,6 +26887,22 @@
       "is_recurring": false,
       "category_ids": [
         "sport"
+      ]
+    },
+    {
+      "source": "bypatrioten",
+      "source_id": "bypatrioten-44816-2026-12-21",
+      "title": "Hobbyverkstad på Sjøholt bibliotek",
+      "start_at": "2026-12-21T14:30:00",
+      "end_at": "2026-12-21T16:00:00",
+      "location_name": "Sjøholt bibliotek",
+      "city": "Ålesund",
+      "url": "https://bypatrioten.com/event/hobbyverkstad-pa-sjoholt-bibliotek/?occurrence=2026-12-21",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kultur"
       ]
     },
     {
@@ -27312,22 +27469,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-42507-2026-12-26-1798308000",
-      "title": "Brosundet ETTER SEKS – konsert foran peisen",
-      "start_at": "2026-12-26T18:00:00",
-      "end_at": "2026-12-26T20:00:00",
-      "location_name": "Hotel Brosundet",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/brosundet-etter-seks-5-677/?occurrence=2026-12-26&time=1798308000",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-41951-2026-12-26",
       "title": "Romjulsdans på Skansekaia",
       "start_at": "2026-12-26T20:00:00",
@@ -27762,38 +27903,8 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-42507-2026-12-29-1798567200",
-      "title": "Brosundet ETTER SEKS – konsert foran peisen",
-      "start_at": "2026-12-29T18:00:00",
-      "end_at": "2026-12-29T20:00:00",
-      "location_name": "Hotel Brosundet",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/brosundet-etter-seks-5-677/?occurrence=2026-12-29&time=1798567200",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-44216-2026-12-29",
-      "title": "Singeltreff Ålesund, Romjulsspesial 30-45 år",
-      "start_at": "2026-12-29T19:30:00",
-      "end_at": "2026-12-29T23:00:00",
-      "location_name": "",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/singeltreff-alesund-romjulsspesial-30-45-ar/?occurrence=2026-12-29",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-44046-2026-12-29",
-      "title": "Singeltreff Ålesund romjulsfest",
+      "title": "Singeltreff Ålesund, ROMJULSSPESIAL , 30-45 år",
       "start_at": "2026-12-29T20:00:00",
       "end_at": "2026-12-29T23:00:00",
       "location_name": "Thon Hotel Ålesund",
@@ -27893,6 +28004,22 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
+    },
+    {
+      "source": "bypatrioten",
+      "source_id": "bypatrioten-42507-2026-12-30-1798653600",
+      "title": "Brosundet ETTER SEKS – konsert foran peisen",
+      "start_at": "2026-12-30T18:00:00",
+      "end_at": "2026-12-30T20:00:00",
+      "location_name": "Hotel Brosundet",
+      "city": "Ålesund",
+      "url": "https://bypatrioten.com/event/brosundet-etter-seks-5-677/?occurrence=2026-12-30&time=1798653600",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "konsert"
+      ]
     },
     {
       "source": "bypatrioten",
@@ -28167,193 +28294,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-df0ea496-9244-4411-b525-1e6a8e4bd7c8",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "start_at": "2026-12-08T20:15:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
-      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
-      "tags": [
-        "luxe",
-        "action",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-df362b5c-b04c-4200-a46e-d50f739c3700",
-      "title": "Ebenezer",
-      "start_at": "2026-12-08T20:30:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
-      "url": "https://www.odeonkino.no/film/ebenezer/",
-      "tags": [
-        "sort komedie",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-64cf0c80-b9da-470a-93c4-7502a551ba56",
-      "title": "Wild Horse Nine",
-      "start_at": "2026-12-08T20:45:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/a5c76ccc78e044728366ccf99a51f8a3.jpg?w=1440&version=82D402B0D82CD84473D39498F456DE22",
-      "url": "https://www.odeonkino.no/film/wild-horse-nine/",
-      "tags": [
-        "luxe",
-        "sort komedie",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-e0ce9fc2-c024-4b57-a225-da02b47e3795",
-      "title": "Violent Night 2",
-      "start_at": "2026-12-08T21:10:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0caa225ea96340079565ea36468b0ce1.jpg?w=1440&version=A54FFAEE3628A0E3A15B1C03232D85BF",
-      "url": "https://www.odeonkino.no/film/violent-night-2/",
-      "tags": [
-        "isense",
-        "action",
-        "skrekkfilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-5415c2f0-f220-4134-9d8d-2978bc845908",
-      "title": "Pensjonskuppet",
-      "description": "Årets villeste komedie!",
-      "start_at": "2026-12-09T12:00:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15cc2d5b62ab48d4a8408cd332b400d3.jpg?w=1440&version=03F71CCE2C2D36F23AF7C505F8C7D18D",
-      "url": "https://www.odeonkino.no/film/pensjonskuppet/",
-      "tags": [
-        "luxe",
-        "komedie"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-81df64a8-f9c9-4adf-bf7b-37faef6e9409",
-      "title": "Mysteriepakken",
-      "start_at": "2026-12-09T12:00:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/8bc5d963027843f99557b048c8e2eda5.jpg?w=1440&version=39F8AAFC0D79FE4CD69477F1C4924806",
-      "url": "https://www.odeonkino.no/film/mysteriepakken/",
-      "tags": [
-        "luxe",
-        "familiefilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-dfda3836-a7b3-425b-936d-070b0fbf75e0",
-      "title": "Velkommen til familien",
-      "description": "Oscar-nominerte Inga Ibsdotter Lilleaas inviterer til julens klammeste og morsomste familieselskap.",
-      "start_at": "2026-12-09T12:00:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/7b10325ddf2d4aa4996ea5be35707bac.jpg?w=1440&version=EAE45DA652E2A919CB45EC52F0A86F2F",
-      "url": "https://www.odeonkino.no/film/velkommen-til-familien/",
-      "tags": [
-        "isense",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-e1561ac0-afdc-4456-ad52-8a1b78aac66c",
-      "title": "Wild Horse Nine",
-      "start_at": "2026-12-09T12:00:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/a5c76ccc78e044728366ccf99a51f8a3.jpg?w=1440&version=82D402B0D82CD84473D39498F456DE22",
-      "url": "https://www.odeonkino.no/film/wild-horse-nine/",
-      "tags": [
-        "luxe",
-        "sort komedie",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-c87b7483-11ff-43fd-8b2b-91536e9fe166",
-      "title": "Jul med Astrid Lindgren",
-      "description": "Opplev en magisk jul med Astrid Lindgrens klassiske figurer som Emil, Kajsa Kavat og Per Pusling i et hjertevarmt juleeventyr for hele familien.",
-      "start_at": "2026-12-09T12:10:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/80695c1ac5994dff99e41d5b6f02033f.jpg?w=1440&version=06A590A8CDD99CC65F945890E6F7E82B",
-      "url": "https://www.odeonkino.no/film/jul-med-astrid-lindgren/",
-      "tags": [
-        "animasjon",
-        "barnefilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
     },
     {
       "source": "odeon",
@@ -30268,6 +30208,1550 @@
     },
     {
       "source": "odeon",
+      "source_id": "odeon-dbbf49e6-0b60-4604-b281-b3b71fbe7b4b",
+      "title": "Sauen Shaun - Gårdens fårbannelse",
+      "description": "Sauen Shaun er tilbake!",
+      "start_at": "2026-12-13T10:30:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/cdda04cb28f548cc9dcabc336fcdfa0c.jpg?w=1440&version=0E5A7F8E2FD499042FCDFDB403C793A5",
+      "url": "https://www.odeonkino.no/film/sauen-shaun-gardens-farbannelse/",
+      "tags": [
+        "familiefilm",
+        "animasjon",
+        "barnefilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-9791a879-e0d0-497a-ac78-05055b49a12d",
+      "title": "Jul med Astrid Lindgren",
+      "description": "Opplev en magisk jul med Astrid Lindgrens klassiske figurer som Emil, Kajsa Kavat og Per Pusling i et hjertevarmt juleeventyr for hele familien.",
+      "start_at": "2026-12-13T10:45:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/80695c1ac5994dff99e41d5b6f02033f.jpg?w=1440&version=06A590A8CDD99CC65F945890E6F7E82B",
+      "url": "https://www.odeonkino.no/film/jul-med-astrid-lindgren/",
+      "tags": [
+        "luxe",
+        "animasjon",
+        "barnefilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-e65ae3c7-b4f1-4190-943a-f55a3370bf85",
+      "title": "Hexe: det magiske riket",
+      "start_at": "2026-12-13T10:45:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/b86f0e379cb14d4c8bf5b1ee8ded36b4.jpg?w=1440&version=3F6DE4BC51E1ABF2044B1889C6BEF005",
+      "url": "https://www.odeonkino.no/film/hexe-det-magiske-riket/",
+      "tags": [
+        "luxe",
+        "animasjon",
+        "familiefilm",
+        "eventyr",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-f9d25852-7953-4916-ae1c-bf82598176f0",
+      "title": "Katten med hatten",
+      "description": "Møt Katten med hatten – som du aldri har sett ham før! I den vidunderlig fantasifulle ånden til Dr. Seuss kommer Katten med hatten til det store lerretet i sin første animerte helaftens spillefilm – et helt nytt, episk eventyr med en skarp vri, der rampestreker, magi og kaos råder",
+      "start_at": "2026-12-13T10:45:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e93bac4161b64a40a3b5853700e96999.jpg?w=1440&version=4FE0ED62045BEFD6BDB726270B7F9555",
+      "url": "https://www.odeonkino.no/film/katten-med-hatten/",
+      "tags": [
+        "familiefilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-69b4981c-68f2-4d3c-9ff3-564a7441f1a2",
+      "title": "Julenissens verksted",
+      "start_at": "2026-12-13T11:00:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
+      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
+      "tags": [
+        "isense",
+        "familiefilm",
+        "barnefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-9869db33-092d-4851-9cd6-853d8b12f9a9",
+      "title": "Asterix: Kongeriket Nubia",
+      "start_at": "2026-12-13T11:45:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/3267edecd53742249eca95a481460fc2.jpg?w=1440&version=3A6A5D694A295888C41E70801A0EBC23",
+      "url": "https://www.odeonkino.no/film/asterix-kongeriket-nubia/",
+      "tags": [
+        "luxe",
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-8e41242b-e3da-4cf1-b01d-3b634f5956a0",
+      "title": "Mysteriepakken",
+      "start_at": "2026-12-13T12:30:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/8bc5d963027843f99557b048c8e2eda5.jpg?w=1440&version=39F8AAFC0D79FE4CD69477F1C4924806",
+      "url": "https://www.odeonkino.no/film/mysteriepakken/",
+      "tags": [
+        "luxe",
+        "familiefilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-4389a402-d7cd-4c01-b550-bb116023960e",
+      "title": "Julenissens verksted",
+      "start_at": "2026-12-13T13:00:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
+      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
+      "tags": [
+        "isense",
+        "familiefilm",
+        "barnefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-c815d064-2ec1-44a5-b76e-b6e07b002a44",
+      "title": "Hexe: det magiske riket",
+      "start_at": "2026-12-13T13:15:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/b86f0e379cb14d4c8bf5b1ee8ded36b4.jpg?w=1440&version=3F6DE4BC51E1ABF2044B1889C6BEF005",
+      "url": "https://www.odeonkino.no/film/hexe-det-magiske-riket/",
+      "tags": [
+        "luxe",
+        "animasjon",
+        "familiefilm",
+        "eventyr",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-e79670aa-66bf-4faa-8183-456a4e2e827f",
+      "title": "Katten med hatten",
+      "description": "Møt Katten med hatten – som du aldri har sett ham før! I den vidunderlig fantasifulle ånden til Dr. Seuss kommer Katten med hatten til det store lerretet i sin første animerte helaftens spillefilm – et helt nytt, episk eventyr med en skarp vri, der rampestreker, magi og kaos råder",
+      "start_at": "2026-12-13T13:15:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e93bac4161b64a40a3b5853700e96999.jpg?w=1440&version=4FE0ED62045BEFD6BDB726270B7F9555",
+      "url": "https://www.odeonkino.no/film/katten-med-hatten/",
+      "tags": [
+        "familiefilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-4787330d-eef4-460a-a281-fc27524d1c69",
+      "title": "Asterix: Kongeriket Nubia",
+      "start_at": "2026-12-13T14:00:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/3267edecd53742249eca95a481460fc2.jpg?w=1440&version=3A6A5D694A295888C41E70801A0EBC23",
+      "url": "https://www.odeonkino.no/film/asterix-kongeriket-nubia/",
+      "tags": [
+        "luxe",
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-e38cde17-85c5-49df-af3b-6f2fb74cd9d1",
+      "title": "Mysteriepakken",
+      "start_at": "2026-12-13T14:45:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/8bc5d963027843f99557b048c8e2eda5.jpg?w=1440&version=39F8AAFC0D79FE4CD69477F1C4924806",
+      "url": "https://www.odeonkino.no/film/mysteriepakken/",
+      "tags": [
+        "luxe",
+        "familiefilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-13a9dcc3-2f8e-4b8d-895e-66cd7a719a2c",
+      "title": "Hexe: det magiske riket",
+      "start_at": "2026-12-13T15:00:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/b86f0e379cb14d4c8bf5b1ee8ded36b4.jpg?w=1440&version=3F6DE4BC51E1ABF2044B1889C6BEF005",
+      "url": "https://www.odeonkino.no/film/hexe-det-magiske-riket/",
+      "tags": [
+        "animasjon",
+        "familiefilm",
+        "eventyr",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-6b4e4c16-d74c-41d5-ae89-6b50812df9d0",
+      "title": "Julenissens verksted",
+      "start_at": "2026-12-13T15:00:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
+      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
+      "tags": [
+        "isense",
+        "familiefilm",
+        "barnefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-149e8751-1973-490a-bf14-73228ed53f77",
+      "title": "Stargate - en julefortelling",
+      "description": "Når pappa svikter, selger Ronja og Melissa juletrær – med håp, mot og magi blir det likevel en jul å drømme om.",
+      "start_at": "2026-12-13T15:45:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1b6bd965ffb14e28859c05ddfabbbce7.jpg?w=1440&version=057B6D68E808FE5FF4FAF2CCD5018919",
+      "url": "https://www.odeonkino.no/film/stargate-en-julefortelling/",
+      "tags": [
+        "luxe",
+        "familiefilm",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-9b6d0306-6472-4e74-bf85-f24dc2bd123e",
+      "title": "Katten med hatten",
+      "description": "Møt Katten med hatten – som du aldri har sett ham før! I den vidunderlig fantasifulle ånden til Dr. Seuss kommer Katten med hatten til det store lerretet i sin første animerte helaftens spillefilm – et helt nytt, episk eventyr med en skarp vri, der rampestreker, magi og kaos råder",
+      "start_at": "2026-12-13T15:45:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e93bac4161b64a40a3b5853700e96999.jpg?w=1440&version=4FE0ED62045BEFD6BDB726270B7F9555",
+      "url": "https://www.odeonkino.no/film/katten-med-hatten/",
+      "tags": [
+        "familiefilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-c70f295c-e48f-42e0-b669-97b8b4c57ce8",
+      "title": "Asterix: Kongeriket Nubia",
+      "start_at": "2026-12-13T16:15:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/3267edecd53742249eca95a481460fc2.jpg?w=1440&version=3A6A5D694A295888C41E70801A0EBC23",
+      "url": "https://www.odeonkino.no/film/asterix-kongeriket-nubia/",
+      "tags": [
+        "luxe",
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-45584248-77b7-4454-b5ce-e0d310171846",
+      "title": "You Can See Everything",
+      "start_at": "2026-12-13T17:00:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2b118f8cce79421998b4443e38a6cda8.jpg?w=1440&version=736D6B0C6724FDCAEF3E7D19123626F5",
+      "url": "https://www.odeonkino.no/film/you-can-see-everything/",
+      "tags": [
+        "luxe",
+        "dokumentar",
+        "biografi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-54dfa3e5-c203-4ea9-9b67-f23689f8c5bc",
+      "title": "Julenissens verksted",
+      "start_at": "2026-12-13T17:00:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
+      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
+      "tags": [
+        "isense",
+        "familiefilm",
+        "barnefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-2553383e-0ce0-4df3-9051-f92f726cedfc",
+      "title": "Pensjonskuppet",
+      "description": "Årets villeste komedie!",
+      "start_at": "2026-12-13T17:30:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15cc2d5b62ab48d4a8408cd332b400d3.jpg?w=1440&version=03F71CCE2C2D36F23AF7C505F8C7D18D",
+      "url": "https://www.odeonkino.no/film/pensjonskuppet/",
+      "tags": [
+        "komedie"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-97e1b65a-0f25-4ff4-9bd6-d19dd6c30441",
+      "title": "Focker In-Law",
+      "start_at": "2026-12-13T18:00:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/c8dbf5ce369d4c4bac79002ba0230e3a.jpg?w=1440&version=CC293F06BA153DD5A6CAE02660EFB211",
+      "url": "https://www.odeonkino.no/film/focker-in-law/",
+      "tags": [
+        "luxe",
+        "komedie"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-6cac79d8-a828-4459-97fe-5928095fabad",
+      "title": "Ebenezer",
+      "start_at": "2026-12-13T18:15:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
+      "url": "https://www.odeonkino.no/film/ebenezer/",
+      "tags": [
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-8138255e-5201-46e1-8159-0ec6928f9c9d",
+      "title": "Violent Night 2",
+      "start_at": "2026-12-13T18:30:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0caa225ea96340079565ea36468b0ce1.jpg?w=1440&version=A54FFAEE3628A0E3A15B1C03232D85BF",
+      "url": "https://www.odeonkino.no/film/violent-night-2/",
+      "tags": [
+        "luxe",
+        "action",
+        "skrekkfilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-baf82b1f-2b4b-4fb6-8b44-53d8754d15d9",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "start_at": "2026-12-13T19:00:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
+      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
+      "tags": [
+        "isense",
+        "action",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-b1c740d4-67cb-4972-8126-78a4e5e19b3b",
+      "title": "Focker In-Law",
+      "start_at": "2026-12-13T20:00:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/c8dbf5ce369d4c4bac79002ba0230e3a.jpg?w=1440&version=CC293F06BA153DD5A6CAE02660EFB211",
+      "url": "https://www.odeonkino.no/film/focker-in-law/",
+      "tags": [
+        "komedie"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-899fb2a5-ab8c-4e34-9f3d-42d82e223a98",
+      "title": "Velkommen til familien",
+      "description": "Oscar-nominerte Inga Ibsdotter Lilleaas inviterer til julens klammeste og morsomste familieselskap.",
+      "start_at": "2026-12-13T20:30:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/7b10325ddf2d4aa4996ea5be35707bac.jpg?w=1440&version=EAE45DA652E2A919CB45EC52F0A86F2F",
+      "url": "https://www.odeonkino.no/film/velkommen-til-familien/",
+      "tags": [
+        "luxe",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-13347bf2-c869-4fc7-bb0d-0123bd64b9d7",
+      "title": "Wild Horse Nine",
+      "start_at": "2026-12-13T20:50:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/a5c76ccc78e044728366ccf99a51f8a3.jpg?w=1440&version=82D402B0D82CD84473D39498F456DE22",
+      "url": "https://www.odeonkino.no/film/wild-horse-nine/",
+      "tags": [
+        "luxe",
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-34f97491-58bc-4ab1-9a10-a313d30a2f4e",
+      "title": "Violent Night 2",
+      "start_at": "2026-12-13T21:00:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0caa225ea96340079565ea36468b0ce1.jpg?w=1440&version=A54FFAEE3628A0E3A15B1C03232D85BF",
+      "url": "https://www.odeonkino.no/film/violent-night-2/",
+      "tags": [
+        "action",
+        "skrekkfilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-91203196-ac96-4081-953c-29689fc01153",
+      "title": "Ebenezer",
+      "start_at": "2026-12-13T21:00:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
+      "url": "https://www.odeonkino.no/film/ebenezer/",
+      "tags": [
+        "luxe",
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-17843f83-f665-40d1-bf01-7ee23e939d29",
+      "title": "Focker In-Law",
+      "start_at": "2026-12-14T12:00:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/c8dbf5ce369d4c4bac79002ba0230e3a.jpg?w=1440&version=CC293F06BA153DD5A6CAE02660EFB211",
+      "url": "https://www.odeonkino.no/film/focker-in-law/",
+      "tags": [
+        "isense",
+        "komedie"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-4c76c9d5-5108-4de7-8d96-27cac2516832",
+      "title": "Julenissens verksted",
+      "start_at": "2026-12-14T12:15:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
+      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
+      "tags": [
+        "familiefilm",
+        "barnefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-725bc579-8e34-4d32-867c-9739a8fbd879",
+      "title": "Markens grøde",
+      "description": "Hans Petter Moland bringer Knut Hamsuns udødelige mesterverk Markens grøde til det store lerretet",
+      "start_at": "2026-12-14T12:15:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/ed68a212c5d64d08884a312bff232c7b.jpg?w=1440&version=E2B795DA436F583A0962792CC84266AA",
+      "url": "https://www.odeonkino.no/film/markens-grode/",
+      "tags": [
+        "luxe",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-88578ed5-977d-466a-a714-43608e4f5b18",
+      "title": "Wild Horse Nine",
+      "start_at": "2026-12-14T12:30:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/a5c76ccc78e044728366ccf99a51f8a3.jpg?w=1440&version=82D402B0D82CD84473D39498F456DE22",
+      "url": "https://www.odeonkino.no/film/wild-horse-nine/",
+      "tags": [
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-7f43f53c-7366-4c79-a700-3a52bbcda68f",
+      "title": "Ebenezer",
+      "start_at": "2026-12-14T13:15:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
+      "url": "https://www.odeonkino.no/film/ebenezer/",
+      "tags": [
+        "luxe",
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-106ae239-e539-4320-b427-e80acc621d0b",
+      "title": "You Can See Everything",
+      "start_at": "2026-12-14T13:30:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2b118f8cce79421998b4443e38a6cda8.jpg?w=1440&version=736D6B0C6724FDCAEF3E7D19123626F5",
+      "url": "https://www.odeonkino.no/film/you-can-see-everything/",
+      "tags": [
+        "luxe",
+        "dokumentar",
+        "biografi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-51e9d5bb-c3c0-462c-aba6-2d53a3645b1f",
+      "title": "Julenissens verksted",
+      "start_at": "2026-12-14T14:15:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
+      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
+      "tags": [
+        "familiefilm",
+        "barnefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-253da256-470d-452e-a55f-669f756e2357",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "start_at": "2026-12-14T14:30:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
+      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
+      "tags": [
+        "isense",
+        "action",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-aa7c7d18-69c1-45ca-963f-b2d423b68a1e",
+      "title": "Julenissens verksted",
+      "start_at": "2026-12-14T15:15:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
+      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
+      "tags": [
+        "familiefilm",
+        "barnefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-3bce368f-8094-4d6b-8646-f0d33a94fca4",
+      "title": "Pensjonskuppet",
+      "description": "Årets villeste komedie!",
+      "start_at": "2026-12-14T15:45:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15cc2d5b62ab48d4a8408cd332b400d3.jpg?w=1440&version=03F71CCE2C2D36F23AF7C505F8C7D18D",
+      "url": "https://www.odeonkino.no/film/pensjonskuppet/",
+      "tags": [
+        "luxe",
+        "komedie"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-3ad1fe2a-8550-4ad7-89dc-d7f5ac42ec74",
+      "title": "Katten med hatten",
+      "description": "Møt Katten med hatten – som du aldri har sett ham før! I den vidunderlig fantasifulle ånden til Dr. Seuss kommer Katten med hatten til det store lerretet i sin første animerte helaftens spillefilm – et helt nytt, episk eventyr med en skarp vri, der rampestreker, magi og kaos råder",
+      "start_at": "2026-12-14T16:00:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e93bac4161b64a40a3b5853700e96999.jpg?w=1440&version=4FE0ED62045BEFD6BDB726270B7F9555",
+      "url": "https://www.odeonkino.no/film/katten-med-hatten/",
+      "tags": [
+        "luxe",
+        "familiefilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-f2d62ba7-76b0-497a-bf94-8ffa436893bf",
+      "title": "Asterix: Kongeriket Nubia",
+      "start_at": "2026-12-14T16:15:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/3267edecd53742249eca95a481460fc2.jpg?w=1440&version=3A6A5D694A295888C41E70801A0EBC23",
+      "url": "https://www.odeonkino.no/film/asterix-kongeriket-nubia/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-b99ff754-048c-4a65-8f78-a4b6e30226d3",
+      "title": "Velkommen til familien",
+      "description": "Oscar-nominerte Inga Ibsdotter Lilleaas inviterer til julens klammeste og morsomste familieselskap.",
+      "start_at": "2026-12-14T17:00:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/7b10325ddf2d4aa4996ea5be35707bac.jpg?w=1440&version=EAE45DA652E2A919CB45EC52F0A86F2F",
+      "url": "https://www.odeonkino.no/film/velkommen-til-familien/",
+      "tags": [
+        "luxe",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-f7b09b80-2bdf-4ccd-9501-d2439a5a82c9",
+      "title": "Julenissens verksted",
+      "start_at": "2026-12-14T17:15:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
+      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
+      "tags": [
+        "familiefilm",
+        "barnefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-0b43f52c-f077-4786-8c52-06533fddc2fe",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "start_at": "2026-12-14T18:00:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
+      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
+      "tags": [
+        "isense",
+        "action",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-7c653d72-e063-41d0-9daf-11654162550d",
+      "title": "Pensjonskuppet",
+      "description": "Årets villeste komedie!",
+      "start_at": "2026-12-14T18:15:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15cc2d5b62ab48d4a8408cd332b400d3.jpg?w=1440&version=03F71CCE2C2D36F23AF7C505F8C7D18D",
+      "url": "https://www.odeonkino.no/film/pensjonskuppet/",
+      "tags": [
+        "luxe",
+        "komedie"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-b7cdc96a-e0e2-41a1-a8ea-176407f3ab19",
+      "title": "Violent Night 2",
+      "start_at": "2026-12-14T18:30:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0caa225ea96340079565ea36468b0ce1.jpg?w=1440&version=A54FFAEE3628A0E3A15B1C03232D85BF",
+      "url": "https://www.odeonkino.no/film/violent-night-2/",
+      "tags": [
+        "action",
+        "skrekkfilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-9f329442-4e68-4e1f-acaf-9d93ddb4594f",
+      "title": "Ebenezer",
+      "start_at": "2026-12-14T19:15:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
+      "url": "https://www.odeonkino.no/film/ebenezer/",
+      "tags": [
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-1d5d97ad-001d-444e-b1fc-1b3d635d83e0",
+      "title": "You Can See Everything",
+      "start_at": "2026-12-14T19:20:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2b118f8cce79421998b4443e38a6cda8.jpg?w=1440&version=736D6B0C6724FDCAEF3E7D19123626F5",
+      "url": "https://www.odeonkino.no/film/you-can-see-everything/",
+      "tags": [
+        "luxe",
+        "dokumentar",
+        "biografi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-c50e7366-6866-4875-9480-ad883cca58c3",
+      "title": "Velkommen til familien",
+      "description": "Oscar-nominerte Inga Ibsdotter Lilleaas inviterer til julens klammeste og morsomste familieselskap.",
+      "start_at": "2026-12-14T20:50:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/7b10325ddf2d4aa4996ea5be35707bac.jpg?w=1440&version=EAE45DA652E2A919CB45EC52F0A86F2F",
+      "url": "https://www.odeonkino.no/film/velkommen-til-familien/",
+      "tags": [
+        "luxe",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-9d90a7f1-9b6a-4668-9df7-7b6b784b0dee",
+      "title": "Ebenezer",
+      "start_at": "2026-12-14T21:00:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
+      "url": "https://www.odeonkino.no/film/ebenezer/",
+      "tags": [
+        "luxe",
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-de6440f6-0ad3-44c2-b82d-6ba3a3daf773",
+      "title": "Wild Horse Nine",
+      "start_at": "2026-12-14T21:05:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/a5c76ccc78e044728366ccf99a51f8a3.jpg?w=1440&version=82D402B0D82CD84473D39498F456DE22",
+      "url": "https://www.odeonkino.no/film/wild-horse-nine/",
+      "tags": [
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-5b1e18c4-0e46-4ed7-922c-e0fa8ba051c5",
+      "title": "Violent Night 2",
+      "start_at": "2026-12-14T21:30:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0caa225ea96340079565ea36468b0ce1.jpg?w=1440&version=A54FFAEE3628A0E3A15B1C03232D85BF",
+      "url": "https://www.odeonkino.no/film/violent-night-2/",
+      "tags": [
+        "isense",
+        "action",
+        "skrekkfilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-2328db9b-aaf6-439c-958a-c0f9129c1533",
+      "title": "Harila - Nådeløse fjell",
+      "description": "De 14 høyeste fjellene i verden. På rekordtid.",
+      "start_at": "2026-12-15T12:00:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/10e3048238e6450a85ec118a07a3a7f4.jpg?w=1440&version=385597C08BEED5AB33797CFAE8F09D2C",
+      "url": "https://www.odeonkino.no/film/harila-nadelose-fjell/",
+      "tags": [
+        "dokumentar"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-26f21cfe-521a-4579-a750-2f7a5469722e",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "start_at": "2026-12-15T12:00:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
+      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
+      "tags": [
+        "isense",
+        "action",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-b5d2f02c-ce05-47dd-a8b8-904823858025",
+      "title": "Focker In-Law",
+      "start_at": "2026-12-15T12:15:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/c8dbf5ce369d4c4bac79002ba0230e3a.jpg?w=1440&version=CC293F06BA153DD5A6CAE02660EFB211",
+      "url": "https://www.odeonkino.no/film/focker-in-law/",
+      "tags": [
+        "luxe",
+        "komedie"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-714c1d39-200d-4fc4-82f0-cb03fc095698",
+      "title": "Pensjonskuppet",
+      "description": "Årets villeste komedie!",
+      "start_at": "2026-12-15T12:30:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15cc2d5b62ab48d4a8408cd332b400d3.jpg?w=1440&version=03F71CCE2C2D36F23AF7C505F8C7D18D",
+      "url": "https://www.odeonkino.no/film/pensjonskuppet/",
+      "tags": [
+        "luxe",
+        "komedie"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-a697493c-3a08-488f-a4b6-abc8c423ed63",
+      "title": "Julenissens verksted",
+      "start_at": "2026-12-15T12:30:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
+      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
+      "tags": [
+        "familiefilm",
+        "barnefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-465728b7-5946-4a24-8268-eabbbb42b4f4",
+      "title": "Markens grøde",
+      "description": "Hans Petter Moland bringer Knut Hamsuns udødelige mesterverk Markens grøde til det store lerretet",
+      "start_at": "2026-12-15T13:00:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/ed68a212c5d64d08884a312bff232c7b.jpg?w=1440&version=E2B795DA436F583A0962792CC84266AA",
+      "url": "https://www.odeonkino.no/film/markens-grode/",
+      "tags": [
+        "luxe",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-009372ad-33c8-46b3-ba30-1e6e35f30fbe",
+      "title": "Ebenezer",
+      "start_at": "2026-12-15T14:30:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
+      "url": "https://www.odeonkino.no/film/ebenezer/",
+      "tags": [
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-5e59d7cd-2113-403c-954e-50dbd27e6222",
+      "title": "Stargate - en julefortelling",
+      "description": "Når pappa svikter, selger Ronja og Melissa juletrær – med håp, mot og magi blir det likevel en jul å drømme om.",
+      "start_at": "2026-12-15T14:30:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1b6bd965ffb14e28859c05ddfabbbce7.jpg?w=1440&version=057B6D68E808FE5FF4FAF2CCD5018919",
+      "url": "https://www.odeonkino.no/film/stargate-en-julefortelling/",
+      "tags": [
+        "familiefilm",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-448f7745-9676-46cd-8e46-c03b316d5b4f",
+      "title": "Wild Horse Nine",
+      "start_at": "2026-12-15T14:50:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/a5c76ccc78e044728366ccf99a51f8a3.jpg?w=1440&version=82D402B0D82CD84473D39498F456DE22",
+      "url": "https://www.odeonkino.no/film/wild-horse-nine/",
+      "tags": [
+        "luxe",
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-a6aed0f9-a4c8-47e4-b6e5-41f0318492e7",
+      "title": "Pensjonskuppet",
+      "description": "Årets villeste komedie!",
+      "start_at": "2026-12-15T15:10:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15cc2d5b62ab48d4a8408cd332b400d3.jpg?w=1440&version=03F71CCE2C2D36F23AF7C505F8C7D18D",
+      "url": "https://www.odeonkino.no/film/pensjonskuppet/",
+      "tags": [
+        "luxe",
+        "komedie"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-5fd14188-6c30-4f08-a07d-8b942d233cd1",
+      "title": "Julenissens verksted",
+      "start_at": "2026-12-15T15:30:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
+      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
+      "tags": [
+        "isense",
+        "familiefilm",
+        "barnefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-51bab1d0-dbb4-4727-ae8a-0607c395d778",
+      "title": "You Can See Everything",
+      "start_at": "2026-12-15T16:45:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2b118f8cce79421998b4443e38a6cda8.jpg?w=1440&version=736D6B0C6724FDCAEF3E7D19123626F5",
+      "url": "https://www.odeonkino.no/film/you-can-see-everything/",
+      "tags": [
+        "luxe",
+        "dokumentar",
+        "biografi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-73735b2d-d12a-4bf4-b5f0-a20e99dd8ee6",
+      "title": "Asterix: Kongeriket Nubia",
+      "start_at": "2026-12-15T16:45:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/3267edecd53742249eca95a481460fc2.jpg?w=1440&version=3A6A5D694A295888C41E70801A0EBC23",
+      "url": "https://www.odeonkino.no/film/asterix-kongeriket-nubia/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-ddb4b2d3-df64-4af6-9157-148f10080a6a",
+      "title": "Julenissens verksted",
+      "start_at": "2026-12-15T17:15:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
+      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
+      "tags": [
+        "familiefilm",
+        "barnefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-4c993fb4-aca7-432c-96b5-8e78704b9056",
+      "title": "Ebenezer",
+      "start_at": "2026-12-15T17:30:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
+      "url": "https://www.odeonkino.no/film/ebenezer/",
+      "tags": [
+        "luxe",
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-8f1fb838-e397-40b8-bc60-82e4e0f51de7",
+      "title": "Violent Night 2",
+      "start_at": "2026-12-15T17:30:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0caa225ea96340079565ea36468b0ce1.jpg?w=1440&version=A54FFAEE3628A0E3A15B1C03232D85BF",
+      "url": "https://www.odeonkino.no/film/violent-night-2/",
+      "tags": [
+        "isense",
+        "action",
+        "skrekkfilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-9d30f561-66eb-46e0-bc08-cbe5c36d25cb",
+      "title": "Wild Horse Nine",
+      "start_at": "2026-12-15T17:50:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/a5c76ccc78e044728366ccf99a51f8a3.jpg?w=1440&version=82D402B0D82CD84473D39498F456DE22",
+      "url": "https://www.odeonkino.no/film/wild-horse-nine/",
+      "tags": [
+        "luxe",
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-c367b5e0-fb80-460b-8947-d4ee84aa02d2",
+      "title": "Focker In-Law",
+      "start_at": "2026-12-15T19:00:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/c8dbf5ce369d4c4bac79002ba0230e3a.jpg?w=1440&version=CC293F06BA153DD5A6CAE02660EFB211",
+      "url": "https://www.odeonkino.no/film/focker-in-law/",
+      "tags": [
+        "komedie"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-627753dc-126a-46bf-bbce-c8d1c596918f",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "start_at": "2026-12-15T19:15:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
+      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
+      "tags": [
+        "action",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-0c263c35-207a-4f93-acba-ab2f62e26f02",
+      "title": "Violent Night 2",
+      "start_at": "2026-12-15T21:30:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0caa225ea96340079565ea36468b0ce1.jpg?w=1440&version=A54FFAEE3628A0E3A15B1C03232D85BF",
+      "url": "https://www.odeonkino.no/film/violent-night-2/",
+      "tags": [
+        "action",
+        "skrekkfilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-88e074d0-8c85-4125-8f06-ea7fb20aa6f0",
+      "title": "Julenissens verksted",
+      "start_at": "2026-12-16T10:00:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
+      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
+      "tags": [
+        "luxe",
+        "familiefilm",
+        "barnefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-746840d6-d50f-4df0-851f-aacaacd37471",
+      "title": "Jul med Astrid Lindgren",
+      "description": "Opplev en magisk jul med Astrid Lindgrens klassiske figurer som Emil, Kajsa Kavat og Per Pusling i et hjertevarmt juleeventyr for hele familien.",
+      "start_at": "2026-12-16T10:15:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/80695c1ac5994dff99e41d5b6f02033f.jpg?w=1440&version=06A590A8CDD99CC65F945890E6F7E82B",
+      "url": "https://www.odeonkino.no/film/jul-med-astrid-lindgren/",
+      "tags": [
+        "luxe",
+        "animasjon",
+        "barnefilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
       "source_id": "odeon-f669549b-75a5-44d9-95a2-6f463c18c0ae",
       "title": "Violent Night 2",
       "start_at": "2026-12-16T22:35:00",
@@ -30289,9 +31773,261 @@
     },
     {
       "source": "odeon",
+      "source_id": "odeon-3d88b14b-e47d-473e-8509-2c4406f023e4",
+      "title": "Julenissens verksted",
+      "start_at": "2026-12-17T10:00:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
+      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
+      "tags": [
+        "luxe",
+        "familiefilm",
+        "barnefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-9a96cc44-b027-452a-b0ac-7a308aee9050",
+      "title": "Mysteriepakken",
+      "start_at": "2026-12-17T10:00:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/8bc5d963027843f99557b048c8e2eda5.jpg?w=1440&version=39F8AAFC0D79FE4CD69477F1C4924806",
+      "url": "https://www.odeonkino.no/film/mysteriepakken/",
+      "tags": [
+        "luxe",
+        "familiefilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-a74cb371-db07-4062-af88-7ad9a6951e14",
+      "title": "Jul med Astrid Lindgren",
+      "description": "Opplev en magisk jul med Astrid Lindgrens klassiske figurer som Emil, Kajsa Kavat og Per Pusling i et hjertevarmt juleeventyr for hele familien.",
+      "start_at": "2026-12-17T10:15:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/80695c1ac5994dff99e41d5b6f02033f.jpg?w=1440&version=06A590A8CDD99CC65F945890E6F7E82B",
+      "url": "https://www.odeonkino.no/film/jul-med-astrid-lindgren/",
+      "tags": [
+        "animasjon",
+        "barnefilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-03c3b819-ff9d-4b6e-8076-acbbd771c0ef",
+      "title": "Markens grøde",
+      "description": "Hans Petter Moland bringer Knut Hamsuns udødelige mesterverk Markens grøde til det store lerretet",
+      "start_at": "2026-12-17T12:00:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/ed68a212c5d64d08884a312bff232c7b.jpg?w=1440&version=E2B795DA436F583A0962792CC84266AA",
+      "url": "https://www.odeonkino.no/film/markens-grode/",
+      "tags": [
+        "luxe",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-08becc44-d3a1-4869-b8e8-974067f3f201",
+      "title": "Mysteriepakken",
+      "start_at": "2026-12-17T12:00:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/8bc5d963027843f99557b048c8e2eda5.jpg?w=1440&version=39F8AAFC0D79FE4CD69477F1C4924806",
+      "url": "https://www.odeonkino.no/film/mysteriepakken/",
+      "tags": [
+        "luxe",
+        "familiefilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-3f6e7b16-bb8a-478e-9773-2ad97077e375",
+      "title": "Love Actually",
+      "description": "Alle sier at vi lever i en verden full av hat og grådighet - men jeg ser det ikke sånn. For meg ser det ut som Kjærligheten er overalt.",
+      "start_at": "2026-12-17T12:00:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/7bd74471853f495799ab0257a71ab1f7.jpg?w=1440&version=23B29387287CAB437B92387DBF8545AE",
+      "url": "https://www.odeonkino.no/film/love-actually/",
+      "tags": [
+        "luxe",
+        "romantikk"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-d868536f-c36a-400b-999c-98372cdc8fd6",
+      "title": "Reisen til Julestjernen 50-årsjubileum",
+      "start_at": "2026-12-17T12:00:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1aa49e20ec6146c49ac36cdc5a187884.jpg?w=1440&version=8869DEB6F1DE604E0A49A4E67D954E98",
+      "url": "https://www.odeonkino.no/film/reisen-til-julestjernen-50-arsjubileum/",
+      "tags": [
+        "familiefilm",
+        "eventyr"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-f0edf10d-a000-4f48-a321-7beb33f372cf",
+      "title": "Jul med Astrid Lindgren",
+      "description": "Opplev en magisk jul med Astrid Lindgrens klassiske figurer som Emil, Kajsa Kavat og Per Pusling i et hjertevarmt juleeventyr for hele familien.",
+      "start_at": "2026-12-17T14:00:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/80695c1ac5994dff99e41d5b6f02033f.jpg?w=1440&version=06A590A8CDD99CC65F945890E6F7E82B",
+      "url": "https://www.odeonkino.no/film/jul-med-astrid-lindgren/",
+      "tags": [
+        "luxe",
+        "animasjon",
+        "barnefilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-84ca5d5f-218b-46d4-88e2-29629cac4700",
+      "title": "Ebenezer",
+      "start_at": "2026-12-17T14:15:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
+      "url": "https://www.odeonkino.no/film/ebenezer/",
+      "tags": [
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-22b5f0f6-3039-4997-aae9-f47356f1a7ea",
+      "title": "Julenissens verksted",
+      "start_at": "2026-12-17T15:30:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
+      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
+      "tags": [
+        "luxe",
+        "familiefilm",
+        "barnefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-a384e6de-4e61-49b6-b5f9-b8a67316780f",
+      "title": "Julenissens verksted",
+      "start_at": "2026-12-17T17:30:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
+      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
+      "tags": [
+        "luxe",
+        "familiefilm",
+        "barnefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
       "source_id": "odeon-8390b885-8cdf-48fa-85ba-f3a01429b5b9",
       "title": "Violent Night 2",
       "start_at": "2026-12-17T22:35:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0caa225ea96340079565ea36468b0ce1.jpg?w=1440&version=A54FFAEE3628A0E3A15B1C03232D85BF",
+      "url": "https://www.odeonkino.no/film/violent-night-2/",
+      "tags": [
+        "luxe",
+        "action",
+        "skrekkfilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-41e6368a-0e6b-4456-b98f-4e5b71ec9fea",
+      "title": "Violent Night 2",
+      "start_at": "2026-12-18T22:35:00",
       "location_name": "ODEON Ålesund – Sal 5 LUXE",
       "city": "Ålesund",
       "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0caa225ea96340079565ea36468b0ce1.jpg?w=1440&version=A54FFAEE3628A0E3A15B1C03232D85BF",
