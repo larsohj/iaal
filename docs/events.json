@@ -1,108 +1,8 @@
 {
-  "generated_at": "2026-12-12T09:41:26.761500+00:00",
-  "total": 1389,
+  "generated_at": "2026-12-13T04:32:52.087102+00:00",
+  "total": 1352,
   "failed_sources": [],
   "events": [
-    {
-      "source": "friskus",
-      "source_id": "friskus-41b24919-b1a2-4986-8f95-e0a271ba1c75",
-      "title": "Månedens klassiker: En Julefortelling av Charles Dickens",
-      "start_at": "2026-12-12T12:00:00",
-      "end_at": "2026-12-12T13:00:00",
-      "is_free": true,
-      "location_name": "Moa bibliotek",
-      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46543209999999,
-      "longitude": 6.3537491,
-      "organizer": "Moa Bibliotek",
-      "image_url": "https://ucarecdn.com/066e1255-0fec-4004-ae79-ba032643807a/-/crop/1920x523/0,134/-/preview/",
-      "url": "https://alesund.friskus.com/events/41b24919-b1a2-4986-8f95-e0a271ba1c75",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "family"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "bibliotek",
-      "source_id": "bibliotek-33858",
-      "title": "Juleverksted med Redd Barna",
-      "start_at": "2026-12-12T13:00:00",
-      "is_free": true,
-      "location_name": "Ålesund bibliotek",
-      "city": "Ålesund",
-      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/ib258885f-8d1e-4b3e-82a7-6ed5c0ff8b5b/w300/kfb90ea6a0e4f/bli-med-pa-juleverksted-facebookcover-1920-x-1080-px-1.png",
-      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33858&lang=1&MId1=18377",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "family"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ],
-      "end_at": "2026-12-12T15:00:00",
-      "address": "Keiser Wilhelms g. 15, 6003 Ålesund, Norge",
-      "organizer": "Ålesund bibliotek"
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-2c399c20-5f55-43d4-9beb-12dd730b7005-c1e397ca-65c4-4257-981b-cf5550cb5ef3",
-      "title": "Internasjonal Kafè",
-      "start_at": "2026-12-12T13:00:00",
-      "end_at": "2026-12-12T15:00:00",
-      "is_free": false,
-      "location_name": "Spjelkavik kyrkje, kyrkjekjelleren",
-      "address": "Vestmoa 20, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46777309999999,
-      "longitude": 6.3477846,
-      "organizer": "Ålesund Kyrkjelege Fellesråd",
-      "image_url": "https://ucarecdn.com/2c661c15-40f6-4c77-a52a-2a06b8255204/-/crop/1122x478/0,221/-/preview/",
-      "url": "https://alesund.friskus.com/events/2c399c20-5f55-43d4-9beb-12dd730b7005",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "viti",
-      "source_id": "viti-familiedag-jul-i-apotekergaarden-0",
-      "title": "Familiedag: Jul i Apotekergården",
-      "description": "Kom i julestemning med kreativt verksted og hyggelige aktiviteter for hele familien.",
-      "start_at": "2026-12-12T13:00:00",
-      "end_at": "2026-12-12T15:00:00",
-      "location_name": "Jugendstilsenteret og KUBE",
-      "city": "Ålesund",
-      "image_url": "https://cdn.sanity.io/images/1fl8byel/production/ac5b03b6830421882841173ef6504b46ea7b98fc-2080x1387.jpg",
-      "url": "https://www.vitimusea.no/arrangement/familiedag-jul-i-apotekergaarden",
-      "tags": [
-        "kunst"
-      ],
-      "age_groups": [
-        "family"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ],
-      "address": "Apotekergata 16, 6004 Ålesund, Norge",
-      "organizer": "Jugendstilsenteret og KUBE /"
-    },
     {
       "source": "friskus",
       "source_id": "friskus-stikk-ut-vinter-2026-12-01-ålesund",
@@ -17629,28 +17529,6 @@
     },
     {
       "source": "friskus",
-      "source_id": "friskus-0deef70d-24b1-4f09-acb7-cabea6fbcb17-e41afd8b-59e3-4c6a-a3d5-a9812a66e373",
-      "title": "Connect",
-      "start_at": "2026-12-12T20:30:00",
-      "end_at": "2026-12-12T23:59:00",
-      "is_free": true,
-      "location_name": "Holsvegen, 6030 Langevåg, Norge",
-      "address": "Holsvegen, 6030 Langevåg, Norge",
-      "city": "Sula",
-      "latitude": 62.4414517,
-      "longitude": 6.2303712,
-      "organizer": "Sula Frikirke",
-      "image_url": "https://ucarecdn.com/4c115c49-6349-4447-abbf-fb8c70300fd1/-/crop/2045x559/0,0/-/preview/",
-      "url": "https://alesund.friskus.com/events/0deef70d-24b1-4f09-acb7-cabea6fbcb17",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
       "source_id": "friskus-cad1dfcd-9418-49ea-aecf-b09944bdd1ba-722f2a63-007c-4bc3-9f28-4c75f57f8f58",
       "title": "Søndagsskole",
       "start_at": "2026-12-13T11:00:00",
@@ -20509,26 +20387,6 @@
     },
     {
       "source": "viti",
-      "source_id": "viti-familiedag-i-hoestferien-upycle-en-billedramme-0",
-      "title": "Familiedager på museet",
-      "description": "Bli med på familiedager på Jugendstilsenteret og KUBE!",
-      "start_at": "2026-10-31T12:00:00",
-      "end_at": "2026-12-12T16:00:00",
-      "location_name": "Jugendstilsenteret og KUBE",
-      "city": "Ålesund",
-      "image_url": "https://cdn.sanity.io/images/1fl8byel/production/0ba1b4ccdad6619f1189d6c31a73a96a77106174-1849x1387.jpg",
-      "url": "https://www.vitimusea.no/arrangement/familiedag-i-hoestferien-upycle-en-billedramme",
-      "tags": [
-        "kunst"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "viti",
       "source_id": "viti-babyomvisning-i-jugendstilsenteret-0",
       "title": "Mini på museet: Babyomvisning i Jugendstilsenteret",
       "description": "I permisjon med baby? Bli med på babyomvisning på Jugendstilsenteret! ",
@@ -20618,7 +20476,7 @@
       "latitude": 62.4731855,
       "longitude": 6.1566945,
       "organizer": "Racoon Coffee",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-2.jpeg?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-1.jpeg?class=w768",
       "url": "https://tikkio.com/events/68028-gingerbread-decorating-night",
       "tags": [],
       "age_groups": [],
@@ -20644,50 +20502,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "tikkio",
-      "source_id": "tikkio-0585d3fa12da039a0b2df464549de505",
-      "title": "Juleshow på Løvenvold Vol. 4 / 12.12",
-      "description": "<p><strong>Et drømmelag inntar Løvenvold Theater julen 2026! </strong></p><p>Når du ikke trodde juleshow kunne bli bedre, så serverer vi dere tre av Norges alle beste komikere:</p><p>Møt Ørjan Liavåg, Are Kalvø og Marit Voldsæter når de for første gang står på samme scene. Det skjer på Løvenvold Theater! I et show skrevet for oss og til vårt publikum.</p><p>Juleshow på Løvenvold Vol 4 byr på alt dette! Det blir garantert latter, følelse av høytid og morsomme overraskelser. Det blir mye jul, det blir litt alvor, det blir definitivt sang og musikk. Med en trio som behersker alt, fra revy til dans - her kan jo alt skje! Are, Ørjan og Marit har alle et stort repertoar av sketsjer, parodier og karakterer, dette blir tidenes show! Når tre av våre aller beste komikere som bare gleder seg til å dele scenen med akkurat hverandre, er kjemien til å ta og føle på.</p><p>Og som ikke tre julestjerner var nok: På piano og vokal får du Elise Nærø, en av landets aller beste stemmer, som vil løfte taket og inviterer til allsang.</p><p><strong>MARIT VOLDSÆTER</strong> fra Bergen en av landets mest populære scenekomikere, med flere gigantsuksesser både som soloartist og som en del av Kvinner på randen i et tiår. Hennes siste show «Hei, jeg heter Marit» spilte for utsolgte hus i hjembyen Bergen hele 2024. Marit har mottatt flere Komipriser og fikk Leif Juster sin ærespris i 2025. Marit har et stort og variert repertoar av sketsjer, parodier, sang og mimikk, og tar med hele bagasjen til Ålesund.</p><p><strong>ARE KALVØ</strong> er en av våre fremste komikere, og i over tretti år har han briljert enten det er med humør, som satiriker, forfatter eller programleder. Are skriver musikaler, teater og satire, og gjør standup. Hans siste suksesser «Berre bønder lengar heim» og «Hyttebok frå helvete», toppet alle salgslister. Han har fått flere priser, noen av de er fortjent. Are Kalvø er født og oppvokst på Stranda, og spilte for utsolgte hus på Løvenvold sitt aller første juleshow i 2023.</p><p><strong>ØRJAN LIAVÅG</strong> er en av våre største komikere fra Ålesund, og en levende legende som karakteren «Leif-Per» i humorduoen Hildegunn og Leif-Per. Ørjan er også en fremragende gitarist og leverer musikalske innslag som veksler mellom humor og alvor. Han har samarbeidet med alle i norsk humor-bransje, og det skjønner vi godt: Alle elsker Ørjan!</p><p>Årets musiker er <strong>Elise Nærø </strong>fra Fosnavåg. Elise Nærø er en erfaren sceneartist og pianist med en egen evne til å skape musikalsk magi.</p><p>Regi er ved <strong>Karina Aase.</strong></p>",
-      "start_at": "2026-12-12T17:30:00",
-      "end_at": "2026-12-12T20:00:00",
-      "is_free": true,
-      "location_name": "Løvenvold Theater",
-      "city": "Ålesund",
-      "latitude": 62.4730488,
-      "longitude": 6.1582367,
-      "organizer": "Løvenvold Theater",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_9fb83291ad243d8b475c0fd112e79dd8.webp?class=w768",
-      "url": "https://tikkio.com/events/62692-juleshow-pa-lovenvold-vol-4-1212",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "tikkio",
-      "source_id": "tikkio-fa0dbdeb293f851acefcfa2fbfb5edcb",
-      "title": "Ekstrashow! Juleshow på Løvenvold Vol. 4 / 12.12",
-      "description": "<p><strong>Når du trodde det ikke kunne bli bedre, slipper vi EKSTRASHOW 12. desember!</strong></p><p><strong>Sikre deg billetter NÅ.</strong></p><p>Et drømmelag inntar Løvenvold Theater julen 2026!<strong> </strong></p><p>Møt Ørjan Liavåg, Are Kalvø og Marit Voldsæter når de for første gang står på samme scene. Det skjer på Løvenvold Theater! I et show skrevet for oss og til vårt publikum.</p><p>Juleshow på Løvenvold Vol 4 byr på alt dette! Det blir garantert latter, følelse av høytid og morsomme overraskelser. Det blir mye jul, det blir litt alvor, det blir definitivt sang og musikk. Med en trio som behersker alt, fra revy til dans - her kan jo alt skje! Are, Ørjan og Marit har alle et stort repertoar av sketsjer, parodier og karakterer, dette blir tidenes show! Når tre av våre aller beste komikere som bare gleder seg til å dele scenen med akkurat hverandre, er kjemien til å ta og føle på.</p><p>Og som ikke tre julestjerner var nok: På piano og vokal får du Elise Nærø, en av landets aller beste stemmer, som vil løfte taket og inviterer til allsang.</p><p><strong>MARIT VOLDSÆTER</strong> fra Bergen en av landets mest populære scenekomikere, med flere gigantsuksesser både som soloartist og som en del av Kvinner på randen i et tiår. Hennes siste show «Hei, jeg heter Marit» spilte for utsolgte hus i hjembyen Bergen hele 2024. Marit har mottatt flere Komipriser og fikk Leif Juster sin ærespris i 2025. Marit har et stort og variert repertoar av sketsjer, parodier, sang og mimikk, og tar med hele bagasjen til Ålesund.</p><p><strong>ARE KALVØ</strong> er en av våre fremste komikere, og i over tretti år har han briljert enten det er med humør, som satiriker, forfatter eller programleder. Are skriver musikaler, teater og satire, og gjør standup. Hans siste suksesser «Berre bønder lengar heim» og «Hyttebok frå helvete», toppet alle salgslister. Han har fått flere priser, noen av de er fortjent. Are Kalvø er født og oppvokst på Stranda, og spilte for utsolgte hus på Løvenvold sitt aller første juleshow i 2023.</p><p><strong>ØRJAN LIAVÅG</strong> er en av våre største komikere fra Ålesund, og en levende legende som karakteren «Leif-Per» i humorduoen Hildegunn og Leif-Per. Ørjan er også en fremragende gitarist og leverer musikalske innslag som veksler mellom humor og alvor. Han har samarbeidet med alle i norsk humor-bransje, og det skjønner vi godt: Alle elsker Ørjan!</p><p>Årets musiker er <strong>Elise Nærø </strong>fra Fosnavåg. Elise Nærø er en erfaren sceneartist og pianist med en egen evne til å skape musikalsk magi.</p><p>Regi er ved <strong>Karina Aase.</strong></p>",
-      "start_at": "2026-12-12T20:00:00",
-      "end_at": "2026-12-12T23:00:00",
-      "is_free": true,
-      "location_name": "Løvenvold Theater",
-      "city": "Ålesund",
-      "latitude": 62.4730488,
-      "longitude": 6.1582367,
-      "organizer": "Løvenvold Theater",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_06e26d90bab686b518c80992b91fdf74.webp?class=w768",
-      "url": "https://tikkio.com/events/62705-ekstrashow-juleshow-pa-lovenvold-vol-4-1212",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
     },
     {
       "source": "tikkio",
@@ -21175,27 +20989,6 @@
       "organizer": "Pir Cowork",
       "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_28c15b2623efbbdaf25d4db8e886068d.jpg?class=w768",
       "url": "https://tikkio.com/events/49069-pir-cowork-day-pass",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "tikkio",
-      "source_id": "tikkio-0778e92ca4d20fcb80adef11a81fc3e9",
-      "title": "Dunisco | Klubb // Terminalen",
-      "description": "<p>Lørdag 12. desember er Dunisco tilbake bak miksepulten på Terminalen! Bli med oss å dans inn i de sene nattetimene 🔥</p><p>Lør. 12. des<br>Dører 23:00<br>ID 20 år<br>CC 50,- (ÅSS-medlemmer og DNB-kunder slipper inn gratis)</p><p>Vi sees på dansegulvet 💃</p>",
-      "start_at": "2026-12-12T23:00:00",
-      "end_at": "2026-12-13T02:30:00",
-      "is_free": false,
-      "price_text": "NOK 50.00",
-      "location_name": "Terminalen",
-      "city": "Ålesund",
-      "latitude": 62.4702872,
-      "longitude": 6.1533313,
-      "organizer": "Terminalen Byscene",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_8c2f05da2a21149d0648e9ffaad1dabf.webp?class=w768",
-      "url": "https://tikkio.com/events/68109-dunisco-klubb-terminalen",
       "tags": [],
       "age_groups": [],
       "is_recurring": false,
@@ -22095,7 +21888,7 @@
       "latitude": 62.4407847,
       "longitude": 6.1915121,
       "organizer": "LANGEVÅG RØDE KORS",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-3.jpeg?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-2.jpeg?class=w768",
       "url": "https://tikkio.com/events/67353-di-derre-pa-langevagsdagane",
       "tags": [],
       "age_groups": [],
@@ -22319,27 +22112,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "parken",
-      "source_id": "parken-49425-velvet-christmas",
-      "title": "Velvet Christmas",
-      "start_at": "2026-12-12T19:00:00",
-      "end_at": "2026-12-12T20:45:00",
-      "location_name": "Parken kulturhus – Hovedscene",
-      "city": "Ålesund",
-      "organizer": "Aalesund Big Band / Piker, Vin og Sang",
-      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F49425%2Fweb-square.webp?version=9UROVTXlhQIfwxcdVxDpVA==",
-      "url": "https://www.parkenkulturhus.no/program/49425-velvet-christmas/",
-      "tags": [
-        "julekonsert",
-        "konsert"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
     },
     {
       "source": "parken",
@@ -23551,25 +23323,6 @@
     },
     {
       "source": "bibliotek",
-      "source_id": "bibliotek-33863",
-      "title": "Bokkino spesial: En julefortelling av Charles Dickens",
-      "start_at": "2026-12-12T12:00:00",
-      "is_free": true,
-      "location_name": "Moa bibliotek",
-      "city": "Ålesund",
-      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/i59fbdec3-bafb-41e7-9820-efacfed76b07/w300/ke3b0a121f551/dickens-bokkino.jfif",
-      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33863&lang=1&MId1=18377",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ],
-      "end_at": "2026-12-12T13:00:00"
-    },
-    {
-      "source": "bibliotek",
       "source_id": "bibliotek-33712",
       "title": "Hobbyverkstad ved Sjøholt bibliotek",
       "start_at": "2026-12-14T14:30:00",
@@ -23661,337 +23414,40 @@
       "end_at": null
     },
     {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-28717-2026-12-12",
-      "title": "Helgeprogram i Atlanterhavsparken – akvarium og vitensenter",
-      "start_at": "2026-12-12",
-      "location_name": "Atlanterhavsparken Akvarium og Vitensenter",
+      "source": "bibliotek",
+      "source_id": "bibliotek-33860",
+      "title": "Minigolf med Skattkammeret",
+      "start_at": "2026-12-21T14:00:00",
+      "is_free": true,
+      "location_name": "Ålesund bibliotek",
       "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/helgeprogram-i-atlanterhavsparken-akvarium-og-vitensenter-2/?occurrence=2026-12-12",
+      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/i30529b65-cf5a-4448-9ad0-73d70fffc03c/w300/k0b8ebb05feb8/minigolf-pa-biblioteket.png",
+      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33860&lang=1&MId1=18377",
       "tags": [],
       "age_groups": [],
       "is_recurring": false,
-      "category_ids": [],
+      "category_ids": [
+        "sport",
+        "kultur"
+      ],
       "end_at": null
     },
     {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-35112-2026-12-12",
-      "title": "Aalesunds Museum er åpent hver dag, hele året!",
-      "start_at": "2026-12-12T10:00:00",
-      "end_at": "2026-12-12T16:00:00",
-      "location_name": "Aalesunds Museum",
+      "source": "bibliotek",
+      "source_id": "bibliotek-33713",
+      "title": "Hobbyverkstad ved Sjøholt bibliotek",
+      "start_at": "2026-12-21T14:30:00",
+      "is_free": true,
+      "location_name": "Sjøholt bibliotek",
       "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/aalesunds-museum-er-apent-hver-dag-hele-aret/?occurrence=2026-12-12",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-25486-2026-12-12",
-      "title": "Aalesunds Museum – Åpnet hver helg",
-      "start_at": "2026-12-12T11:00:00",
-      "end_at": "2026-12-12T15:30:00",
-      "location_name": "Aalesunds Museum",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/aalesunds-museum/?occurrence=2026-12-12",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-40563-2026-12-12-1797073200",
-      "title": "Julemarkedet i Ålesund sentrum 2026",
-      "start_at": "2026-12-12T11:00:00",
-      "end_at": "2026-12-12T16:00:00",
-      "location_name": "Korsatunnelen",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/julemarkedet-i-alesund-sentrum-2026/?occurrence=2026-12-12&time=1797073200",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43013-2026-12-12",
-      "title": "Valeria Duca «Home» – Kunstutstilling på Forum",
-      "start_at": "2026-12-12",
-      "location_name": "Forum Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/valeria-duca-home-kunstutstilling-pa-forum/?occurrence=2026-12-12",
+      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/i82c6a62c-cad8-4a7c-a34f-6ddc805ef989/w300/k22dec3fd25ed/hobbyverkstad-sjoholt.png",
+      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33713&lang=1&MId1=18377",
       "tags": [],
       "age_groups": [],
       "is_recurring": false,
       "category_ids": [
         "kultur"
       ],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-30716-2026-12-12",
-      "title": "Åpen gård – Borgund Dyreklubb",
-      "start_at": "2026-12-12T12:00:00",
-      "end_at": "2026-12-12T18:00:00",
-      "location_name": "Borgund Dyreklubb",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/apen-gard-borgund-dyreklubb-2/?occurrence=2026-12-12",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-33435-2026-12-12",
-      "title": "Modelljernbaneanlegget Devoldbanen",
-      "start_at": "2026-12-12T12:00:00",
-      "end_at": "2026-12-12T16:00:00",
-      "location_name": "Devoldfabrikken",
-      "city": "Sula",
-      "url": "https://bypatrioten.com/event/modelljernbaneanlegget-devoldbanen/?occurrence=2026-12-12",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-40423-2026-12-12-1797076800",
-      "title": "Teatret Vårt: Den vesle bygda som gløymde at det var jul",
-      "start_at": "2026-12-12T12:00:00",
-      "end_at": "2026-12-12T13:00:00",
-      "location_name": "Arbeideren kulturhus",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/teatret-vart-den-vesle-bygda-som-gloymde-at-det-var-jul/?occurrence=2026-12-12&time=1797076800",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-44232-2026-12-12",
-      "title": "Barnas Byvandring",
-      "start_at": "2026-12-12T12:00:00",
-      "end_at": "2026-12-12T13:00:00",
-      "location_name": "Skansekaia",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/barnas-byvandring-2/?occurrence=2026-12-12",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-45087-2026-12-12-1797076800",
-      "title": "Devoldbanen – Advent og romjul",
-      "start_at": "2026-12-12T12:00:00",
-      "end_at": "2026-12-12T16:00:00",
-      "location_name": "Devoldfabrikken",
-      "city": "Sula",
-      "url": "https://bypatrioten.com/event/devoldbanen-advent-og-romjul/?occurrence=2026-12-12&time=1797076800",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-44692-2026-12-12",
-      "title": "Dykkernissen til Atlanterhavsparken",
-      "start_at": "2026-12-12T13:00:00",
-      "end_at": "2026-12-12T13:30:00",
-      "location_name": "Atlanterhavsparken Akvarium og Vitensenter",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/dykkernissen-til-atlanterhavsparken/?occurrence=2026-12-12",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-44968-2026-12-12",
-      "title": "X-MASS Art Market 2026",
-      "start_at": "2026-12-12T13:00:00",
-      "end_at": "2026-12-12T16:00:00",
-      "location_name": "Dampsentralen",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/x-mass-art-market-2026/?occurrence=2026-12-12",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-40423-2026-12-12-1797084000",
-      "title": "Teatret Vårt: Den vesle bygda som gløymde at det var jul",
-      "start_at": "2026-12-12T14:00:00",
-      "end_at": "2026-12-12T15:00:00",
-      "location_name": "Arbeideren kulturhus",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/teatret-vart-den-vesle-bygda-som-gloymde-at-det-var-jul/?occurrence=2026-12-12&time=1797084000",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-42662-2026-12-12",
-      "title": "Tedans – vår vri på Afternoon Tea",
-      "start_at": "2026-12-12T14:00:00",
-      "end_at": "2026-12-12T17:00:00",
-      "location_name": "Hotel Brosundet",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/tedans-var-vri-pa-afternoon-tea-240/?occurrence=2026-12-12",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-32516-2026-12-12",
-      "title": "Krystall Bar – Hotel 1904",
-      "start_at": "2026-12-12T17:00:00",
-      "end_at": "2026-12-12T23:55:00",
-      "location_name": "Hotel 1904",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/krystall-hotel-1904-358/?occurrence=2026-12-12",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-39821-2026-12-12",
-      "title": "Afterwork Christmas Edition",
-      "start_at": "2026-12-12T18:00:00",
-      "end_at": "2026-12-12T22:00:00",
-      "location_name": "Quality Hotel Waterfront",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/afterwork-christmas-edition-7/?occurrence=2026-12-12",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43555-2026-12-12",
-      "title": "Juleinspirert tapasbuffét – Hotel 1904",
-      "start_at": "2026-12-12T18:00:00",
-      "end_at": "2026-12-12T22:00:00",
-      "location_name": "Hotel 1904",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/juleinspirert-tapasbuffet-hotel-1904/?occurrence=2026-12-12",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-34236-2026-12-12-1797100200",
-      "title": "Juleshow på Løvenvold Vol. 4",
-      "start_at": "2026-12-12T18:30:00",
-      "location_name": "Løvenvold Theater",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/juleshow-pa-lovenvold-vol-4/?occurrence=2026-12-12&time=1797100200",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-40262-2026-12-12-1797100200",
-      "title": "Jul på Molja",
-      "start_at": "2026-12-12T18:30:00",
-      "end_at": "2026-12-12T19:50:00",
-      "location_name": "Thon Hotel Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/jul-pa-molja/?occurrence=2026-12-12&time=1797100200",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-42362-2026-12-12-1797102000",
-      "title": "Julebord på Fabrikken 2026",
-      "start_at": "2026-12-12T19:00:00",
-      "location_name": "Fabrikken Kulturscene",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/julebord-pa-fabrikken-2026/?occurrence=2026-12-12&time=1797102000",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-42683-2026-12-12",
-      "title": "Piker, vin og sang / Aalesund Big Band: Velvet Christmas – It’s Beginning to Sound a Lot Like Christmas",
-      "start_at": "2026-12-12T19:00:00",
-      "end_at": "2026-12-12T20:45:00",
-      "location_name": "Parken kulturhus",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/piker-vin-og-sang-aalesund-big-band-velvet-christmas-its-beginning-to-sound-a-lot-like-christmas/?occurrence=2026-12-12",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-45008-2026-12-12",
-      "title": "Ugly Christmas Sweater Party",
-      "start_at": "2026-12-12T20:00:00",
-      "location_name": "O'Connor's Irish Pub",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/ugly-christmas-sweater-party/?occurrence=2026-12-12",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-31337-2026-12-12-1797116400",
-      "title": "Damp Natt",
-      "start_at": "2026-12-12T23:00:00",
-      "location_name": "Dampsentralen",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/damp-natt-3/?occurrence=2026-12-12&time=1797116400",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [],
       "end_at": null
     },
     {
@@ -27240,532 +26696,6 @@
     },
     {
       "source": "odeon",
-      "source_id": "odeon-d24236be-df37-4062-a27b-b50d49587830",
-      "title": "Hexe: det magiske riket",
-      "start_at": "2026-12-12T11:00:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/b86f0e379cb14d4c8bf5b1ee8ded36b4.jpg?w=1440&version=3F6DE4BC51E1ABF2044B1889C6BEF005",
-      "url": "https://www.odeonkino.no/film/hexe-det-magiske-riket/",
-      "tags": [
-        "luxe",
-        "animasjon",
-        "familiefilm",
-        "eventyr",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-280588e7-f8c7-4050-9112-fcb68484ff25",
-      "title": "Sauen Shaun - Gårdens fårbannelse",
-      "description": "Sauen Shaun er tilbake!",
-      "start_at": "2026-12-12T11:15:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/cdda04cb28f548cc9dcabc336fcdfa0c.jpg?w=1440&version=0E5A7F8E2FD499042FCDFDB403C793A5",
-      "url": "https://www.odeonkino.no/film/sauen-shaun-gardens-farbannelse/",
-      "tags": [
-        "luxe",
-        "familiefilm",
-        "animasjon",
-        "barnefilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-b5deb34f-0ebb-4990-8860-91fa78047a1d",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-12T11:30:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "isense",
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-16aa2853-d58d-46e0-a30a-5a5cebc40cdc",
-      "title": "Asterix: Kongeriket Nubia",
-      "start_at": "2026-12-12T12:30:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/3267edecd53742249eca95a481460fc2.jpg?w=1440&version=3A6A5D694A295888C41E70801A0EBC23",
-      "url": "https://www.odeonkino.no/film/asterix-kongeriket-nubia/",
-      "tags": [
-        "luxe",
-        "familiefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-081efcc3-9671-4450-891d-b340ea045e01",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-12T12:40:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-288d6361-8fdf-45fc-a3a9-abe7eb04f158",
-      "title": "Katten med hatten",
-      "description": "Møt Katten med hatten – som du aldri har sett ham før! I den vidunderlig fantasifulle ånden til Dr. Seuss kommer Katten med hatten til det store lerretet i sin første animerte helaftens spillefilm – et helt nytt, episk eventyr med en skarp vri, der rampestreker, magi og kaos råder",
-      "start_at": "2026-12-12T13:00:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e93bac4161b64a40a3b5853700e96999.jpg?w=1440&version=4FE0ED62045BEFD6BDB726270B7F9555",
-      "url": "https://www.odeonkino.no/film/katten-med-hatten/",
-      "tags": [
-        "familiefilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-153b0ed8-9168-4e55-81bd-43b01de0fbf6",
-      "title": "Mysteriepakken",
-      "start_at": "2026-12-12T13:15:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/8bc5d963027843f99557b048c8e2eda5.jpg?w=1440&version=39F8AAFC0D79FE4CD69477F1C4924806",
-      "url": "https://www.odeonkino.no/film/mysteriepakken/",
-      "tags": [
-        "luxe",
-        "familiefilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-543a6adf-5eab-4632-8bcf-4f44a787b82f",
-      "title": "Hexe: det magiske riket",
-      "start_at": "2026-12-12T13:30:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/b86f0e379cb14d4c8bf5b1ee8ded36b4.jpg?w=1440&version=3F6DE4BC51E1ABF2044B1889C6BEF005",
-      "url": "https://www.odeonkino.no/film/hexe-det-magiske-riket/",
-      "tags": [
-        "luxe",
-        "animasjon",
-        "familiefilm",
-        "eventyr",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-c755928b-6bdf-4af8-80ed-c017c0cfee36",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-12T14:40:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-2db2fae9-0968-4c8d-8b54-645c0fac5e6b",
-      "title": "Asterix: Kongeriket Nubia",
-      "start_at": "2026-12-12T14:45:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/3267edecd53742249eca95a481460fc2.jpg?w=1440&version=3A6A5D694A295888C41E70801A0EBC23",
-      "url": "https://www.odeonkino.no/film/asterix-kongeriket-nubia/",
-      "tags": [
-        "luxe",
-        "familiefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-376952f0-3985-4a87-b5fd-f69af1805c02",
-      "title": "Katten med hatten",
-      "description": "Møt Katten med hatten – som du aldri har sett ham før! I den vidunderlig fantasifulle ånden til Dr. Seuss kommer Katten med hatten til det store lerretet i sin første animerte helaftens spillefilm – et helt nytt, episk eventyr med en skarp vri, der rampestreker, magi og kaos råder",
-      "start_at": "2026-12-12T15:30:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e93bac4161b64a40a3b5853700e96999.jpg?w=1440&version=4FE0ED62045BEFD6BDB726270B7F9555",
-      "url": "https://www.odeonkino.no/film/katten-med-hatten/",
-      "tags": [
-        "familiefilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-8648ab3d-c874-4f47-a4bd-50261ea6860f",
-      "title": "Kaledu nelaukiant",
-      "start_at": "2026-12-12T15:30:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/af15ea18f77f4d5a9b7d2da4b50fa201.jpg?w=1440&version=B816BAAD136DDF05045282295F39A8AF",
-      "url": "https://www.odeonkino.no/film/kaledu-nelaukiant/",
-      "tags": [
-        "luxe",
-        "flc",
-        "familiefilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-5aafbb12-b247-48b9-bebd-73a3ab6095ad",
-      "title": "Hexe: det magiske riket",
-      "start_at": "2026-12-12T16:00:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/b86f0e379cb14d4c8bf5b1ee8ded36b4.jpg?w=1440&version=3F6DE4BC51E1ABF2044B1889C6BEF005",
-      "url": "https://www.odeonkino.no/film/hexe-det-magiske-riket/",
-      "tags": [
-        "luxe",
-        "animasjon",
-        "familiefilm",
-        "eventyr",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-70f72682-9193-476e-969b-9591cca1f520",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-12T16:30:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "isense",
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-449e5150-cfbf-4a5e-901d-1992843e3a17",
-      "title": "Asterix: Kongeriket Nubia",
-      "start_at": "2026-12-12T16:40:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/3267edecd53742249eca95a481460fc2.jpg?w=1440&version=3A6A5D694A295888C41E70801A0EBC23",
-      "url": "https://www.odeonkino.no/film/asterix-kongeriket-nubia/",
-      "tags": [
-        "familiefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-a43e3b69-4adf-4ced-9709-2bdc01c7a50b",
-      "title": "You Can See Everything",
-      "start_at": "2026-12-12T17:00:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2b118f8cce79421998b4443e38a6cda8.jpg?w=1440&version=736D6B0C6724FDCAEF3E7D19123626F5",
-      "url": "https://www.odeonkino.no/film/you-can-see-everything/",
-      "tags": [
-        "luxe",
-        "dokumentar",
-        "biografi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-da7b5a55-9710-48e2-a4b8-4bdf8f2309b2",
-      "title": "Focker In-Law",
-      "start_at": "2026-12-12T18:00:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/c8dbf5ce369d4c4bac79002ba0230e3a.jpg?w=1440&version=CC293F06BA153DD5A6CAE02660EFB211",
-      "url": "https://www.odeonkino.no/film/focker-in-law/",
-      "tags": [
-        "komedie"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-1e601e19-5e9e-4998-be96-182f2c264c12",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "start_at": "2026-12-12T18:30:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
-      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
-      "tags": [
-        "isense",
-        "action",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-c9517f27-c6f4-478a-b0b1-1c9a79cb2fac",
-      "title": "Violent Night 2",
-      "start_at": "2026-12-12T18:30:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0caa225ea96340079565ea36468b0ce1.jpg?w=1440&version=A54FFAEE3628A0E3A15B1C03232D85BF",
-      "url": "https://www.odeonkino.no/film/violent-night-2/",
-      "tags": [
-        "luxe",
-        "action",
-        "skrekkfilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-d8a134b6-544c-4921-9bae-3db31701642f",
-      "title": "Ebenezer",
-      "start_at": "2026-12-12T18:50:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
-      "url": "https://www.odeonkino.no/film/ebenezer/",
-      "tags": [
-        "sort komedie",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-bdd42c4b-777e-44db-82a7-439d110f8e07",
-      "title": "Pensjonskuppet",
-      "description": "Årets villeste komedie!",
-      "start_at": "2026-12-12T20:30:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15cc2d5b62ab48d4a8408cd332b400d3.jpg?w=1440&version=03F71CCE2C2D36F23AF7C505F8C7D18D",
-      "url": "https://www.odeonkino.no/film/pensjonskuppet/",
-      "tags": [
-        "komedie"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-782f5899-d68b-4731-9405-2f2307b12bc1",
-      "title": "Velkommen til familien",
-      "description": "Oscar-nominerte Inga Ibsdotter Lilleaas inviterer til julens klammeste og morsomste familieselskap.",
-      "start_at": "2026-12-12T20:40:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/7b10325ddf2d4aa4996ea5be35707bac.jpg?w=1440&version=EAE45DA652E2A919CB45EC52F0A86F2F",
-      "url": "https://www.odeonkino.no/film/velkommen-til-familien/",
-      "tags": [
-        "luxe",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-e1894ae7-846f-4c8f-a874-97a926543511",
-      "title": "Wild Horse Nine",
-      "start_at": "2026-12-12T20:50:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/a5c76ccc78e044728366ccf99a51f8a3.jpg?w=1440&version=82D402B0D82CD84473D39498F456DE22",
-      "url": "https://www.odeonkino.no/film/wild-horse-nine/",
-      "tags": [
-        "luxe",
-        "sort komedie",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-bcae556e-2679-4f2f-ba88-79b7755bbd01",
-      "title": "Ebenezer",
-      "start_at": "2026-12-12T21:00:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
-      "url": "https://www.odeonkino.no/film/ebenezer/",
-      "tags": [
-        "luxe",
-        "sort komedie",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-d85fd783-ff60-40f4-9572-95e03f3e9b96",
-      "title": "Violent Night 2",
-      "start_at": "2026-12-12T21:30:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0caa225ea96340079565ea36468b0ce1.jpg?w=1440&version=A54FFAEE3628A0E3A15B1C03232D85BF",
-      "url": "https://www.odeonkino.no/film/violent-night-2/",
-      "tags": [
-        "action",
-        "skrekkfilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
       "source_id": "odeon-dbbf49e6-0b60-4604-b281-b3b71fbe7b4b",
       "title": "Sauen Shaun - Gårdens fårbannelse",
       "description": "Sauen Shaun er tilbake!",
@@ -29688,6 +28618,26 @@
     },
     {
       "source": "odeon",
+      "source_id": "odeon-b0763b22-7e33-45a5-8dde-0cf83e136f8c",
+      "title": "ViQueens",
+      "start_at": "2026-12-19T15:00:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
       "source_id": "odeon-85913b63-4d34-4dee-9fde-042e086a2362",
       "title": "Violent Night 2",
       "start_at": "2026-12-19T22:30:00",
@@ -29751,6 +28701,26 @@
     },
     {
       "source": "odeon",
+      "source_id": "odeon-f880837c-ce65-4355-bb51-dbcf91c977d5",
+      "title": "ViQueens",
+      "start_at": "2026-12-20T15:00:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
       "source_id": "odeon-db2fc032-2c62-4781-912e-85660206a238",
       "title": "Violent Night 2",
       "start_at": "2026-12-20T22:30:00",
@@ -29762,6 +28732,369 @@
         "luxe",
         "action",
         "skrekkfilm"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-73613c54-63dc-4d79-ab41-3edf605e132d",
+      "title": "ViQueens",
+      "start_at": "2026-12-25T10:45:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-4d0a71ab-eb64-45bd-b8fc-b44b4764ee43",
+      "title": "ViQueens",
+      "start_at": "2026-12-25T13:00:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-3c1f7f6f-851d-4bb7-9433-3fb7b50221f7",
+      "title": "ViQueens",
+      "start_at": "2026-12-25T15:15:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-5e844f27-f437-4aef-935c-42f958cdd60a",
+      "title": "ViQueens",
+      "start_at": "2026-12-25T17:30:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-865b20e5-c8b9-4a12-83f7-735b7433b4f2",
+      "title": "I Play Rocky",
+      "start_at": "2026-12-25T17:45:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/02e6e74dfba54da8aff3770c7b16787e.jpg?w=1440&version=C6763C66F22C777F048ADD30390AAB89",
+      "url": "https://www.odeonkino.no/film/i-play-rocky/",
+      "tags": [
+        "luxe",
+        "drama",
+        "biografi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-8de18bcf-8bf2-46b4-986d-823701c83f37",
+      "title": "ViQueens",
+      "start_at": "2026-12-26T11:15:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-ff510010-b2f0-444e-bbf3-d8f205112896",
+      "title": "ViQueens",
+      "start_at": "2026-12-26T13:30:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-235edf87-2731-475a-9657-bfa992f2b2c7",
+      "title": "ViQueens",
+      "start_at": "2026-12-26T15:45:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-8918ba2c-d0c4-41d7-9f15-24bfe3f4f12a",
+      "title": "ViQueens",
+      "start_at": "2026-12-26T18:00:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-70228ef2-c8ae-41eb-a445-0596f2510a61",
+      "title": "I Play Rocky",
+      "start_at": "2026-12-26T21:15:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/02e6e74dfba54da8aff3770c7b16787e.jpg?w=1440&version=C6763C66F22C777F048ADD30390AAB89",
+      "url": "https://www.odeonkino.no/film/i-play-rocky/",
+      "tags": [
+        "luxe",
+        "drama",
+        "biografi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-309a73f4-8a2e-4f20-983c-6e761e28524b",
+      "title": "ViQueens",
+      "start_at": "2026-12-27T10:45:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-ba71fd56-6d51-4127-a96c-3d5cf7f013aa",
+      "title": "ViQueens",
+      "start_at": "2026-12-27T13:00:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-1841f096-73ab-40e3-8610-97ff3c555faa",
+      "title": "ViQueens",
+      "start_at": "2026-12-27T15:15:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-86f48a91-cb71-4660-8277-502d1f1e030f",
+      "title": "ViQueens",
+      "start_at": "2026-12-27T17:30:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-d10838cd-6e28-442f-b8e9-732abc38d35e",
+      "title": "I Play Rocky",
+      "start_at": "2026-12-27T17:45:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/02e6e74dfba54da8aff3770c7b16787e.jpg?w=1440&version=C6763C66F22C777F048ADD30390AAB89",
+      "url": "https://www.odeonkino.no/film/i-play-rocky/",
+      "tags": [
+        "luxe",
+        "drama",
+        "biografi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-9ba62653-ce37-4b23-acff-e7e2396e0b62",
+      "title": "ViQueens",
+      "start_at": "2026-12-28T17:30:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-ac05b733-ab6c-4a28-9c8c-7836eaff0a83",
+      "title": "ViQueens",
+      "start_at": "2026-12-29T17:30:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-29c7aa3e-9b50-452e-8e84-a94085afa44e",
+      "title": "ViQueens",
+      "start_at": "2026-12-30T17:30:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
       ],
       "age_groups": [],
       "is_recurring": false,
