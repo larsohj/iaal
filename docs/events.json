@@ -1,33 +1,8 @@
 {
-  "generated_at": "2026-12-13T21:42:05.335334+00:00",
-  "total": 1296,
+  "generated_at": "2026-12-14T14:12:56.339991+00:00",
+  "total": 1286,
   "failed_sources": [],
   "events": [
-    {
-      "source": "friskus",
-      "source_id": "friskus-stikk-ut-vinter-2026-12-01-ålesund",
-      "title": "Stikk UT! Vinter",
-      "start_at": "2026-12-01",
-      "end_at": "2027-04-15",
-      "is_free": true,
-      "location_name": "Ålesund kommune",
-      "city": "Ålesund",
-      "organizer": "Ålesund frivilligsentral",
-      "image_url": "https://ucarecdn.com/9e585dac-9bc3-4cc6-850a-5f568c6f1985/-/crop/1910x522/0,65/-/preview/",
-      "url": "https://alesund.friskus.com/events/ab9dde43-e525-4767-9345-c2e6be70270e",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "sport"
-      ]
-    },
     {
       "source": "friskus",
       "source_id": "friskus-eb4c899b-fc9a-42b1-a8e5-cf7f74a7b4c5",
@@ -1006,29 +981,6 @@
     },
     {
       "source": "friskus",
-      "source_id": "friskus-f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
-      "title": "Dugnad hele året",
-      "start_at": "2026-11-09",
-      "end_at": "2027-12-31",
-      "is_free": false,
-      "location_name": "Aksla stadion",
-      "address": "Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.47601899999999,
-      "longitude": 6.184220100000001,
-      "organizer": "Aksla Vel",
-      "image_url": "https://ucarecdn.com/1119cf43-d7c5-44cd-a96c-83cbe9b347b6/-/crop/1525x416/0,104/-/preview/",
-      "url": "https://alesund.friskus.com/events/f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
-      "tags": [],
-      "age_groups": [
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
       "source_id": "friskus-fb482108-e841-4933-856c-6ea9de65b87c",
       "title": "Vi ser etter Frivillige som kan bidra på dagsenter for hjemmeboende personer med demens",
       "start_at": "2026-06-15",
@@ -1072,534 +1024,6 @@
         "pensioner"
       ],
       "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3c6581d7-612d-4f9f-a90a-6e3616e01a3b-4c30fc03-994a-42f1-827b-f648fb5a8193",
-      "title": "Helsetrim for damer",
-      "start_at": "2026-12-14T11:00:00",
-      "end_at": "2026-12-14T12:30:00",
-      "is_free": false,
-      "location_name": "Skodje ILs klubbhus 2.etg.",
-      "address": "Stadionvegen 1, Skodje.",
-      "city": "Ålesund",
-      "latitude": 62.504306,
-      "longitude": 6.682278699999999,
-      "organizer": "LHL Skodje, Ørskog og Haram",
-      "image_url": "https://ucarecdn.com/3e8fa33f-5d95-4080-b4f3-afa19aaa6512/-/crop/1710x539/0,0/-/preview/",
-      "url": "https://alesund.friskus.com/events/3c6581d7-612d-4f9f-a90a-6e3616e01a3b",
-      "tags": [],
-      "age_groups": [
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-70ada1f1-c592-46f7-a037-09be6fba244b-6a592822-68a0-4977-bc29-91743824e221",
-      "title": "LHL - Krakketrim - Nivå 1 på SIFtun",
-      "start_at": "2026-12-14T11:00:00",
-      "end_at": "2026-12-14T13:00:00",
-      "is_free": false,
-      "location_name": "Ålesund",
-      "address": "SIFtun",
-      "city": "Ålesund",
-      "organizer": "LHL Ålesund Sula og Giske",
-      "image_url": "https://ucarecdn.com/7e85608e-01d2-49bb-9218-52fd347763f6/-/crop/550x288/0,9/-/preview/-/crop/1100x300/center/",
-      "url": "https://alesund.friskus.com/events/70ada1f1-c592-46f7-a037-09be6fba244b",
-      "tags": [],
-      "age_groups": [
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-00cfddf1-c6d8-4c0e-a86b-b9894cd1ce21",
-      "title": "Bingo",
-      "start_at": "2026-12-14T11:30:00",
-      "end_at": "2026-12-14T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-b9b44dc5-b4f9-44ad-b1de-9d73598550cb",
-      "title": "Bingo",
-      "start_at": "2026-12-21T11:30:00",
-      "end_at": "2026-12-21T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-38d72e1f-5075-4993-926e-9b11506544ee",
-      "title": "Bingo",
-      "start_at": "2027-01-04T11:30:00",
-      "end_at": "2027-01-04T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-2d0843de-b66a-489e-9194-7a67cf0ace1e",
-      "title": "Bingo",
-      "start_at": "2027-01-11T11:30:00",
-      "end_at": "2027-01-11T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-329ff2cf-d50f-47e0-a479-fd2367dad55f",
-      "title": "Bingo",
-      "start_at": "2027-01-18T11:30:00",
-      "end_at": "2027-01-18T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-8478e932-c84e-4661-81f0-4b972461fe93",
-      "title": "Bingo",
-      "start_at": "2027-01-25T11:30:00",
-      "end_at": "2027-01-25T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-f995fc5b-701a-4b7d-b57d-a650ff5619c3",
-      "title": "Bingo",
-      "start_at": "2027-02-01T11:30:00",
-      "end_at": "2027-02-01T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-9c856c09-88db-4c9d-80c6-04f8f60e4e49",
-      "title": "Bingo",
-      "start_at": "2027-02-08T11:30:00",
-      "end_at": "2027-02-08T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-2b47f495-125a-48f2-aa73-218cd2e5e9b8",
-      "title": "Bingo",
-      "start_at": "2027-02-15T11:30:00",
-      "end_at": "2027-02-15T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-5c19f8c5-2abb-44e9-8b89-e4479dae520c",
-      "title": "Bingo",
-      "start_at": "2027-02-22T11:30:00",
-      "end_at": "2027-02-22T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-ed0d830e-94f6-4767-be24-5f62c7c9d932",
-      "title": "Bingo",
-      "start_at": "2027-03-01T11:30:00",
-      "end_at": "2027-03-01T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-74480223-c9cf-402b-a750-c9f25a18f8ab",
-      "title": "Bingo",
-      "start_at": "2027-03-08T11:30:00",
-      "end_at": "2027-03-08T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-6868bbf0-7a84-4cd9-b366-d315bbe59d3c",
-      "title": "Bingo",
-      "start_at": "2027-03-15T11:30:00",
-      "end_at": "2027-03-15T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-2d09d67e-f02d-4b17-a231-273ab0f784d4",
-      "title": "Bingo",
-      "start_at": "2027-04-05T11:30:00",
-      "end_at": "2027-04-05T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-5058952b-0d19-4990-8df4-6c6772c0910c",
-      "title": "Bingo",
-      "start_at": "2027-04-12T11:30:00",
-      "end_at": "2027-04-12T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-4412c47b-b3aa-479a-a4f5-cc46919470eb",
-      "title": "Bingo",
-      "start_at": "2027-04-19T11:30:00",
-      "end_at": "2027-04-19T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-154bc532-c365-4768-992d-84c99dd61a85",
-      "title": "Bingo",
-      "start_at": "2027-04-26T11:30:00",
-      "end_at": "2027-04-26T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-ed31bea2-54ac-4b87-9451-65b9a2712179",
-      "title": "Bingo",
-      "start_at": "2027-05-03T11:30:00",
-      "end_at": "2027-05-03T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-e9fb70b4-0853-4b5a-9a8f-b8bbad138dab",
-      "title": "Bingo",
-      "start_at": "2027-05-10T11:30:00",
-      "end_at": "2027-05-10T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-5ea76634-8591-474e-af85-f6dc30e6b73b",
-      "title": "Bingo",
-      "start_at": "2027-05-24T11:30:00",
-      "end_at": "2027-05-24T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-5cb06cc0-b16b-4b1f-a976-67e1b9ef46e8",
-      "title": "Bingo",
-      "start_at": "2027-05-31T11:30:00",
-      "end_at": "2027-05-31T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-493b0175-b0fc-4c22-a649-ff9f195baf53",
-      "title": "Bingo",
-      "start_at": "2027-06-07T11:30:00",
-      "end_at": "2027-06-07T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-0ccff974-f282-4c1c-a636-e213bf585c7f",
-      "title": "Bingo",
-      "start_at": "2027-06-14T11:30:00",
-      "end_at": "2027-06-14T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-b2395abd-f5a4-4251-8e32-94794e56005c",
-      "title": "Bingo",
-      "start_at": "2027-06-21T11:30:00",
-      "end_at": "2027-06-21T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
       "category_ids": []
     },
     {
@@ -8072,6 +7496,29 @@
       "category_ids": []
     },
     {
+      "source": "friskus",
+      "source_id": "friskus-f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
+      "title": "Dugnad hele året",
+      "start_at": "2026-11-09",
+      "end_at": "2027-12-31",
+      "is_free": false,
+      "location_name": "Aksla stadion",
+      "address": "Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.47601899999999,
+      "longitude": 6.184220100000001,
+      "organizer": "Aksla Vel",
+      "image_url": "https://ucarecdn.com/1119cf43-d7c5-44cd-a96c-83cbe9b347b6/-/crop/1525x416/0,104/-/preview/",
+      "url": "https://alesund.friskus.com/events/f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
+      "tags": [],
+      "age_groups": [
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
       "source": "bibliotek",
       "source_id": "bibliotek-33758",
       "title": "Les Vegas, baby!",
@@ -13089,6 +12536,31 @@
     },
     {
       "source": "friskus",
+      "source_id": "friskus-stikk-ut-vinter-2026-12-01-ålesund",
+      "title": "Stikk UT! Vinter",
+      "start_at": "2026-12-01",
+      "end_at": "2027-04-15",
+      "is_free": true,
+      "location_name": "Ålesund kommune",
+      "city": "Ålesund",
+      "organizer": "Ålesund frivilligsentral",
+      "image_url": "https://ucarecdn.com/9e585dac-9bc3-4cc6-850a-5f568c6f1985/-/crop/1910x522/0,65/-/preview/",
+      "url": "https://alesund.friskus.com/events/ab9dde43-e525-4767-9345-c2e6be70270e",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
       "source_id": "friskus-856f0722-e12e-426c-a461-f4e15002ad04-9dc2208e-008b-4050-9404-f803b03b39ec",
       "title": "Prøv klatring",
       "start_at": "2026-12-20T12:00:00",
@@ -13113,6 +12585,466 @@
         "sport",
         "barn"
       ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-b9b44dc5-b4f9-44ad-b1de-9d73598550cb",
+      "title": "Bingo",
+      "start_at": "2026-12-21T11:30:00",
+      "end_at": "2026-12-21T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-38d72e1f-5075-4993-926e-9b11506544ee",
+      "title": "Bingo",
+      "start_at": "2027-01-04T11:30:00",
+      "end_at": "2027-01-04T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-2d0843de-b66a-489e-9194-7a67cf0ace1e",
+      "title": "Bingo",
+      "start_at": "2027-01-11T11:30:00",
+      "end_at": "2027-01-11T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-329ff2cf-d50f-47e0-a479-fd2367dad55f",
+      "title": "Bingo",
+      "start_at": "2027-01-18T11:30:00",
+      "end_at": "2027-01-18T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-8478e932-c84e-4661-81f0-4b972461fe93",
+      "title": "Bingo",
+      "start_at": "2027-01-25T11:30:00",
+      "end_at": "2027-01-25T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-f995fc5b-701a-4b7d-b57d-a650ff5619c3",
+      "title": "Bingo",
+      "start_at": "2027-02-01T11:30:00",
+      "end_at": "2027-02-01T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-9c856c09-88db-4c9d-80c6-04f8f60e4e49",
+      "title": "Bingo",
+      "start_at": "2027-02-08T11:30:00",
+      "end_at": "2027-02-08T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-2b47f495-125a-48f2-aa73-218cd2e5e9b8",
+      "title": "Bingo",
+      "start_at": "2027-02-15T11:30:00",
+      "end_at": "2027-02-15T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-5c19f8c5-2abb-44e9-8b89-e4479dae520c",
+      "title": "Bingo",
+      "start_at": "2027-02-22T11:30:00",
+      "end_at": "2027-02-22T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-ed0d830e-94f6-4767-be24-5f62c7c9d932",
+      "title": "Bingo",
+      "start_at": "2027-03-01T11:30:00",
+      "end_at": "2027-03-01T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-74480223-c9cf-402b-a750-c9f25a18f8ab",
+      "title": "Bingo",
+      "start_at": "2027-03-08T11:30:00",
+      "end_at": "2027-03-08T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-6868bbf0-7a84-4cd9-b366-d315bbe59d3c",
+      "title": "Bingo",
+      "start_at": "2027-03-15T11:30:00",
+      "end_at": "2027-03-15T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-2d09d67e-f02d-4b17-a231-273ab0f784d4",
+      "title": "Bingo",
+      "start_at": "2027-04-05T11:30:00",
+      "end_at": "2027-04-05T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-5058952b-0d19-4990-8df4-6c6772c0910c",
+      "title": "Bingo",
+      "start_at": "2027-04-12T11:30:00",
+      "end_at": "2027-04-12T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-4412c47b-b3aa-479a-a4f5-cc46919470eb",
+      "title": "Bingo",
+      "start_at": "2027-04-19T11:30:00",
+      "end_at": "2027-04-19T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-154bc532-c365-4768-992d-84c99dd61a85",
+      "title": "Bingo",
+      "start_at": "2027-04-26T11:30:00",
+      "end_at": "2027-04-26T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-ed31bea2-54ac-4b87-9451-65b9a2712179",
+      "title": "Bingo",
+      "start_at": "2027-05-03T11:30:00",
+      "end_at": "2027-05-03T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-e9fb70b4-0853-4b5a-9a8f-b8bbad138dab",
+      "title": "Bingo",
+      "start_at": "2027-05-10T11:30:00",
+      "end_at": "2027-05-10T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-5ea76634-8591-474e-af85-f6dc30e6b73b",
+      "title": "Bingo",
+      "start_at": "2027-05-24T11:30:00",
+      "end_at": "2027-05-24T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-5cb06cc0-b16b-4b1f-a976-67e1b9ef46e8",
+      "title": "Bingo",
+      "start_at": "2027-05-31T11:30:00",
+      "end_at": "2027-05-31T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-493b0175-b0fc-4c22-a649-ff9f195baf53",
+      "title": "Bingo",
+      "start_at": "2027-06-07T11:30:00",
+      "end_at": "2027-06-07T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-0ccff974-f282-4c1c-a636-e213bf585c7f",
+      "title": "Bingo",
+      "start_at": "2027-06-14T11:30:00",
+      "end_at": "2027-06-14T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-b2395abd-f5a4-4251-8e32-94794e56005c",
+      "title": "Bingo",
+      "start_at": "2027-06-21T11:30:00",
+      "end_at": "2027-06-21T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
     },
     {
       "source": "friskus",
@@ -13261,6 +13193,32 @@
       ],
       "is_recurring": false,
       "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-869529c2-eb1c-4f58-93da-a3f804fd9f6c",
+      "title": "Romjulsdans Gomerhuset, Skodje",
+      "start_at": "2026-12-26T21:00:00",
+      "end_at": "2026-12-27T02:00:00",
+      "is_free": false,
+      "location_name": "Gomerhuset",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/7adffde5-60b9-4a0b-8427-e0adbf3dc737/-/crop/1886x403/36,0/-/preview/",
+      "url": "https://alesund.friskus.com/events/869529c2-eb1c-4f58-93da-a3f804fd9f6c",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false,
+      "category_ids": [
+        "kultur"
+      ]
     },
     {
       "source": "friskus",
@@ -15725,10 +15683,10 @@
       "source": "friskus",
       "source_id": "friskus-11c4c55c-958c-409a-b620-3d16a0e7d082",
       "title": "Kullingtreff - Oppfølgingsmøte",
-      "start_at": "2027-01-20T17:00:00",
-      "end_at": "2027-01-20T20:00:00",
+      "start_at": "2027-01-20T18:00:00",
+      "end_at": "2027-01-20T21:00:00",
       "is_free": true,
-      "location_name": "Rådhussalen i Ålesund, Lavblokka 4. etg.",
+      "location_name": "Kommunestyresalen i Ålesund, Lavblokka 4. etg.",
       "address": "Keiser Wilhelms g. 13, 6003 Ålesund, Norge",
       "city": "Ålesund",
       "latitude": 62.4709151,
@@ -16890,8 +16848,8 @@
       "source": "friskus",
       "source_id": "friskus-e714c14d-2325-4c18-a161-9c6a90a64da7",
       "title": "Kodenavn Jakob - Historien om Norges ukjente krigshelt",
-      "start_at": "2027-02-11T18:00:00",
-      "end_at": "2027-02-11T19:00:00",
+      "start_at": "2027-02-11T19:00:00",
+      "end_at": "2027-02-11T20:00:00",
       "is_free": true,
       "location_name": "1.etasje Thon Senter Moa Nye Syd",
       "address": "Langelandsvegen 35, 6010 Ålesund, Norge",
@@ -20287,7 +20245,7 @@
       "latitude": 62.4731855,
       "longitude": 6.1566945,
       "organizer": "Racoon Coffee",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-3.jpeg?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-1.jpeg?class=w768",
       "url": "https://tikkio.com/events/68028-gingerbread-decorating-night",
       "tags": [],
       "age_groups": [],
@@ -21025,6 +20983,26 @@
     },
     {
       "source": "tikkio",
+      "source_id": "tikkio-997b7824c56da70bf2216375eada625b",
+      "title": "A1 // Terminalen ",
+      "description": "<p>Ålesund, gjør dere klare for en kveld med låtene fra år 2000!</p><p>Ordinært billettsalg: Onsdag 16. desember kl. 12:00. <br>Eksklusivt forhåndssalg: Tirsdag 15. desember kl. 12:00. <a href=\"https://www.terminalenbyscene.no/nyhetsbrev\" target=\"_blank\">Meld deg på nyhetsbrevet vårt her!</a></p><p>A1 består av Ben Adams, Mark Read, nordmannen Christian Ingebrigtsen og Paul Marazzi. Bandet fikk gjennombruddet i Storbritannia i 1999 og har siden hatt topp 10-plasseringer og førsteplasser i en rekke land, med låter som Caught in the Middle, Same Old Brand New You, Everytime og sin versjon av a-has Take on Me.</p><p>A1 vant Brit Award for beste britiske gjennombrudd i 2001, har gitt ut fem studioalbum og et samlealbum, og har solgt 10 millioner plater. De siste årene har bandet spilt for fulle hus i Skandinavia, Storbritannia og Asia.</p><p>Lørdag 6. februar 2027 står de på scenen på Terminalen, midt i Ålesund, med gamle favoritter og ny musikk.</p>",
+      "start_at": "2027-02-06T19:00:00",
+      "end_at": "2027-02-06T22:00:00",
+      "is_free": true,
+      "location_name": "Terminalen",
+      "city": "Ålesund",
+      "latitude": 62.4702872,
+      "longitude": 6.1533313,
+      "organizer": "Terminalen Byscene",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_91ab047ab988d79fa4bbbb3eccdc99e3.webp?class=w768",
+      "url": "https://tikkio.com/events/68111-a1-terminalen",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "tikkio",
       "source_id": "tikkio-1c6b70b3748f5bd7be1f61b3072471bf",
       "title": "Janove // Terminalen",
       "description": "<p>NYHET! Janove kommer tilbake til Ålesund og Terminalen 12. februar 2027!</p><p><strong>Ordinære billettsalg starter på fredag 16. oktober, kl 10:00.</strong></p><p>I 2017 dro jeg ut på min første turné som soloartist. Etter ti år, åtte plater og hudrevis av solokonserter under beltet er det på høy tid å samle bandet igjen og legge ut på en større jubileumsrunde i 2027.</p><p>Fra den spede begynnelsen i 2017 har jeg fortsatt med meg mine gode venner, svenskene Micke Lohse og Mattias Hellberg på henholdsvis tangenter og el-gitar. På trommer har vi kapret eminente Pål Hausken, og på kontrabass; Norges beste, min kjære venn og mangeårige makker fra Kaizers Orchestra, Øyvind Storesund.</p><p>Vi har heller ikke et fullt team uten talentfulle, Espen Alsvik på lysdesign og kameraproduksjon i tospann med min evige høyrehånd, Johan K. Berntsen på lyd og turné-produksjon generelt.</p><p>Mye av turneen blir for første gang i konserthus, ofte med sittende publikum. Det betyr ikke at vi legger energien igjen hjemme. Snarere tvert imot. Vi har satt sammen en dynamisk kraftpakke med låter fra våre band-album som; <em>Det Sorte Karneval</em> og <em>Verden Går Til Helvete</em>, låter fra mine piano-album som; <em>Bak En Sky Heim</em> og <em>En Større Dag</em> krydret med et par av våre favoritter fra både <em>Hver Gang Vi Møtes</em> og <em>Kaizers Orchestra</em>.</p><p>Rett og slett noe av det beste fra hele mitt musikalske virke.</p><p>Det fine med å stå her ti år etter den første soloturneen, er at repertoaret har vokst seg stort og bredt, og jeg kan ta i bruk hele min palett. Rock og teater, spektakulært og nært, latter og tårer. Hele spekteret. Vi skal innom det meste. Det kjennes også som om låtene har fått nye liv etter hvert som tiden har gått og musikken har utviklet seg. Nå har vi satt sammen en gjeng musikere som evner å formidle hele spennet – fra de sarteste balladene til de mest spektakulære bangerene.</p><p>Det er ikke sikkert det blir et sittende publikum hele konserten.</p><p>Tonen er satt, ti års jubileum er stas! Vi lover å spille med både hofte og hjerte, og er klare for å skape magiske øyeblikk som kan bli til minner for livet.</p><p>Vi sees i 2027!</p><p>Janove</p><p></p>",
@@ -21645,7 +21623,7 @@
       "source": "tikkio",
       "source_id": "tikkio-a4f7a263e9f8a274ff3c23cd70831733",
       "title": "Di Derre på Langevågsdagane",
-      "description": "Join us for Di Derre på Langevågsdagane. More details about this event will be published soon.",
+      "description": "<p></p>",
       "start_at": "2027-06-05T19:00:00",
       "end_at": "2027-06-06T02:00:00",
       "is_free": false,
@@ -21655,7 +21633,7 @@
       "latitude": 62.4407847,
       "longitude": 6.1915121,
       "organizer": "LANGEVÅG RØDE KORS",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-1.jpeg?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_b57167c9ed2c94b66ae8e970aebfdaea.webp?class=w768",
       "url": "https://tikkio.com/events/67353-di-derre-pa-langevagsdagane",
       "tags": [],
       "age_groups": [],
@@ -22023,6 +22001,114 @@
     },
     {
       "source": "parken",
+      "source_id": "parken-52362-yoga-piano-20270110T1030",
+      "title": "Yoga Piano",
+      "start_at": "2027-01-10T10:30:00",
+      "end_at": "2027-01-10T12:00:00",
+      "location_name": "Parken kulturhus – Foajeen",
+      "city": "Ålesund",
+      "organizer": "Våren 2027",
+      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F52362%2Fweb-square.webp?version=PqKM2MvZUg1w9a6HSfIlvA==",
+      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/52362/103355/",
+      "tags": [
+        "annet"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "parken",
+      "source_id": "parken-52362-yoga-piano-20270216T1800",
+      "title": "Yoga Piano",
+      "start_at": "2027-02-16T18:00:00",
+      "end_at": "2027-02-16T19:30:00",
+      "location_name": "Parken kulturhus – Foajeen",
+      "city": "Ålesund",
+      "organizer": "Våren 2027",
+      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F52362%2Fweb-square.webp?version=PqKM2MvZUg1w9a6HSfIlvA==",
+      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/52362/103772/",
+      "tags": [
+        "annet"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "parken",
+      "source_id": "parken-52362-yoga-piano-20270316T1800",
+      "title": "Yoga Piano",
+      "start_at": "2027-03-16T18:00:00",
+      "end_at": "2027-03-16T19:30:00",
+      "location_name": "Parken kulturhus – Foajeen",
+      "city": "Ålesund",
+      "organizer": "Våren 2027",
+      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F52362%2Fweb-square.webp?version=PqKM2MvZUg1w9a6HSfIlvA==",
+      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/52362/103773/",
+      "tags": [
+        "annet"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "parken",
+      "source_id": "parken-52362-yoga-piano-20270427T1800",
+      "title": "Yoga Piano",
+      "start_at": "2027-04-27T18:00:00",
+      "end_at": "2027-04-27T19:30:00",
+      "location_name": "Parken kulturhus – Foajeen",
+      "city": "Ålesund",
+      "organizer": "Våren 2027",
+      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F52362%2Fweb-square.webp?version=PqKM2MvZUg1w9a6HSfIlvA==",
+      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/52362/103774/",
+      "tags": [
+        "annet"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "parken",
+      "source_id": "parken-52362-yoga-piano-20270518T1800",
+      "title": "Yoga Piano",
+      "start_at": "2027-05-18T18:00:00",
+      "end_at": "2027-05-18T19:30:00",
+      "location_name": "Parken kulturhus – Foajeen",
+      "city": "Ålesund",
+      "organizer": "Våren 2027",
+      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F52362%2Fweb-square.webp?version=PqKM2MvZUg1w9a6HSfIlvA==",
+      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/52362/103775/",
+      "tags": [
+        "annet"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "parken",
+      "source_id": "parken-52362-yoga-piano-20270601T1800",
+      "title": "Yoga Piano",
+      "start_at": "2027-06-01T18:00:00",
+      "end_at": "2027-06-01T19:30:00",
+      "location_name": "Parken kulturhus – Foajeen",
+      "city": "Ålesund",
+      "organizer": "Våren 2027",
+      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F52362%2Fweb-square.webp?version=PqKM2MvZUg1w9a6HSfIlvA==",
+      "url": "https://billetter.parkenkulturhus.no/nb/buyingflow/tickets/52362/103776/",
+      "tags": [
+        "annet"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "parken",
       "source_id": "parken-52373-elin-tvedt-sarbar-styrke",
       "title": "Elin Tvedt: Sårbar styrke",
       "start_at": "2027-01-11T18:00:00",
@@ -22043,15 +22129,15 @@
     },
     {
       "source": "parken",
-      "source_id": "parken-47759-ny-dato-tuva-ronny",
-      "title": "Ny dato! Tuva & Ronny",
+      "source_id": "parken-47759-tuva-ronny",
+      "title": "Tuva & Ronny",
       "start_at": "2027-01-13T19:00:00",
       "end_at": "2027-01-13T20:15:00",
       "location_name": "Parken kulturhus – Hovedscene",
       "city": "Ålesund",
       "organizer": "Eit show om kjærleik og gyros",
       "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F47759%2Fweb-square.webp?version=3y1cDDMdhlM82nAxlxq3Zg==",
-      "url": "https://www.parkenkulturhus.no/program/47759-ny-dato-tuva-ronny/",
+      "url": "https://www.parkenkulturhus.no/program/47759-tuva-ronny/",
       "tags": [
         "foredrag"
       ],
@@ -22728,6 +22814,25 @@
     },
     {
       "source": "parken",
+      "source_id": "parken-52701-viljeskallen-petter-northug-i-samtale-med-thor-gotaas",
+      "title": "Viljeskallen -Petter Northug i samtale med Thor Gotaas",
+      "start_at": "2027-04-27T19:00:00",
+      "end_at": "2027-04-27T21:00:00",
+      "location_name": "Parken kulturhus – Hovedscene",
+      "city": "Ålesund",
+      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F52701%2Fweb-square.webp?version=erpz+z4J2CVW/YOvvLGzVg==",
+      "url": "https://www.parkenkulturhus.no/program/52701-viljeskallen-petter-northug-i-samtale-med-thor-gotaas/",
+      "tags": [
+        "foredrag"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kultur"
+      ]
+    },
+    {
+      "source": "parken",
       "source_id": "parken-51478-hamlet",
       "title": "Hamlet",
       "start_at": "2027-04-28T19:00:00",
@@ -22885,6 +22990,25 @@
       "is_recurring": false,
       "category_ids": [
         "konsert"
+      ]
+    },
+    {
+      "source": "parken",
+      "source_id": "parken-52289-menneskehjernen-farlig-og-fantastisk",
+      "title": "Menneskehjernen – farlig og fantastisk",
+      "start_at": "2027-09-15T19:00:00",
+      "end_at": "2027-09-15T21:00:00",
+      "location_name": "Parken kulturhus – Hovedscene",
+      "city": "Ålesund",
+      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F52289%2Fweb-square.webp?version=BFe4Dqb7PpaqpbOA4p0WcQ==",
+      "url": "https://www.parkenkulturhus.no/program/52289-menneskehjernen-farlig-og-fantastisk/",
+      "tags": [
+        "foredrag"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kultur"
       ]
     },
     {
@@ -23070,24 +23194,6 @@
     },
     {
       "source": "bibliotek",
-      "source_id": "bibliotek-33712",
-      "title": "Hobbyverkstad ved Sjøholt bibliotek",
-      "start_at": "2026-12-14T14:30:00",
-      "is_free": true,
-      "location_name": "Sjøholt bibliotek",
-      "city": "Ålesund",
-      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/i82c6a62c-cad8-4a7c-a34f-6ddc805ef989/w300/k22dec3fd25ed/hobbyverkstad-sjoholt.png",
-      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33712&lang=1&MId1=18377",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "bibliotek",
       "source_id": "bibliotek-33767",
       "title": "Lesesirkel for ungdom: Ord som treffer",
       "start_at": "2026-12-16T15:00:00",
@@ -23199,94 +23305,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-28717-2026-12-13",
-      "title": "Helgeprogram i Atlanterhavsparken – akvarium og vitensenter",
-      "start_at": "2026-12-13",
-      "location_name": "Atlanterhavsparken Akvarium og Vitensenter",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/helgeprogram-i-atlanterhavsparken-akvarium-og-vitensenter-2/?occurrence=2026-12-13",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43013-2026-12-13",
-      "title": "Valeria Duca «Home» – Kunstutstilling på Forum",
-      "start_at": "2026-12-13",
-      "location_name": "Forum Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/valeria-duca-home-kunstutstilling-pa-forum/?occurrence=2026-12-13",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-24474-2026-12-13",
-      "title": "Brettspillkveld",
-      "start_at": "2026-12-13T19:00:00",
-      "end_at": "2026-12-13T23:55:00",
-      "location_name": "O'Connor's Irish Pub",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/brettspillkveld/?occurrence=2026-12-13",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43299-2026-12-14",
-      "title": "Julefrokost på Skansekaia",
-      "start_at": "2026-12-14T07:00:00",
-      "end_at": "2026-12-14T09:30:00",
-      "location_name": "Quality Hotel Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/julefrokost-pa-skansekaia/?occurrence=2026-12-14",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-23231-2026-12-14",
-      "title": "Seniorsvømming",
-      "start_at": "2026-12-14T08:00:00",
-      "end_at": "2026-12-14T11:00:00",
-      "location_name": "Bybadet",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/seniorsvomming/?occurrence=2026-12-14",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-32362-2026-12-14",
-      "title": "Sommerfuglen Aktivitet",
-      "start_at": "2026-12-14T10:00:00",
-      "end_at": "2026-12-14T15:00:00",
-      "location_name": "Sommerfuglen Aktivitet",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/sommerfuglen-aktivitet/?occurrence=2026-12-14",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-35112-2026-12-14",
       "title": "Aalesunds Museum er åpent hver dag, hele året!",
       "start_at": "2026-12-14T10:00:00",
@@ -23332,20 +23350,6 @@
       "category_ids": [
         "barn"
       ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-44692-2026-12-14",
-      "title": "Dykkernissen til Atlanterhavsparken",
-      "start_at": "2026-12-14T13:00:00",
-      "end_at": "2026-12-14T13:30:00",
-      "location_name": "Atlanterhavsparken Akvarium og Vitensenter",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/dykkernissen-til-atlanterhavsparken/?occurrence=2026-12-14",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
     },
     {
       "source": "bypatrioten",
@@ -25609,8 +25613,8 @@
       "source": "bypatrioten",
       "source_id": "bypatrioten-44712-2026-12-28",
       "title": "Sparkling Afternoon",
-      "start_at": "2026-12-28T16:00:00",
-      "end_at": "2026-12-28T18:00:00",
+      "start_at": "2026-12-28T18:00:00",
+      "end_at": "2026-12-28T20:00:00",
       "location_name": "Vino Bar",
       "city": "Ålesund",
       "url": "https://bypatrioten.com/event/sparkling-afternoon-559/?occurrence=2026-12-28",
@@ -26190,172 +26194,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-17843f83-f665-40d1-bf01-7ee23e939d29",
-      "title": "Focker In-Law",
-      "start_at": "2026-12-14T12:00:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/c8dbf5ce369d4c4bac79002ba0230e3a.jpg?w=1440&version=CC293F06BA153DD5A6CAE02660EFB211",
-      "url": "https://www.odeonkino.no/film/focker-in-law/",
-      "tags": [
-        "isense",
-        "komedie"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-4c76c9d5-5108-4de7-8d96-27cac2516832",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-14T12:15:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-725bc579-8e34-4d32-867c-9739a8fbd879",
-      "title": "Markens grøde",
-      "description": "Hans Petter Moland bringer Knut Hamsuns udødelige mesterverk Markens grøde til det store lerretet",
-      "start_at": "2026-12-14T12:15:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/ed68a212c5d64d08884a312bff232c7b.jpg?w=1440&version=E2B795DA436F583A0962792CC84266AA",
-      "url": "https://www.odeonkino.no/film/markens-grode/",
-      "tags": [
-        "luxe",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-88578ed5-977d-466a-a714-43608e4f5b18",
-      "title": "Wild Horse Nine",
-      "start_at": "2026-12-14T12:30:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/a5c76ccc78e044728366ccf99a51f8a3.jpg?w=1440&version=82D402B0D82CD84473D39498F456DE22",
-      "url": "https://www.odeonkino.no/film/wild-horse-nine/",
-      "tags": [
-        "sort komedie",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-7f43f53c-7366-4c79-a700-3a52bbcda68f",
-      "title": "Ebenezer",
-      "start_at": "2026-12-14T13:15:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
-      "url": "https://www.odeonkino.no/film/ebenezer/",
-      "tags": [
-        "luxe",
-        "sort komedie",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-106ae239-e539-4320-b427-e80acc621d0b",
-      "title": "You Can See Everything",
-      "start_at": "2026-12-14T13:30:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2b118f8cce79421998b4443e38a6cda8.jpg?w=1440&version=736D6B0C6724FDCAEF3E7D19123626F5",
-      "url": "https://www.odeonkino.no/film/you-can-see-everything/",
-      "tags": [
-        "luxe",
-        "dokumentar",
-        "biografi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-51e9d5bb-c3c0-462c-aba6-2d53a3645b1f",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-14T14:15:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-253da256-470d-452e-a55f-669f756e2357",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "start_at": "2026-12-14T14:30:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
-      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
-      "tags": [
-        "isense",
-        "action",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
     },
     {
       "source": "odeon",
@@ -27095,27 +26933,6 @@
         "familiefilm",
         "barnefilm",
         "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-5d98f68d-9751-4834-b7e2-226f686398e5",
-      "title": "Ebenezer",
-      "start_at": "2026-12-16T10:15:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
-      "url": "https://www.odeonkino.no/film/ebenezer/",
-      "tags": [
-        "luxe",
-        "sort komedie",
-        "drama"
       ],
       "age_groups": [],
       "is_recurring": false,
