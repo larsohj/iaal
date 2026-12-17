@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T05:57:39.016469+00:00",
-  "total": 1366,
+  "generated_at": "2026-12-17T13:10:17.859643+00:00",
+  "total": 1348,
   "failed_sources": [],
   "events": [
     {
@@ -51,29 +51,6 @@
     },
     {
       "source": "friskus",
-      "source_id": "friskus-f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
-      "title": "Dugnad hele året",
-      "start_at": "2026-11-09",
-      "end_at": "2027-12-31",
-      "is_free": false,
-      "location_name": "Aksla stadion",
-      "address": "Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.47601899999999,
-      "longitude": 6.184220100000001,
-      "organizer": "Aksla Vel",
-      "image_url": "https://ucarecdn.com/1119cf43-d7c5-44cd-a96c-83cbe9b347b6/-/crop/1525x416/0,104/-/preview/",
-      "url": "https://alesund.friskus.com/events/f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
-      "tags": [],
-      "age_groups": [
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
       "source_id": "friskus-fb482108-e841-4933-856c-6ea9de65b87c",
       "title": "Vi ser etter Frivillige som kan bidra på dagsenter for hjemmeboende personer med demens",
       "start_at": "2026-06-15",
@@ -94,1330 +71,6 @@
       ],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "bibliotek",
-      "source_id": "bibliotek-33758",
-      "title": "Les Vegas, baby!",
-      "start_at": "2026-12-17T11:00:00",
-      "is_free": true,
-      "location_name": "Ålesund bibliotek",
-      "city": "Ålesund",
-      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/i5e614b6f-3fb7-4566-8508-c18674f363d4/w300/k628e26cd06ab/778504861_1466354918851751_6224747989334387217_n.jpg",
-      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33758&lang=1&MId1=18377",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "family"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ],
-      "end_at": "2026-12-17T12:00:00",
-      "address": "Keiser Wilhelms g. 15, 6003 Ålesund, Norge",
-      "organizer": "Ålesund bibliotek"
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-404aa5f1-ed7f-4959-bd29-827af2f18f2f-53cd7d77-3c35-4cba-8dbb-9e3ac01c3b43",
-      "title": "Lesestund for barn ved Sjøholt bibliotek",
-      "start_at": "2026-12-17T11:30:00",
-      "end_at": "2026-12-17T12:00:00",
-      "is_free": true,
-      "location_name": "Biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/2c0b3dd8-b56b-41fd-9ca6-a3a25e4a84a0/-/crop/1448x758/0,641/-/preview/",
-      "url": "https://alesund.friskus.com/events/404aa5f1-ed7f-4959-bd29-827af2f18f2f",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-404aa5f1-ed7f-4959-bd29-827af2f18f2f-9292c321-5b36-44a4-b68f-f91c1c22b1f1",
-      "title": "Lesestund for barn ved Sjøholt bibliotek",
-      "start_at": "2027-01-28T11:30:00",
-      "end_at": "2027-01-28T12:00:00",
-      "is_free": true,
-      "location_name": "Biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/2c0b3dd8-b56b-41fd-9ca6-a3a25e4a84a0/-/crop/1448x758/0,641/-/preview/",
-      "url": "https://alesund.friskus.com/events/404aa5f1-ed7f-4959-bd29-827af2f18f2f",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-40a44459-40ee-41db-8d6e-45f41e210fd2",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2026-12-17T12:00:00",
-      "end_at": "2026-12-17T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-34137330-28a8-4b5e-9aa4-37bab1a79a6b",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-01-07T12:00:00",
-      "end_at": "2027-01-07T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-e7410c18-0b88-4aa8-b533-f02a85655571",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-01-14T12:00:00",
-      "end_at": "2027-01-14T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-bdc8a8a6-4355-4cce-84d1-4b70ce3c072a",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-01-21T12:00:00",
-      "end_at": "2027-01-21T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-aff275a5-8824-4d4b-bed5-5c3537f61ade",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-01-28T12:00:00",
-      "end_at": "2027-01-28T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-206bceaa-58b2-4c22-a585-cb198eff986e",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-02-04T12:00:00",
-      "end_at": "2027-02-04T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-5d021bd3-616e-4509-a765-7f4c2ef29c17",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-02-11T12:00:00",
-      "end_at": "2027-02-11T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-afc22396-7083-4bff-bf39-9cc030ed7dfb",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-02-18T12:00:00",
-      "end_at": "2027-02-18T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-27e043ca-9b9c-4e0b-8ce2-e8f68017c1a6",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-02-25T12:00:00",
-      "end_at": "2027-02-25T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-95d9fc0d-2bde-4227-b2a9-116a6a5f4c97",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-03-04T12:00:00",
-      "end_at": "2027-03-04T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-7ce37d05-418d-461c-bce9-6ff903cd3a2e",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-03-11T12:00:00",
-      "end_at": "2027-03-11T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-6c1d2aa3-ed70-42bf-b320-b861de3f9ea7",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-03-18T12:00:00",
-      "end_at": "2027-03-18T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-46f014e8-d97f-417a-9938-4e39a2e247e0",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-03-25T12:00:00",
-      "end_at": "2027-03-25T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-936f06a8-929b-4f92-9e92-e75e9f5d347e",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-04-01T12:00:00",
-      "end_at": "2027-04-01T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-59a05071-2754-437a-bff1-179f106fc8cd",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-04-08T12:00:00",
-      "end_at": "2027-04-08T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-552b4aac-cf80-4b1d-a7dc-80f9f417246d",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-04-15T12:00:00",
-      "end_at": "2027-04-15T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-70cbed8b-0dbb-4d1f-868a-20af3e9a8f53",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-04-22T12:00:00",
-      "end_at": "2027-04-22T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-e4397b4e-02c4-47f9-b341-e6a73f307997",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-04-29T12:00:00",
-      "end_at": "2027-04-29T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-99a543ed-c80a-4779-8dfd-1e0878223ef9",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-05-06T12:00:00",
-      "end_at": "2027-05-06T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-b9436908-5c06-487a-8726-9d4e23fbfac6",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-05-13T12:00:00",
-      "end_at": "2027-05-13T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-035f14c5-deec-498c-b1d3-fb9962372d01",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-05-20T12:00:00",
-      "end_at": "2027-05-20T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-cc039560-c599-4b0c-8a84-3fe459009f57",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-05-27T12:00:00",
-      "end_at": "2027-05-27T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-4876067c-537c-4f0d-84db-4986a8710666",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-06-03T12:00:00",
-      "end_at": "2027-06-03T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-70e1e374-4a35-4a90-a2e4-21942a421536",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-06-10T12:00:00",
-      "end_at": "2027-06-10T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-d700a560-a20d-4305-a658-a7ec8e452552",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-06-17T12:00:00",
-      "end_at": "2027-06-17T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-85ff212b-7e0f-493b-9787-d1a7d22732fc",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-06-24T12:00:00",
-      "end_at": "2027-06-24T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-cd743b8b-503a-43c2-9e71-bc92bb4256d6",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-07-01T12:00:00",
-      "end_at": "2027-07-01T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-6db40cc7-c47d-4b80-a578-da7a5cba9f66",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-07-08T12:00:00",
-      "end_at": "2027-07-08T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-12629eb8-1bb3-4648-bbfd-a0413394d912",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-07-15T12:00:00",
-      "end_at": "2027-07-15T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-52f319c8-557f-4c9f-af92-be2a207470a2",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-07-22T12:00:00",
-      "end_at": "2027-07-22T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-53149aa8-b3cc-4578-978c-72941a2b2026",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-07-29T12:00:00",
-      "end_at": "2027-07-29T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-4c4baa2d-56ca-489e-9587-041d5b81d223",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-08-05T12:00:00",
-      "end_at": "2027-08-05T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-b9f66e2e-9bd8-428c-9032-71d538e774c7",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-08-12T12:00:00",
-      "end_at": "2027-08-12T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-5bbd4746-1d31-4851-8308-711280de91a2",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-08-19T12:00:00",
-      "end_at": "2027-08-19T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-ef476007-fba0-4650-b7e8-cff9cac0e109",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-08-26T12:00:00",
-      "end_at": "2027-08-26T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-df972fc2-2379-486f-afd4-a4bd4a9102ea",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-09-02T12:00:00",
-      "end_at": "2027-09-02T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-549f7499-a5c0-49ec-995b-6f3402f5aad7",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-09-09T12:00:00",
-      "end_at": "2027-09-09T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-8b40671b-045b-4a39-a3d7-eca2262cfd47",
-      "title": "Naturmøteplassen ved Gomerløa",
-      "start_at": "2027-09-16T12:00:00",
-      "end_at": "2027-09-16T14:00:00",
-      "is_free": true,
-      "location_name": "Lysløypa Skodje, Gomerløa",
-      "address": "Lysløypa Skodje, Gomerløa",
-      "city": "Ålesund",
-      "organizer": "Skodje frivilligsentral",
-      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
-      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-ee9edf2b-60af-4417-8b71-11e1a648ed6a",
-      "title": "KOM OG TREN MED OSS",
-      "start_at": "2026-12-17T12:00:00",
-      "end_at": "2026-12-17T14:00:00",
-      "is_free": false,
-      "location_name": "Harøy",
-      "address": "Skulevegen",
-      "city": "Ålesund",
-      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
-      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
-      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-dc5bb595-8df7-4bb8-8a25-a04b34433e71",
-      "title": "KOM OG TREN MED OSS",
-      "start_at": "2027-01-07T12:00:00",
-      "end_at": "2027-01-07T14:00:00",
-      "is_free": false,
-      "location_name": "Harøy",
-      "address": "Skulevegen",
-      "city": "Ålesund",
-      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
-      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
-      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-3bd3a987-8b24-4461-81a5-ca4b18382332",
-      "title": "KOM OG TREN MED OSS",
-      "start_at": "2027-01-14T12:00:00",
-      "end_at": "2027-01-14T14:00:00",
-      "is_free": false,
-      "location_name": "Harøy",
-      "address": "Skulevegen",
-      "city": "Ålesund",
-      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
-      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
-      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-4b5e6fe9-175c-4e3f-a0ec-b8b36196b459",
-      "title": "KOM OG TREN MED OSS",
-      "start_at": "2027-01-21T12:00:00",
-      "end_at": "2027-01-21T14:00:00",
-      "is_free": false,
-      "location_name": "Harøy",
-      "address": "Skulevegen",
-      "city": "Ålesund",
-      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
-      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
-      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-e3722f39-ed72-4efc-b20b-0584c7e36017",
-      "title": "KOM OG TREN MED OSS",
-      "start_at": "2027-01-28T12:00:00",
-      "end_at": "2027-01-28T14:00:00",
-      "is_free": false,
-      "location_name": "Harøy",
-      "address": "Skulevegen",
-      "city": "Ålesund",
-      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
-      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
-      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-0dfb7b80-d0da-4e14-ac92-3ebf9fd07978",
-      "title": "KOM OG TREN MED OSS",
-      "start_at": "2027-02-04T12:00:00",
-      "end_at": "2027-02-04T14:00:00",
-      "is_free": false,
-      "location_name": "Harøy",
-      "address": "Skulevegen",
-      "city": "Ålesund",
-      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
-      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
-      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-f22bfbf1-1fe8-4e98-bf28-7a5db4ef572d",
-      "title": "KOM OG TREN MED OSS",
-      "start_at": "2027-02-11T12:00:00",
-      "end_at": "2027-02-11T14:00:00",
-      "is_free": false,
-      "location_name": "Harøy",
-      "address": "Skulevegen",
-      "city": "Ålesund",
-      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
-      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
-      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-bb1bc74d-63cd-455b-ae7f-be7a2645a3d1",
-      "title": "KOM OG TREN MED OSS",
-      "start_at": "2027-02-18T12:00:00",
-      "end_at": "2027-02-18T14:00:00",
-      "is_free": false,
-      "location_name": "Harøy",
-      "address": "Skulevegen",
-      "city": "Ålesund",
-      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
-      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
-      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-5264ea65-f31b-46f7-8950-471627a0368b",
-      "title": "KOM OG TREN MED OSS",
-      "start_at": "2027-02-25T12:00:00",
-      "end_at": "2027-02-25T14:00:00",
-      "is_free": false,
-      "location_name": "Harøy",
-      "address": "Skulevegen",
-      "city": "Ålesund",
-      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
-      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
-      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-92f6e50e-eec5-4faa-8617-7796d46e90c1",
-      "title": "KOM OG TREN MED OSS",
-      "start_at": "2027-03-04T12:00:00",
-      "end_at": "2027-03-04T14:00:00",
-      "is_free": false,
-      "location_name": "Harøy",
-      "address": "Skulevegen",
-      "city": "Ålesund",
-      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
-      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
-      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-6fb4e9c8-6d1a-4105-9dd0-cc4b77c6f19b",
-      "title": "KOM OG TREN MED OSS",
-      "start_at": "2027-03-11T12:00:00",
-      "end_at": "2027-03-11T14:00:00",
-      "is_free": false,
-      "location_name": "Harøy",
-      "address": "Skulevegen",
-      "city": "Ålesund",
-      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
-      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
-      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-2813de20-ce57-41df-95a7-d6ba0ed5e4dc",
-      "title": "KOM OG TREN MED OSS",
-      "start_at": "2027-03-18T12:00:00",
-      "end_at": "2027-03-18T14:00:00",
-      "is_free": false,
-      "location_name": "Harøy",
-      "address": "Skulevegen",
-      "city": "Ålesund",
-      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
-      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
-      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
     },
     {
       "source": "friskus",
@@ -7369,6 +6022,29 @@
     },
     {
       "source": "friskus",
+      "source_id": "friskus-f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
+      "title": "Dugnad hele året",
+      "start_at": "2026-11-09",
+      "end_at": "2027-12-31",
+      "is_free": false,
+      "location_name": "Aksla stadion",
+      "address": "Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.47601899999999,
+      "longitude": 6.184220100000001,
+      "organizer": "Aksla Vel",
+      "image_url": "https://ucarecdn.com/1119cf43-d7c5-44cd-a96c-83cbe9b347b6/-/crop/1525x416/0,104/-/preview/",
+      "url": "https://alesund.friskus.com/events/f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
+      "tags": [],
+      "age_groups": [
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
       "source_id": "friskus-fd3cf089-fd4b-4773-85d6-707e40071b55",
       "title": "Få hjelp av Kreftforeningens hverdagshjelp i Ålesund",
       "start_at": "2024-06-06",
@@ -12325,29 +11001,27 @@
       "category_ids": []
     },
     {
-      "source": "friskus",
-      "source_id": "friskus-ec6e0c4e-0785-4b39-bcdd-30c776e8a3d2-060dfe5d-638c-47ba-829f-8b45c96cf95e",
+      "source": "bibliotek",
+      "source_id": "bibliotek-33896",
       "title": "Strikkekafé på Ålesund bibliotek",
       "start_at": "2027-01-06T12:00:00",
-      "end_at": "2027-01-06T14:00:00",
       "is_free": true,
       "location_name": "Ålesund bibliotek",
-      "address": "Keiser Wilhelms g., Ålesund, Norge",
       "city": "Ålesund",
-      "latitude": 62.4715072,
-      "longitude": 6.1600344,
-      "organizer": "Ålesund bibliotek",
-      "image_url": "https://ucarecdn.com/79818942-e3d1-4e03-b86b-903d88af5e27/-/crop/1099x300/0,0/-/preview/",
-      "url": "https://alesund.friskus.com/events/ec6e0c4e-0785-4b39-bcdd-30c776e8a3d2",
+      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/ia217bac8-62c4-4b43-906b-a3f46e0df5cb/w300/k564b81c6d2b6/strikkekafe-2027.jpg",
+      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33896&lang=1&MId1=18377",
       "tags": [],
       "age_groups": [
         "senior",
         "pensioner"
       ],
-      "is_recurring": true,
+      "is_recurring": false,
       "category_ids": [
         "kultur"
-      ]
+      ],
+      "end_at": "2027-01-06T14:00:00",
+      "address": "Keiser Wilhelms g., Ålesund, Norge",
+      "organizer": "Ålesund bibliotek"
     },
     {
       "source": "friskus",
@@ -13474,6 +12148,1210 @@
       "is_recurring": true,
       "category_ids": [
         "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-34137330-28a8-4b5e-9aa4-37bab1a79a6b",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-01-07T12:00:00",
+      "end_at": "2027-01-07T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-e7410c18-0b88-4aa8-b533-f02a85655571",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-01-14T12:00:00",
+      "end_at": "2027-01-14T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-bdc8a8a6-4355-4cce-84d1-4b70ce3c072a",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-01-21T12:00:00",
+      "end_at": "2027-01-21T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-aff275a5-8824-4d4b-bed5-5c3537f61ade",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-01-28T12:00:00",
+      "end_at": "2027-01-28T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-206bceaa-58b2-4c22-a585-cb198eff986e",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-02-04T12:00:00",
+      "end_at": "2027-02-04T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-5d021bd3-616e-4509-a765-7f4c2ef29c17",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-02-11T12:00:00",
+      "end_at": "2027-02-11T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-afc22396-7083-4bff-bf39-9cc030ed7dfb",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-02-18T12:00:00",
+      "end_at": "2027-02-18T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-27e043ca-9b9c-4e0b-8ce2-e8f68017c1a6",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-02-25T12:00:00",
+      "end_at": "2027-02-25T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-95d9fc0d-2bde-4227-b2a9-116a6a5f4c97",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-03-04T12:00:00",
+      "end_at": "2027-03-04T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-7ce37d05-418d-461c-bce9-6ff903cd3a2e",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-03-11T12:00:00",
+      "end_at": "2027-03-11T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-6c1d2aa3-ed70-42bf-b320-b861de3f9ea7",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-03-18T12:00:00",
+      "end_at": "2027-03-18T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-46f014e8-d97f-417a-9938-4e39a2e247e0",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-03-25T12:00:00",
+      "end_at": "2027-03-25T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-936f06a8-929b-4f92-9e92-e75e9f5d347e",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-04-01T12:00:00",
+      "end_at": "2027-04-01T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-59a05071-2754-437a-bff1-179f106fc8cd",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-04-08T12:00:00",
+      "end_at": "2027-04-08T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-552b4aac-cf80-4b1d-a7dc-80f9f417246d",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-04-15T12:00:00",
+      "end_at": "2027-04-15T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-70cbed8b-0dbb-4d1f-868a-20af3e9a8f53",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-04-22T12:00:00",
+      "end_at": "2027-04-22T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-e4397b4e-02c4-47f9-b341-e6a73f307997",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-04-29T12:00:00",
+      "end_at": "2027-04-29T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-99a543ed-c80a-4779-8dfd-1e0878223ef9",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-05-06T12:00:00",
+      "end_at": "2027-05-06T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-b9436908-5c06-487a-8726-9d4e23fbfac6",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-05-13T12:00:00",
+      "end_at": "2027-05-13T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-035f14c5-deec-498c-b1d3-fb9962372d01",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-05-20T12:00:00",
+      "end_at": "2027-05-20T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-cc039560-c599-4b0c-8a84-3fe459009f57",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-05-27T12:00:00",
+      "end_at": "2027-05-27T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-4876067c-537c-4f0d-84db-4986a8710666",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-06-03T12:00:00",
+      "end_at": "2027-06-03T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-70e1e374-4a35-4a90-a2e4-21942a421536",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-06-10T12:00:00",
+      "end_at": "2027-06-10T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-d700a560-a20d-4305-a658-a7ec8e452552",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-06-17T12:00:00",
+      "end_at": "2027-06-17T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-85ff212b-7e0f-493b-9787-d1a7d22732fc",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-06-24T12:00:00",
+      "end_at": "2027-06-24T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-cd743b8b-503a-43c2-9e71-bc92bb4256d6",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-07-01T12:00:00",
+      "end_at": "2027-07-01T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-6db40cc7-c47d-4b80-a578-da7a5cba9f66",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-07-08T12:00:00",
+      "end_at": "2027-07-08T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-12629eb8-1bb3-4648-bbfd-a0413394d912",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-07-15T12:00:00",
+      "end_at": "2027-07-15T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-52f319c8-557f-4c9f-af92-be2a207470a2",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-07-22T12:00:00",
+      "end_at": "2027-07-22T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-53149aa8-b3cc-4578-978c-72941a2b2026",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-07-29T12:00:00",
+      "end_at": "2027-07-29T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-4c4baa2d-56ca-489e-9587-041d5b81d223",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-08-05T12:00:00",
+      "end_at": "2027-08-05T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-b9f66e2e-9bd8-428c-9032-71d538e774c7",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-08-12T12:00:00",
+      "end_at": "2027-08-12T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-5bbd4746-1d31-4851-8308-711280de91a2",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-08-19T12:00:00",
+      "end_at": "2027-08-19T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-ef476007-fba0-4650-b7e8-cff9cac0e109",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-08-26T12:00:00",
+      "end_at": "2027-08-26T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-df972fc2-2379-486f-afd4-a4bd4a9102ea",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-09-02T12:00:00",
+      "end_at": "2027-09-02T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-549f7499-a5c0-49ec-995b-6f3402f5aad7",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-09-09T12:00:00",
+      "end_at": "2027-09-09T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-a28eb8b7-da9c-464c-a838-a7a352e88326-8b40671b-045b-4a39-a3d7-eca2262cfd47",
+      "title": "Naturmøteplassen ved Gomerløa",
+      "start_at": "2027-09-16T12:00:00",
+      "end_at": "2027-09-16T14:00:00",
+      "is_free": true,
+      "location_name": "Lysløypa Skodje, Gomerløa",
+      "address": "Lysløypa Skodje, Gomerløa",
+      "city": "Ålesund",
+      "organizer": "Skodje frivilligsentral",
+      "image_url": "https://ucarecdn.com/8830820c-b542-4a52-85bc-07d2d1c201c9/-/crop/640x174/0,38/-/preview/",
+      "url": "https://alesund.friskus.com/events/a28eb8b7-da9c-464c-a838-a7a352e88326",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-dc5bb595-8df7-4bb8-8a25-a04b34433e71",
+      "title": "KOM OG TREN MED OSS",
+      "start_at": "2027-01-07T12:00:00",
+      "end_at": "2027-01-07T14:00:00",
+      "is_free": false,
+      "location_name": "Harøy",
+      "address": "Skulevegen",
+      "city": "Ålesund",
+      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
+      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
+      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-3bd3a987-8b24-4461-81a5-ca4b18382332",
+      "title": "KOM OG TREN MED OSS",
+      "start_at": "2027-01-14T12:00:00",
+      "end_at": "2027-01-14T14:00:00",
+      "is_free": false,
+      "location_name": "Harøy",
+      "address": "Skulevegen",
+      "city": "Ålesund",
+      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
+      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
+      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-4b5e6fe9-175c-4e3f-a0ec-b8b36196b459",
+      "title": "KOM OG TREN MED OSS",
+      "start_at": "2027-01-21T12:00:00",
+      "end_at": "2027-01-21T14:00:00",
+      "is_free": false,
+      "location_name": "Harøy",
+      "address": "Skulevegen",
+      "city": "Ålesund",
+      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
+      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
+      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-e3722f39-ed72-4efc-b20b-0584c7e36017",
+      "title": "KOM OG TREN MED OSS",
+      "start_at": "2027-01-28T12:00:00",
+      "end_at": "2027-01-28T14:00:00",
+      "is_free": false,
+      "location_name": "Harøy",
+      "address": "Skulevegen",
+      "city": "Ålesund",
+      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
+      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
+      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-0dfb7b80-d0da-4e14-ac92-3ebf9fd07978",
+      "title": "KOM OG TREN MED OSS",
+      "start_at": "2027-02-04T12:00:00",
+      "end_at": "2027-02-04T14:00:00",
+      "is_free": false,
+      "location_name": "Harøy",
+      "address": "Skulevegen",
+      "city": "Ålesund",
+      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
+      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
+      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-f22bfbf1-1fe8-4e98-bf28-7a5db4ef572d",
+      "title": "KOM OG TREN MED OSS",
+      "start_at": "2027-02-11T12:00:00",
+      "end_at": "2027-02-11T14:00:00",
+      "is_free": false,
+      "location_name": "Harøy",
+      "address": "Skulevegen",
+      "city": "Ålesund",
+      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
+      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
+      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-bb1bc74d-63cd-455b-ae7f-be7a2645a3d1",
+      "title": "KOM OG TREN MED OSS",
+      "start_at": "2027-02-18T12:00:00",
+      "end_at": "2027-02-18T14:00:00",
+      "is_free": false,
+      "location_name": "Harøy",
+      "address": "Skulevegen",
+      "city": "Ålesund",
+      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
+      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
+      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-5264ea65-f31b-46f7-8950-471627a0368b",
+      "title": "KOM OG TREN MED OSS",
+      "start_at": "2027-02-25T12:00:00",
+      "end_at": "2027-02-25T14:00:00",
+      "is_free": false,
+      "location_name": "Harøy",
+      "address": "Skulevegen",
+      "city": "Ålesund",
+      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
+      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
+      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-92f6e50e-eec5-4faa-8617-7796d46e90c1",
+      "title": "KOM OG TREN MED OSS",
+      "start_at": "2027-03-04T12:00:00",
+      "end_at": "2027-03-04T14:00:00",
+      "is_free": false,
+      "location_name": "Harøy",
+      "address": "Skulevegen",
+      "city": "Ålesund",
+      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
+      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
+      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-6fb4e9c8-6d1a-4105-9dd0-cc4b77c6f19b",
+      "title": "KOM OG TREN MED OSS",
+      "start_at": "2027-03-11T12:00:00",
+      "end_at": "2027-03-11T14:00:00",
+      "is_free": false,
+      "location_name": "Harøy",
+      "address": "Skulevegen",
+      "city": "Ålesund",
+      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
+      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
+      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-c089a768-2bee-4088-84df-247ab2782c80-2813de20-ce57-41df-95a7-d6ba0ed5e4dc",
+      "title": "KOM OG TREN MED OSS",
+      "start_at": "2027-03-18T12:00:00",
+      "end_at": "2027-03-18T14:00:00",
+      "is_free": false,
+      "location_name": "Harøy",
+      "address": "Skulevegen",
+      "city": "Ålesund",
+      "organizer": "Harøy Helselag. Nasjonalforeningen for folkehelsen.",
+      "image_url": "https://ucarecdn.com/9a52db78-a523-45ee-94b9-38657ae52367/",
+      "url": "https://alesund.friskus.com/events/c089a768-2bee-4088-84df-247ab2782c80",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
       ]
     },
     {
@@ -15741,6 +15619,30 @@
     },
     {
       "source": "friskus",
+      "source_id": "friskus-404aa5f1-ed7f-4959-bd29-827af2f18f2f-9292c321-5b36-44a4-b68f-f91c1c22b1f1",
+      "title": "Lesestund for barn ved Sjøholt bibliotek",
+      "start_at": "2027-01-28T11:30:00",
+      "end_at": "2027-01-28T12:00:00",
+      "is_free": true,
+      "location_name": "Biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/2c0b3dd8-b56b-41fd-9ca6-a3a25e4a84a0/-/crop/1448x758/0,641/-/preview/",
+      "url": "https://alesund.friskus.com/events/404aa5f1-ed7f-4959-bd29-827af2f18f2f",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
       "source_id": "friskus-113236fd-4b0f-4bd5-8d2d-1b55b6a8e72f",
       "title": "Grunnkurs i DNA med slekt og data Ålesund",
       "start_at": "2027-02-01T17:30:00",
@@ -17644,136 +17546,6 @@
     },
     {
       "source": "friskus",
-      "source_id": "friskus-cb765ce4-6205-4627-95c9-32f0215b1e2c-83d07b41-7501-46ac-a353-3327758c15f4",
-      "title": "Formiddagstreff",
-      "start_at": "2026-12-17T11:00:00",
-      "end_at": "2026-12-17T14:00:00",
-      "is_free": false,
-      "location_name": "Vigra",
-      "address": "Postvegen 615, 6040 Vigra",
-      "city": "Giske",
-      "latitude": 62.5819217,
-      "longitude": 6.1254902,
-      "organizer": "Vigra Aktivitets og Frivillighetssentral VAF",
-      "image_url": "https://ucarecdn.com/1a2a6ea2-a5a0-4192-a3a5-7df8680151dc/-/scale_crop/1100x300/smart/-/resize/x300/-/setfill/6E37CB/-/crop/1100x300/center/",
-      "url": "https://alesund.friskus.com/events/cb765ce4-6205-4627-95c9-32f0215b1e2c",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-cb765ce4-6205-4627-95c9-32f0215b1e2c-b0b70451-7b38-4935-a475-f2f738d75d03",
-      "title": "Formiddagstreff",
-      "start_at": "2026-12-22T11:00:00",
-      "end_at": "2026-12-22T14:00:00",
-      "is_free": false,
-      "location_name": "Vigra",
-      "address": "Postvegen 615, 6040 Vigra",
-      "city": "Giske",
-      "latitude": 62.5819217,
-      "longitude": 6.1254902,
-      "organizer": "Vigra Aktivitets og Frivillighetssentral VAF",
-      "image_url": "https://ucarecdn.com/1a2a6ea2-a5a0-4192-a3a5-7df8680151dc/-/scale_crop/1100x300/smart/-/resize/x300/-/setfill/6E37CB/-/crop/1100x300/center/",
-      "url": "https://alesund.friskus.com/events/cb765ce4-6205-4627-95c9-32f0215b1e2c",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-cb765ce4-6205-4627-95c9-32f0215b1e2c-13857f27-fdc9-45c1-9f2f-c74558344b53",
-      "title": "Formiddagstreff",
-      "start_at": "2026-12-24T11:00:00",
-      "end_at": "2026-12-24T14:00:00",
-      "is_free": false,
-      "location_name": "Vigra",
-      "address": "Postvegen 615, 6040 Vigra",
-      "city": "Giske",
-      "latitude": 62.5819217,
-      "longitude": 6.1254902,
-      "organizer": "Vigra Aktivitets og Frivillighetssentral VAF",
-      "image_url": "https://ucarecdn.com/1a2a6ea2-a5a0-4192-a3a5-7df8680151dc/-/scale_crop/1100x300/smart/-/resize/x300/-/setfill/6E37CB/-/crop/1100x300/center/",
-      "url": "https://alesund.friskus.com/events/cb765ce4-6205-4627-95c9-32f0215b1e2c",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-cb765ce4-6205-4627-95c9-32f0215b1e2c-7fca7664-2751-4c0c-9162-9fbffa6ba1a6",
-      "title": "Formiddagstreff",
-      "start_at": "2026-12-29T11:00:00",
-      "end_at": "2026-12-29T14:00:00",
-      "is_free": false,
-      "location_name": "Vigra",
-      "address": "Postvegen 615, 6040 Vigra",
-      "city": "Giske",
-      "latitude": 62.5819217,
-      "longitude": 6.1254902,
-      "organizer": "Vigra Aktivitets og Frivillighetssentral VAF",
-      "image_url": "https://ucarecdn.com/1a2a6ea2-a5a0-4192-a3a5-7df8680151dc/-/scale_crop/1100x300/smart/-/resize/x300/-/setfill/6E37CB/-/crop/1100x300/center/",
-      "url": "https://alesund.friskus.com/events/cb765ce4-6205-4627-95c9-32f0215b1e2c",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-cb765ce4-6205-4627-95c9-32f0215b1e2c-dbf193b9-56d7-4990-aae9-9adebfae7854",
-      "title": "Formiddagstreff",
-      "start_at": "2026-12-31T11:00:00",
-      "end_at": "2026-12-31T14:00:00",
-      "is_free": false,
-      "location_name": "Vigra",
-      "address": "Postvegen 615, 6040 Vigra",
-      "city": "Giske",
-      "latitude": 62.5819217,
-      "longitude": 6.1254902,
-      "organizer": "Vigra Aktivitets og Frivillighetssentral VAF",
-      "image_url": "https://ucarecdn.com/1a2a6ea2-a5a0-4192-a3a5-7df8680151dc/-/scale_crop/1100x300/smart/-/resize/x300/-/setfill/6E37CB/-/crop/1100x300/center/",
-      "url": "https://alesund.friskus.com/events/cb765ce4-6205-4627-95c9-32f0215b1e2c",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
       "source_id": "friskus-4099e8e2-02df-4c0a-880e-02130c8fd1c7-3949e55c-d9da-48d0-bb20-52a8912553f9",
       "title": "Biblioteket er ope :)",
       "start_at": "2026-12-17T13:00:00",
@@ -18185,6 +17957,110 @@
       "category_ids": [
         "barn"
       ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-cb765ce4-6205-4627-95c9-32f0215b1e2c-b0b70451-7b38-4935-a475-f2f738d75d03",
+      "title": "Formiddagstreff",
+      "start_at": "2026-12-22T11:00:00",
+      "end_at": "2026-12-22T14:00:00",
+      "is_free": false,
+      "location_name": "Vigra",
+      "address": "Postvegen 615, 6040 Vigra",
+      "city": "Giske",
+      "latitude": 62.5819217,
+      "longitude": 6.1254902,
+      "organizer": "Vigra Aktivitets og Frivillighetssentral VAF",
+      "image_url": "https://ucarecdn.com/1a2a6ea2-a5a0-4192-a3a5-7df8680151dc/-/scale_crop/1100x300/smart/-/resize/x300/-/setfill/6E37CB/-/crop/1100x300/center/",
+      "url": "https://alesund.friskus.com/events/cb765ce4-6205-4627-95c9-32f0215b1e2c",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-cb765ce4-6205-4627-95c9-32f0215b1e2c-13857f27-fdc9-45c1-9f2f-c74558344b53",
+      "title": "Formiddagstreff",
+      "start_at": "2026-12-24T11:00:00",
+      "end_at": "2026-12-24T14:00:00",
+      "is_free": false,
+      "location_name": "Vigra",
+      "address": "Postvegen 615, 6040 Vigra",
+      "city": "Giske",
+      "latitude": 62.5819217,
+      "longitude": 6.1254902,
+      "organizer": "Vigra Aktivitets og Frivillighetssentral VAF",
+      "image_url": "https://ucarecdn.com/1a2a6ea2-a5a0-4192-a3a5-7df8680151dc/-/scale_crop/1100x300/smart/-/resize/x300/-/setfill/6E37CB/-/crop/1100x300/center/",
+      "url": "https://alesund.friskus.com/events/cb765ce4-6205-4627-95c9-32f0215b1e2c",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-cb765ce4-6205-4627-95c9-32f0215b1e2c-7fca7664-2751-4c0c-9162-9fbffa6ba1a6",
+      "title": "Formiddagstreff",
+      "start_at": "2026-12-29T11:00:00",
+      "end_at": "2026-12-29T14:00:00",
+      "is_free": false,
+      "location_name": "Vigra",
+      "address": "Postvegen 615, 6040 Vigra",
+      "city": "Giske",
+      "latitude": 62.5819217,
+      "longitude": 6.1254902,
+      "organizer": "Vigra Aktivitets og Frivillighetssentral VAF",
+      "image_url": "https://ucarecdn.com/1a2a6ea2-a5a0-4192-a3a5-7df8680151dc/-/scale_crop/1100x300/smart/-/resize/x300/-/setfill/6E37CB/-/crop/1100x300/center/",
+      "url": "https://alesund.friskus.com/events/cb765ce4-6205-4627-95c9-32f0215b1e2c",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-cb765ce4-6205-4627-95c9-32f0215b1e2c-dbf193b9-56d7-4990-aae9-9adebfae7854",
+      "title": "Formiddagstreff",
+      "start_at": "2026-12-31T11:00:00",
+      "end_at": "2026-12-31T14:00:00",
+      "is_free": false,
+      "location_name": "Vigra",
+      "address": "Postvegen 615, 6040 Vigra",
+      "city": "Giske",
+      "latitude": 62.5819217,
+      "longitude": 6.1254902,
+      "organizer": "Vigra Aktivitets og Frivillighetssentral VAF",
+      "image_url": "https://ucarecdn.com/1a2a6ea2-a5a0-4192-a3a5-7df8680151dc/-/scale_crop/1100x300/smart/-/resize/x300/-/setfill/6E37CB/-/crop/1100x300/center/",
+      "url": "https://alesund.friskus.com/events/cb765ce4-6205-4627-95c9-32f0215b1e2c",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
     },
     {
       "source": "friskus",
@@ -19231,7 +19107,7 @@
       "latitude": 62.4731855,
       "longitude": 6.1566945,
       "organizer": "Racoon Coffee",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-1.jpeg?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-2.jpeg?class=w768",
       "url": "https://tikkio.com/events/68028-gingerbread-decorating-night",
       "tags": [],
       "age_groups": [],
@@ -20520,6 +20396,27 @@
     },
     {
       "source": "tikkio",
+      "source_id": "tikkio-aafa5806919d82971a7f29bb9711f750",
+      "title": "Menneskemøte i verdas kriser",
+      "description": "<p><em>To sulamittar fortel frå internasjonalt hjelpearbeid</em></p><p></p><p>Kva får nokon til å reise ut for å hjelpe? Korleis er det å møte menneske i krig og katastrofar, og kva gjer slike møte med ein sjølv?</p><p>Gjennom sterke bilete, personlege forteljingar og samtale tek ein sjukepleiar og ein fotograf oss med ut i verda.</p><p>Ein kveld om menneskeleg styrke, sårbarheit, håp og medmenneskelegheit.</p><p><strong>Vel møtt til en inspirerande samtalekveld i samband med 100-årsjubileet til Langevåg Røde Kors!</strong></p><p></p>",
+      "start_at": "2027-02-04T18:30:00",
+      "end_at": "2027-02-04T21:00:00",
+      "is_free": false,
+      "price_text": "NOK 150.00",
+      "location_name": "Friheim",
+      "city": "Sula",
+      "latitude": 62.4407847,
+      "longitude": 6.1915121,
+      "organizer": "LANGEVÅG RØDE KORS",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_1d554a6f788ad1c8eccaf62652f5da0e.webp?class=w768",
+      "url": "https://tikkio.com/events/68140-menneskemote-i-verdas-kriser",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "tikkio",
       "source_id": "tikkio-88b1a408bef12a684df9e362bb8dd996",
       "title": "Kåre Indrehus ",
       "description": "<p></p>",
@@ -20638,7 +20535,7 @@
       "latitude": 62.4677731,
       "longitude": 6.3477846,
       "organizer": "Spjelkavik sokn",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_635f7081eefcfbab16b36e62732669a6.webp?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_45ee96523b79a249995455e4aaaa13d3.webp?class=w768",
       "url": "https://tikkio.com/events/66980-iver-kleive-knut-reiersrud-vidunderligst-av-alt-pa-jord",
       "tags": [],
       "age_groups": [],
@@ -22010,25 +21907,6 @@
     },
     {
       "source": "bibliotek",
-      "source_id": "bibliotek-33693",
-      "title": "Lesestund ved Sjøholt bibliotek",
-      "start_at": "2026-12-17T11:31:00",
-      "is_free": true,
-      "location_name": "Sjøholt bibliotek",
-      "city": "Ålesund",
-      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/i983123fe-851f-46e8-8d9b-9a3a1022117c/w300/k5028f03d37fb/2025-lesestund-for-barn-plakat-staande-line.jpg",
-      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33693&lang=1&MId1=18377",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "bibliotek",
       "source_id": "bibliotek-33818",
       "title": "Bokkino for barnehagar (3 - 6 år)",
       "start_at": "2026-12-18T11:00:00",
@@ -22102,18 +21980,22 @@
       "end_at": null
     },
     {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43299-2026-12-17",
-      "title": "Julefrokost på Skansekaia",
-      "start_at": "2026-12-17T07:00:00",
-      "end_at": "2026-12-17T09:30:00",
-      "location_name": "Quality Hotel Ålesund",
+      "source": "bibliotek",
+      "source_id": "bibliotek-33922",
+      "title": "Leksehjelp for vaksne",
+      "start_at": "2027-01-11T14:30:00",
+      "is_free": true,
+      "location_name": "Ålesund bibliotek",
       "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/julefrokost-pa-skansekaia/?occurrence=2026-12-17",
+      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/id455acc3-709e-4515-94a6-88d2d28fd02d/w300/k372a78c7cd92/leksehjelp-facebook.jpg",
+      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33922&lang=1&MId1=18377",
       "tags": [],
       "age_groups": [],
       "is_recurring": false,
-      "category_ids": []
+      "category_ids": [
+        "kultur"
+      ],
+      "end_at": null
     },
     {
       "source": "bypatrioten",
@@ -22179,22 +22061,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-45243-2026-12-17-1797507000",
-      "title": "Lesestund for barn",
-      "start_at": "2026-12-17T11:30:00",
-      "end_at": "2026-12-17T12:00:00",
-      "location_name": "Sjøholt bibliotek",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/lesestund-for-barn/?occurrence=2026-12-17&time=1797507000",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-30716-2026-12-17",
       "title": "Åpen gård – Borgund Dyreklubb",
       "start_at": "2026-12-17T12:00:00",
@@ -22208,20 +22074,6 @@
       "category_ids": [
         "barn"
       ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-44692-2026-12-17",
-      "title": "Dykkernissen til Atlanterhavsparken",
-      "start_at": "2026-12-17T13:00:00",
-      "end_at": "2026-12-17T13:30:00",
-      "location_name": "Atlanterhavsparken Akvarium og Vitensenter",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/dykkernissen-til-atlanterhavsparken/?occurrence=2026-12-17",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
     },
     {
       "source": "bypatrioten",
@@ -24525,241 +24377,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-3d88b14b-e47d-473e-8509-2c4406f023e4",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-17T10:00:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "luxe",
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-9a96cc44-b027-452a-b0ac-7a308aee9050",
-      "title": "Mysteriepakken",
-      "start_at": "2026-12-17T10:00:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/8bc5d963027843f99557b048c8e2eda5.jpg?w=1440&version=39F8AAFC0D79FE4CD69477F1C4924806",
-      "url": "https://www.odeonkino.no/film/mysteriepakken/",
-      "tags": [
-        "luxe",
-        "familiefilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-2b6ac6f5-7506-4f73-aece-2b630f8e7e82",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-17T10:15:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-a74cb371-db07-4062-af88-7ad9a6951e14",
-      "title": "Jul med Astrid Lindgren",
-      "description": "Opplev en magisk jul med Astrid Lindgrens klassiske figurer som Emil, Kajsa Kavat og Per Pusling i et hjertevarmt juleeventyr for hele familien.",
-      "start_at": "2026-12-17T10:15:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/80695c1ac5994dff99e41d5b6f02033f.jpg?w=1440&version=06A590A8CDD99CC65F945890E6F7E82B",
-      "url": "https://www.odeonkino.no/film/jul-med-astrid-lindgren/",
-      "tags": [
-        "animasjon",
-        "barnefilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-d48f4d8e-e483-4bc6-9bc1-bbc189a105d1",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-17T11:00:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-03c3b819-ff9d-4b6e-8076-acbbd771c0ef",
-      "title": "Markens grøde",
-      "description": "Hans Petter Moland bringer Knut Hamsuns udødelige mesterverk Markens grøde til det store lerretet",
-      "start_at": "2026-12-17T12:00:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/ed68a212c5d64d08884a312bff232c7b.jpg?w=1440&version=E2B795DA436F583A0962792CC84266AA",
-      "url": "https://www.odeonkino.no/film/markens-grode/",
-      "tags": [
-        "luxe",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-08becc44-d3a1-4869-b8e8-974067f3f201",
-      "title": "Mysteriepakken",
-      "start_at": "2026-12-17T12:00:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/8bc5d963027843f99557b048c8e2eda5.jpg?w=1440&version=39F8AAFC0D79FE4CD69477F1C4924806",
-      "url": "https://www.odeonkino.no/film/mysteriepakken/",
-      "tags": [
-        "luxe",
-        "familiefilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-3f6e7b16-bb8a-478e-9773-2ad97077e375",
-      "title": "Love Actually",
-      "description": "Alle sier at vi lever i en verden full av hat og grådighet - men jeg ser det ikke sånn. For meg ser det ut som Kjærligheten er overalt.",
-      "start_at": "2026-12-17T12:00:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/7bd74471853f495799ab0257a71ab1f7.jpg?w=1440&version=23B29387287CAB437B92387DBF8545AE",
-      "url": "https://www.odeonkino.no/film/love-actually/",
-      "tags": [
-        "luxe",
-        "romantikk"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-d868536f-c36a-400b-999c-98372cdc8fd6",
-      "title": "Reisen til Julestjernen 50-årsjubileum",
-      "start_at": "2026-12-17T12:00:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1aa49e20ec6146c49ac36cdc5a187884.jpg?w=1440&version=8869DEB6F1DE604E0A49A4E67D954E98",
-      "url": "https://www.odeonkino.no/film/reisen-til-julestjernen-50-arsjubileum/",
-      "tags": [
-        "familiefilm",
-        "eventyr"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-4753a83b-2103-45cd-b321-26e6ea7ce7e3",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-17T14:00:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-f0edf10d-a000-4f48-a321-7beb33f372cf",
-      "title": "Jul med Astrid Lindgren",
-      "description": "Opplev en magisk jul med Astrid Lindgrens klassiske figurer som Emil, Kajsa Kavat og Per Pusling i et hjertevarmt juleeventyr for hele familien.",
-      "start_at": "2026-12-17T14:00:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/80695c1ac5994dff99e41d5b6f02033f.jpg?w=1440&version=06A590A8CDD99CC65F945890E6F7E82B",
-      "url": "https://www.odeonkino.no/film/jul-med-astrid-lindgren/",
-      "tags": [
-        "luxe",
-        "animasjon",
-        "barnefilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
     },
     {
       "source": "odeon",
