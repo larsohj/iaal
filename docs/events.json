@@ -1,60 +1,8 @@
 {
-  "generated_at": "2026-12-18T12:51:04.009075+00:00",
-  "total": 1329,
+  "generated_at": "2026-12-18T22:04:53.362343+00:00",
+  "total": 1298,
   "failed_sources": [],
   "events": [
-    {
-      "source": "friskus",
-      "source_id": "friskus-eb4c899b-fc9a-42b1-a8e5-cf7f74a7b4c5",
-      "title": "\"Julete\" dagar på Steinshamn innbyggartorg frå 14 til 18 desember!",
-      "start_at": "2026-12-13T08:00:00",
-      "end_at": "2026-12-18T14:30:00",
-      "is_free": true,
-      "location_name": "Steinshamn innbyggartorg",
-      "address": "Steinshamn, Norge",
-      "city": "Ålesund",
-      "latitude": 62.783266,
-      "longitude": 6.469759300000001,
-      "organizer": "Sandøy Frivilligsentral",
-      "image_url": "https://ucarecdn.com/4081d7af-5dfa-4f6d-b8ab-a64356d4d4c4/-/crop/725x517/0,187/-/preview/-/setfill/1c9747/-/crop/1100x300/center/",
-      "url": "https://alesund.friskus.com/events/eb4c899b-fc9a-42b1-a8e5-cf7f74a7b4c5",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-8618b420-f103-4ab7-a8df-834af4e92df0-4e364152-cd12-4492-95e3-4d6d2b8f3aa8",
-      "title": "Friområde for hund",
-      "start_at": "2026-12-18T07:00:00",
-      "end_at": "2026-12-18T23:00:00",
-      "is_free": true,
-      "location_name": "Myklebustvegen, 6296 Myklebost, Norge",
-      "address": "Harøya, Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.76974989999999,
-      "longitude": 6.4415559,
-      "organizer": "Harøy Hundepark",
-      "image_url": "https://ucarecdn.com/5a4f9885-2e2a-4d01-b5e5-07b90139c918/-/resize/x300/-/crop/1100x300/center/",
-      "url": "https://alesund.friskus.com/events/8618b420-f103-4ab7-a8df-834af4e92df0",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
     {
       "source": "friskus",
       "source_id": "friskus-8618b420-f103-4ab7-a8df-834af4e92df0-6d4451ea-777c-45dd-8320-aa695dd01378",
@@ -1357,98 +1305,6 @@
     },
     {
       "source": "friskus",
-      "source_id": "friskus-fb482108-e841-4933-856c-6ea9de65b87c",
-      "title": "Vi ser etter Frivillige som kan bidra på dagsenter for hjemmeboende personer med demens",
-      "start_at": "2026-06-15",
-      "end_at": "2027-06-18",
-      "is_free": true,
-      "location_name": "Borgundheimen dagsenter",
-      "address": "Borgundgavlen 52, 6015 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46525689999999,
-      "longitude": 6.2317746,
-      "organizer": "Dagplass for personer med demens",
-      "image_url": "https://ucarecdn.com/005dfadf-c7b6-4bb6-ac57-41e06d82142c/friskusdefaultcover1.png",
-      "url": "https://alesund.friskus.com/events/fb482108-e841-4933-856c-6ea9de65b87c",
-      "tags": [],
-      "age_groups": [
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-894ebe6d-ed9d-43c5-8392-85a40fe3d4db-0a52d347-938d-4bd9-9d8a-fb95d46b25c2",
-      "title": "Gjenbrukskafe søker frivillige på Ålesund Frivilligsentral",
-      "start_at": "2026-12-18T11:00:00",
-      "end_at": "2026-12-18T16:00:00",
-      "is_free": true,
-      "location_name": "Ålesund Frivilligsentral",
-      "address": "Kirkegata 33, 6005 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.47078149999999,
-      "longitude": 6.1445628,
-      "organizer": "Ålesund frivilligsentral",
-      "image_url": "https://ucarecdn.com/24ef317a-b2e3-4022-87c0-76e8fb6d2238/-/crop/1536x420/0,258/-/preview/",
-      "url": "https://alesund.friskus.com/events/894ebe6d-ed9d-43c5-8392-85a40fe3d4db",
-      "tags": [],
-      "age_groups": [
-        "senior"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-32d3924a-7d96-4b41-b783-e5a18ce764fa-126b5030-5dde-49f8-b5c3-5313e570cb04",
-      "title": "HLF - Likepersonstjeneste",
-      "start_at": "2026-12-18T12:00:00",
-      "end_at": "2026-12-18T14:00:00",
-      "is_free": true,
-      "location_name": "Ålesund Frivilligsentral, inngang fra Aspegata",
-      "address": "Kirkegata 33, 6005 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4707036,
-      "longitude": 6.1443913,
-      "organizer": "Ålesund frivilligsentral",
-      "image_url": "https://ucarecdn.com/87d9e059-ff3c-453f-82a7-3b7255ba2a6f/-/crop/662x180/0,181/-/preview/-/crop/1100x300/center/",
-      "url": "https://alesund.friskus.com/events/32d3924a-7d96-4b41-b783-e5a18ce764fa",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-4ded10a1-e5d1-41be-9279-7e1d30c0c7c4",
-      "title": "Siste skoledag-karaoke",
-      "start_at": "2026-12-18T14:00:00",
-      "end_at": "2026-12-18T15:30:00",
-      "is_free": true,
-      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
-      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46543209999999,
-      "longitude": 6.3537491,
-      "organizer": "Moa Bibliotek",
-      "image_url": "https://ucarecdn.com/5f84f3d2-28c1-42d9-94c2-af4e9de6e90c/-/crop/1920x523/0,0/-/preview/",
-      "url": "https://alesund.friskus.com/events/4ded10a1-e5d1-41be-9279-7e1d30c0c7c4",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
       "source_id": "friskus-36f76d04-60e2-4065-a2c3-afbc5779842a-9738c245-2ddc-45b7-b14b-496af6c91e44",
       "title": "AKTIV LØRDAG på gården desember 2026",
       "start_at": "2026-12-19T10:00:00",
@@ -2483,6 +2339,29 @@
       "organizer": "Aksla Vel",
       "image_url": "https://ucarecdn.com/1119cf43-d7c5-44cd-a96c-83cbe9b347b6/-/crop/1525x416/0,104/-/preview/",
       "url": "https://alesund.friskus.com/events/f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
+      "tags": [],
+      "age_groups": [
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-fb482108-e841-4933-856c-6ea9de65b87c",
+      "title": "Vi ser etter Frivillige som kan bidra på dagsenter for hjemmeboende personer med demens",
+      "start_at": "2026-06-15",
+      "end_at": "2027-06-18",
+      "is_free": true,
+      "location_name": "Borgundheimen dagsenter",
+      "address": "Borgundgavlen 52, 6015 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46525689999999,
+      "longitude": 6.2317746,
+      "organizer": "Dagplass for personer med demens",
+      "image_url": "https://ucarecdn.com/005dfadf-c7b6-4bb6-ac57-41e06d82142c/friskusdefaultcover1.png",
+      "url": "https://alesund.friskus.com/events/fb482108-e841-4933-856c-6ea9de65b87c",
       "tags": [],
       "age_groups": [
         "senior",
@@ -8749,29 +8628,27 @@
       "organizer": "Ålesund bibliotek"
     },
     {
-      "source": "friskus",
-      "source_id": "friskus-ec6e0c4e-0785-4b39-bcdd-30c776e8a3d2-b2a8539e-3f93-4f19-9a2c-3f1720e7346d",
+      "source": "bibliotek",
+      "source_id": "bibliotek-33897",
       "title": "Strikkekafé på Ålesund bibliotek",
       "start_at": "2027-01-13T12:00:00",
-      "end_at": "2027-01-13T14:00:00",
       "is_free": true,
       "location_name": "Ålesund bibliotek",
-      "address": "Keiser Wilhelms g., Ålesund, Norge",
       "city": "Ålesund",
-      "latitude": 62.4715072,
-      "longitude": 6.1600344,
-      "organizer": "Ålesund bibliotek",
-      "image_url": "https://ucarecdn.com/79818942-e3d1-4e03-b86b-903d88af5e27/-/crop/1099x300/0,0/-/preview/",
-      "url": "https://alesund.friskus.com/events/ec6e0c4e-0785-4b39-bcdd-30c776e8a3d2",
+      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/ia217bac8-62c4-4b43-906b-a3f46e0df5cb/w300/k564b81c6d2b6/strikkekafe-2027.jpg",
+      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33897&lang=1&MId1=18377",
       "tags": [],
       "age_groups": [
         "senior",
         "pensioner"
       ],
-      "is_recurring": true,
+      "is_recurring": false,
       "category_ids": [
         "kultur"
-      ]
+      ],
+      "end_at": "2027-01-13T14:00:00",
+      "address": "Keiser Wilhelms g., Ålesund, Norge",
+      "organizer": "Ålesund bibliotek"
     },
     {
       "source": "friskus",
@@ -18054,32 +17931,6 @@
     },
     {
       "source": "friskus",
-      "source_id": "friskus-4099e8e2-02df-4c0a-880e-02130c8fd1c7-df72d6bd-a34c-448d-a195-e89c97c388ec",
-      "title": "Biblioteket er ope :)",
-      "start_at": "2026-12-18T10:30:00",
-      "end_at": "2026-12-18T15:30:00",
-      "is_free": true,
-      "location_name": "I underetasjen i rådhuset. Det er heis frå servicetorget",
-      "address": "Valderhaug 4, 6050 Valderhaugstranda, Norge",
-      "city": "Giske",
-      "latitude": 62.500817,
-      "longitude": 6.1344866,
-      "organizer": "Giske folkebibliotek",
-      "image_url": "https://ucarecdn.com/291cb93f-fd25-460e-a4da-21b6d9547361/-/crop/1200x328/0,170/-/preview/",
-      "url": "https://alesund.friskus.com/events/4099e8e2-02df-4c0a-880e-02130c8fd1c7",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
       "source_id": "friskus-4099e8e2-02df-4c0a-880e-02130c8fd1c7-8816a983-389b-40ee-bd1a-822a2f545be0",
       "title": "Biblioteket er ope :)",
       "start_at": "2026-12-21T10:30:00",
@@ -19571,50 +19422,6 @@
     },
     {
       "source": "tikkio",
-      "source_id": "tikkio-283a7e9f2dbfe229503d4314980cadc6",
-      "title": "Juleshow på Løvenvold Vol. 4 / 18.12",
-      "description": "<p><strong>Et drømmelag inntar Løvenvold Theater julen 2026! </strong></p><p>Når du ikke trodde juleshow kunne bli bedre, så serverer vi dere tre av Norges alle beste komikere:</p><p>Møt Ørjan Liavåg, Are Kalvø og Marit Voldsæter når de for første gang står på samme scene. Det skjer på Løvenvold Theater! I et show skrevet for oss og til vårt publikum.</p><p>Juleshow på Løvenvold Vol 4 byr på alt dette! Det blir garantert latter, følelse av høytid og morsomme overraskelser. Det blir mye jul, det blir litt alvor, det blir definitivt sang og musikk. Med en trio som behersker alt, fra revy til dans - her kan jo alt skje! Are, Ørjan og Marit har alle et stort repertoar av sketsjer, parodier og karakterer, dette blir tidenes show! Når tre av våre aller beste komikere som bare gleder seg til å dele scenen med akkurat hverandre, er kjemien til å ta og føle på.</p><p>Og som ikke tre julestjerner var nok: På piano og vokal får du Elise Nærø, en av landets aller beste stemmer, som vil løfte taket og inviterer til allsang.</p><p><strong>MARIT VOLDSÆTER</strong> fra Bergen en av landets mest populære scenekomikere, med flere gigantsuksesser både som soloartist og som en del av Kvinner på randen i et tiår. Hennes siste show «Hei, jeg heter Marit» spilte for utsolgte hus i hjembyen Bergen hele 2024. Marit har mottatt flere Komipriser og fikk Leif Juster sin ærespris i 2025. Marit har et stort og variert repertoar av sketsjer, parodier, sang og mimikk, og tar med hele bagasjen til Ålesund.</p><p><strong>ARE KALVØ</strong> er en av våre fremste komikere, og i over tretti år har han briljert enten det er med humør, som satiriker, forfatter eller programleder. Are skriver musikaler, teater og satire, og gjør standup. Hans siste suksesser «Berre bønder lengar heim» og «Hyttebok frå helvete», toppet alle salgslister. Han har fått flere priser, noen av de er fortjent. Are Kalvø er født og oppvokst på Stranda, og spilte for utsolgte hus på Løvenvold sitt aller første juleshow i 2023.</p><p><strong>ØRJAN LIAVÅG</strong> er en av våre største komikere fra Ålesund, og en levende legende som karakteren «Leif-Per» i humorduoen Hildegunn og Leif-Per. Ørjan er også en fremragende gitarist og leverer musikalske innslag som veksler mellom humor og alvor. Han har samarbeidet med alle i norsk humor-bransje, og det skjønner vi godt: Alle elsker Ørjan!</p><p>Årets musiker er <strong>Elise Nærø </strong>fra Fosnavåg. Elise Nærø er en erfaren sceneartist og pianist med en egen evne til å skape musikalsk magi.</p><p>Regi er ved <strong>Karina Aase.</strong></p>",
-      "start_at": "2026-12-18T17:30:00",
-      "end_at": "2026-12-18T20:00:00",
-      "is_free": true,
-      "location_name": "Løvenvold Theater",
-      "city": "Ålesund",
-      "latitude": 62.4730488,
-      "longitude": 6.1582367,
-      "organizer": "Løvenvold Theater",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_771434bd045ede25e0d595eb335320f1.webp?class=w768",
-      "url": "https://tikkio.com/events/62694-juleshow-pa-lovenvold-vol-4-1812",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "tikkio",
-      "source_id": "tikkio-7d91d1a5d6a09e7fe0228927ab51aa89",
-      "title": "Ekstrashow! Juleshow på Løvenvold Vol. 4 / 18.12",
-      "description": "<p><strong>Når du trodde det ikke kunne bli bedre, slipper vi EKSTRASHOW 18. desember!</strong></p><p><strong>Sikre deg billetter NÅ.</strong></p><p></p><p>Et drømmelag inntar Løvenvold Theater julen 2026!</p><p>Møt Ørjan Liavåg, Are Kalvø og Marit Voldsæter når de for første gang står på samme scene. Det skjer på Løvenvold Theater! I et show skrevet for oss og til vårt publikum.</p><p>Juleshow på Løvenvold Vol 4 byr på alt dette! Det blir garantert latter, følelse av høytid og morsomme overraskelser. Det blir mye jul, det blir litt alvor, det blir definitivt sang og musikk. Med en trio som behersker alt, fra revy til dans - her kan jo alt skje! Are, Ørjan og Marit har alle et stort repertoar av sketsjer, parodier og karakterer, dette blir tidenes show! Når tre av våre aller beste komikere som bare gleder seg til å dele scenen med akkurat hverandre, er kjemien til å ta og føle på.</p><p>Og som ikke tre julestjerner var nok: På piano og vokal får du Elise Nærø, en av landets aller beste stemmer, som vil løfte taket og inviterer til allsang.</p><p><strong>MARIT VOLDSÆTER</strong> fra Bergen en av landets mest populære scenekomikere, med flere gigantsuksesser både som soloartist og som en del av Kvinner på randen i et tiår. Hennes siste show «Hei, jeg heter Marit» spilte for utsolgte hus i hjembyen Bergen hele 2024. Marit har mottatt flere Komipriser og fikk Leif Juster sin ærespris i 2025. Marit har et stort og variert repertoar av sketsjer, parodier, sang og mimikk, og tar med hele bagasjen til Ålesund.</p><p><strong>ARE KALVØ</strong> er en av våre fremste komikere, og i over tretti år har han briljert enten det er med humør, som satiriker, forfatter eller programleder. Are skriver musikaler, teater og satire, og gjør standup. Hans siste suksesser «Berre bønder lengar heim» og «Hyttebok frå helvete», toppet alle salgslister. Han har fått flere priser, noen av de er fortjent. Are Kalvø er født og oppvokst på Stranda, og spilte for utsolgte hus på Løvenvold sitt aller første juleshow i 2023.</p><p><strong>ØRJAN LIAVÅG</strong> er en av våre største komikere fra Ålesund, og en levende legende som karakteren «Leif-Per» i humorduoen Hildegunn og Leif-Per. Ørjan er også en fremragende gitarist og leverer musikalske innslag som veksler mellom humor og alvor. Han har samarbeidet med alle i norsk humor-bransje, og det skjønner vi godt: Alle elsker Ørjan!</p><p>Årets musiker er <strong>Elise Nærø </strong>fra Fosnavåg. Elise Nærø er en erfaren sceneartist og pianist med en egen evne til å skape musikalsk magi.</p><p>Regi er ved <strong>Karina Aase.</strong></p>",
-      "start_at": "2026-12-18T20:00:00",
-      "end_at": "2026-12-18T23:00:00",
-      "is_free": true,
-      "location_name": "Løvenvold Theater",
-      "city": "Ålesund",
-      "latitude": 62.4730488,
-      "longitude": 6.1582367,
-      "organizer": "Løvenvold Theater",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_60eea399607d46d0f3f74927efe4a7d0.webp?class=w768",
-      "url": "https://tikkio.com/events/62707-ekstrashow-juleshow-pa-lovenvold-vol-4-1812",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "tikkio",
       "source_id": "tikkio-b1012e62f374dfcb5daa0577a919d1e2",
       "title": "Ekstrakonsert! Darling West Juleturné 26",
       "description": "<p>Det blir ekstrakonsert med Darling West!</p><p>Sikre deg billetter NÅ!</p><p></p><p>Darling West har skapt en ny juletradisjon på Løvenvold Theater!</p><p>Julekonserten har blitt omtalt like mye som fantastisk som legendarisk, og Darling West på Løvenvold er rein julemagi.</p><p>Husker du også julekonserten «Kvelden før kvelden» på NRK i 2022, da Darling West med venner strømmet inn i hundrevis av folks hjem og stuer?</p><p>Med seg på scenen hadde de gjester som Dagny, Odd Nordstoga, Sivert Høyem og Jarle Bernhoft, og konserten har blitt sett igjen og igjen av både fans og nye seere hvert år siden. Men ingenting slår den ekte versjonen, og den kan du også få oppleve på Løvenvold Theater.</p><p>Arrangør: Stageway Talent og Løvenvold Theater</p>",
@@ -20015,29 +19822,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "tikkio",
-      "source_id": "tikkio-296008ecc487ff97784efbce6e7c99b8",
-      "title": " JuleQuiz med Ante og Terje // Terminalen",
-      "description": "<p>Det er snart jul, og vi gjentar en klassiker fra 2021: Julequiz med Ante og Terje på Terminalen!</p><p>Terje Erstad og Ante Giskeødegård er kveldens quizmastere og quizzer deg og laget ditt i alt fra musikk, sport og allmennkunnskap – nøyaktig hva som dukker opp, vet du ikke før du sitter der.</p><p>Siden det snart er jul er vi ekstra rause med premiene:</p><ol start=\"1\"><li><p>plass: Festivalpass til Jugend 2027</p></li><li><p>plass: Billetter til valgfri konsert på Terminalen</p></li><li><p>plass: Billetter til tredje juledag med Vassendgutane på Terminalen</p></li></ol><p>Dørene åpner: 19:00 <br>Quizstart: 20:00<br>ID: 18</p>",
-      "start_at": "2026-12-18T19:00:00",
-      "end_at": "2026-12-18T22:00:00",
-      "is_free": false,
-      "price_text": "NOK 480.00",
-      "location_name": "Terminalen",
-      "city": "Ålesund",
-      "latitude": 62.4702872,
-      "longitude": 6.1533313,
-      "organizer": "Terminalen Byscene",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_fa4eefc20c7b99e8d4db1882e7ac29bf.webp?class=w768",
-      "url": "https://tikkio.com/events/68049-julenotter-med-ante-og-terje-terminalen",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
     },
     {
       "source": "tikkio",
@@ -20681,20 +20465,20 @@
     },
     {
       "source": "tikkio",
-      "source_id": "tikkio-8fe81bd1741e1dd5e319cb79db9ea64f",
-      "title": "Scala Brio Julenattine 2026",
-      "description": "<p>Scala Brio avholder sin tradisjonelle julekonsert sammen med lokale artister som akkompagnement og supplering. Konserten vil inneholde tradisjonelle julesanger fremført av koret alene og av lokale artister og kor i fellesskap. Scala Brio har store forventninger til konserten og er svært glade for å ha fått til et samarbeid med følgende lokale artister: Geir Harald Eikrem spelar piano og orgel, Ålesund strykekvartett er med alene og saman med koret.</p>",
-      "start_at": "2026-12-18T21:30:00",
-      "end_at": "2026-12-18T22:00:00",
+      "source_id": "tikkio-c2e4482c6be6ccb291cbbf0d382ab66b",
+      "title": "ÅLESUND LIVE / KARPE / TOBIAS STEN ++",
+      "description": "<p>KARPE MED STORKONSERT I ÅLESUND, EN SISTE GANG! ❤️</p><p>Lørdag 19. juni 2027 står Karpe på scenen i Skutvika Havn, og dette blir duoens siste store konsert i Ålesund.</p><p>Denne kvelden gjøres Skutvika Havn om til en spektakulær konsertarena ved sjøen, med Karpe på scenen og Ålesund som kulisse.</p><p>En SISTE stor konsert. <br>Et SISTE minne.</p><p>Ikke gå glipp av den siste mulighet til å oppleve duoen på en stor utendørsscene i Ålesund.<br><br>TOBIAS STEN SOLGTE UT OSLO SPEKTRUM PÅ ÉN TIME - NÅ KOMMER HAN TIL ÅLESUND</p><p>Fredag 18. juni inntar Tobias Sten spektakulære Skutvika havn.</p><p>En av Norges største artister akkurat nå kommer til Ålesund Live for en kveld du ikke vil gå glipp av. Nylig solgte han ut alle billettene til konserten i Oslo Spektrum på én time!</p><p>Kjøper du 2-dagerspass får du med deg både konserten med Tobias Sten fredag og Karpe lørdag! Flere artister annonseres.</p><p>PRAKTISK INFORMASJON</p><p>Det er fri aldersgrense på konserten. Barn under 15 år må være i følge med en voksen. Bruk vergeskjema som du finner på nettsiden vår (<a href=\"http://alesundlive.no\">alesundlive.no</a>) og ta med til inngangen. Det er egne billetter for personer under 18 år.</p><p>Lørdag 19. juni 2027<br>KARPE</p><p>Fredag 18. juni 2027:<br>TOBIAS STEN<br>KJARTAN LAURTIZEN<br>MARIA MENA<br>RAMÓN<br>ZIMMERMANN<br>SEBB OTTESEN<br><br>Skutvika Havn, Ålesund<br>Fri aldersgrense</p><p>Ledsagerbevis er akseptert. Personen med ledsagerbevis kjøper ordinær billett, mens én ledsager får gratis inngang mot fremvisning av gyldig ledsagerbevis.</p><p>Programendringer kan forekomme. Kansellering av artist/band og følgende programendringer vil ikke medføre rett til refusjon av billett. Refusjon gis kun ved avlysning av hele arrangementet. Billettavgiften blir ikke refundert ved avlysning.</p>",
+      "start_at": "2027-06-18T16:30:00",
+      "end_at": "2027-06-19T23:30:00",
       "is_free": false,
-      "price_text": "NOK 375.00",
-      "location_name": "Langevåg Kirke",
-      "city": "Sula",
-      "latitude": 62.4407847,
-      "longitude": 6.1915121,
-      "organizer": "SCALA BRIO",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_b93b1dc3e6692f916aaffa20b2e78d50.webp?class=w768",
-      "url": "https://tikkio.com/events/67114-scala-brio-julenattine-2026",
+      "price_text": "NOK 599.00",
+      "location_name": "Skutvika",
+      "city": "Ålesund",
+      "latitude": 62.4694248,
+      "longitude": 6.1389638,
+      "organizer": "Momentium",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_a5e5c27b97f42d9e69c837af255098ea.webp?class=w768",
+      "url": "https://tikkio.com/events/66161-karpe-alesund-live",
       "tags": [],
       "age_groups": [],
       "is_recurring": false,
@@ -21063,27 +20847,6 @@
       "is_recurring": false,
       "category_ids": [
         "kultur"
-      ]
-    },
-    {
-      "source": "parken",
-      "source_id": "parken-46011-eva-weel-skram",
-      "title": "Eva Weel Skram",
-      "start_at": "2026-12-18T19:00:00",
-      "end_at": "2026-12-18T20:30:00",
-      "location_name": "Parken kulturhus – Hovedscene",
-      "city": "Ålesund",
-      "organizer": "Falle til ro – Ein julekonsert 2026",
-      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F46011%2Fweb-square.webp?version=e6//Y4XIxy+9SfEgc58J9Q==",
-      "url": "https://www.parkenkulturhus.no/program/46011-eva-weel-skram/",
-      "tags": [
-        "konsert",
-        "utsolgt"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
       ]
     },
     {
@@ -22533,36 +22296,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-32362-2026-12-18",
-      "title": "Sommerfuglen Aktivitet",
-      "start_at": "2026-12-18T10:00:00",
-      "end_at": "2026-12-18T15:00:00",
-      "location_name": "Sommerfuglen Aktivitet",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/sommerfuglen-aktivitet/?occurrence=2026-12-18",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-35112-2026-12-18",
-      "title": "Aalesunds Museum er åpent hver dag, hele året!",
-      "start_at": "2026-12-18T10:00:00",
-      "end_at": "2026-12-18T16:00:00",
-      "location_name": "Aalesunds Museum",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/aalesunds-museum-er-apent-hver-dag-hele-aret/?occurrence=2026-12-18",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-43013-2026-12-18",
       "title": "Valeria Duca «Home» – Kunstutstilling på Forum",
       "start_at": "2026-12-18",
@@ -22579,22 +22312,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-30716-2026-12-18",
-      "title": "Åpen gård – Borgund Dyreklubb",
-      "start_at": "2026-12-18T12:00:00",
-      "end_at": "2026-12-18T18:00:00",
-      "location_name": "Borgund Dyreklubb",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/apen-gard-borgund-dyreklubb-2/?occurrence=2026-12-18",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-32516-2026-12-18",
       "title": "Krystall Bar – Hotel 1904",
       "start_at": "2026-12-18T17:00:00",
@@ -22606,36 +22323,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43555-2026-12-18",
-      "title": "Juleinspirert tapasbuffét – Hotel 1904",
-      "start_at": "2026-12-18T18:00:00",
-      "end_at": "2026-12-18T22:00:00",
-      "location_name": "Hotel 1904",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/juleinspirert-tapasbuffet-hotel-1904/?occurrence=2026-12-18",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-42685-2026-12-18",
-      "title": "Eva Weel Skram: Falle til ro – Ein julekonsert 2026",
-      "start_at": "2026-12-18T19:00:00",
-      "end_at": "2026-12-18T20:30:00",
-      "location_name": "Parken kulturhus",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/eva-weel-skram-574/?occurrence=2026-12-18",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
     },
     {
       "source": "bypatrioten",
@@ -24700,411 +24387,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-1268eca2-cc0c-4e48-9e21-4dc75013f205",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-18T14:00:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-f77a3cbe-b132-49b3-9f29-30430c0a2268",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-18T14:15:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-9810f045-2e79-4350-8763-fca9f3ff01f7",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-18T15:00:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-e72683e2-754b-42f0-b805-4cfb298abcda",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-18T15:15:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-effb7a79-54a2-478d-987d-b090f4d1e386",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-18T15:30:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-a61b40e8-7017-4667-8ba0-e7aa097fe795",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-18T16:15:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-d13f863d-6d7b-476e-ba02-17339be864a0",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-18T17:00:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-dbdd15fe-fc96-48da-a9a3-8253bbac7df3",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-18T17:30:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-98bf48f2-250f-4d10-bf3d-74eb39994874",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-18T17:45:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-8aea6b34-01aa-4ed9-8187-44a569e1fe0a",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-18T18:30:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-79fb4a87-7d8a-4694-99ef-ebbdf529c40f",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-18T18:45:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-96942eb2-6d1d-4400-b9bb-dd579b1061fb",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-18T19:30:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-5b15ee40-a238-4654-9116-c1d3fd5af7e7",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-18T20:30:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-ede0e34c-bbe3-4c9a-a01b-5b887d2b9a17",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-18T21:00:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-648bf0e6-15b4-449f-a2e0-588efccacf9a",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-18T21:15:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "isense",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-20adafba-91c5-46e5-9cdf-f16caccd97c0",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-18T21:45:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-ac119632-518e-4265-b300-80c22812a929",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-18T21:55:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-41e6368a-0e6b-4456-b98f-4e5b71ec9fea",
-      "title": "Violent Night 2",
-      "start_at": "2026-12-18T22:35:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0caa225ea96340079565ea36468b0ce1.jpg?w=1440&version=A54FFAEE3628A0E3A15B1C03232D85BF",
-      "url": "https://www.odeonkino.no/film/violent-night-2/",
-      "tags": [
-        "luxe",
-        "action",
-        "skrekkfilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
     },
     {
       "source": "odeon",
@@ -29117,6 +28399,29 @@
     },
     {
       "source": "odeon",
+      "source_id": "odeon-5ffd223e-c7d9-4a81-8e77-c505a0162927",
+      "title": "Dune: Part Three",
+      "description": "Alt har ledet til dette øyeblikket.",
+      "start_at": "2026-12-29T21:30:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
+      "url": "https://www.odeonkino.no/film/dune-part-three/",
+      "tags": [
+        "isense",
+        "sci-fi",
+        "drama",
+        "action"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
       "source_id": "odeon-29c7aa3e-9b50-452e-8e84-a94085afa44e",
       "title": "ViQueens",
       "start_at": "2026-12-30T17:30:00",
@@ -29173,6 +28478,29 @@
         "action",
         "eventyr",
         "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-bfaa78e4-35c8-4e8b-badf-83f0e7ca3be9",
+      "title": "Dune: Part Three",
+      "description": "Alt har ledet til dette øyeblikket.",
+      "start_at": "2026-12-30T21:30:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
+      "url": "https://www.odeonkino.no/film/dune-part-three/",
+      "tags": [
+        "isense",
+        "sci-fi",
+        "drama",
+        "action"
       ],
       "age_groups": [],
       "is_recurring": false,
