@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T05:28:28.431273+00:00",
-  "total": 1319,
+  "generated_at": "2026-12-18T12:51:04.009075+00:00",
+  "total": 1329,
   "failed_sources": [],
   "events": [
     {
@@ -1380,1656 +1380,6 @@
     },
     {
       "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-040cbbb9-7740-4d60-bacb-84b4ce5f018b",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2026-12-18T10:30:00",
-      "end_at": "2026-12-18T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-d6a724fe-8933-4682-9db4-5f61d31b516b",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2026-12-22T10:30:00",
-      "end_at": "2026-12-22T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-746dc6e0-a1e2-4e9e-8072-359b48c66bc2",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-01-05T10:30:00",
-      "end_at": "2027-01-05T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-492e29d7-b2a1-48b9-91aa-4088e936b4d9",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-01-08T10:30:00",
-      "end_at": "2027-01-08T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-19bca8e0-493d-47ee-aade-26b9271abfc8",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-01-12T10:30:00",
-      "end_at": "2027-01-12T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-03b153be-25a9-4251-94d7-aeae9dfff020",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-01-15T10:30:00",
-      "end_at": "2027-01-15T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-08d79451-96c1-4f16-b741-a2fc57835b4f",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-01-19T10:30:00",
-      "end_at": "2027-01-19T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-3817bc4f-501c-4308-b40e-72ebb4509395",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-01-22T10:30:00",
-      "end_at": "2027-01-22T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-9659aaca-c9bf-44c5-bdef-cccfd671b484",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-01-26T10:30:00",
-      "end_at": "2027-01-26T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-6afd6abc-a706-4830-80ea-d9242e7aed83",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-01-29T10:30:00",
-      "end_at": "2027-01-29T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-de0b033a-545b-4415-81b3-b6521ab23d70",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-02-02T10:30:00",
-      "end_at": "2027-02-02T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-6dd62135-66d1-4b94-9aa6-daa6eadb4472",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-02-05T10:30:00",
-      "end_at": "2027-02-05T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-81cbf0a9-1b49-4894-8684-8afbc7ca033e",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-02-09T10:30:00",
-      "end_at": "2027-02-09T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-e5b23ff3-a871-42d4-9bc3-13795a3aee54",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-02-12T10:30:00",
-      "end_at": "2027-02-12T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-ffec4c24-a078-4894-a036-f9375255e554",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-02-16T10:30:00",
-      "end_at": "2027-02-16T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-a5dd433a-369a-4db1-9ce8-d082531befc7",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-02-19T10:30:00",
-      "end_at": "2027-02-19T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-6f33b910-cc61-4b6a-88df-fdadacbedf07",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-02-23T10:30:00",
-      "end_at": "2027-02-23T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-12b2d5ac-c627-4710-8f63-c7950d7da2f0",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-02-26T10:30:00",
-      "end_at": "2027-02-26T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-854e1c46-e785-4417-8341-65fada4aec70",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-03-02T10:30:00",
-      "end_at": "2027-03-02T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-1cbabc3b-ccda-49ff-91c7-2db56ff50d3a",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-03-05T10:30:00",
-      "end_at": "2027-03-05T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-4120ed0e-502d-44de-bf11-e9e059831236",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-03-09T10:30:00",
-      "end_at": "2027-03-09T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-ed794c93-2cd8-4ca3-b9cb-4b4f2721a038",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-03-12T10:30:00",
-      "end_at": "2027-03-12T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-7c06c602-b77d-42a9-aa71-3137faac01bb",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-03-16T10:30:00",
-      "end_at": "2027-03-16T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-98fb6b02-e2ef-4407-a642-3690c717b727",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-03-19T10:30:00",
-      "end_at": "2027-03-19T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-a04f5403-678f-4d30-adc2-ea8f5f54a5ad",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-03-30T10:30:00",
-      "end_at": "2027-03-30T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-1d53024d-ed88-4e5c-802a-5d31e648f0ed",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-04-02T10:30:00",
-      "end_at": "2027-04-02T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-adbc7002-06f7-45bd-bebd-1a4fd8a7de5a",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-04-06T10:30:00",
-      "end_at": "2027-04-06T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-4679e1bc-83da-4839-9802-f2730554c499",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-04-09T10:30:00",
-      "end_at": "2027-04-09T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-e9815898-d966-4d57-9382-1c47a56870c0",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-04-13T10:30:00",
-      "end_at": "2027-04-13T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-3f4dc984-473c-4b4a-9aca-abe7905b6a09",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-04-16T10:30:00",
-      "end_at": "2027-04-16T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-72cbf3a0-5018-4b90-94db-32fa2a83269d",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-04-20T10:30:00",
-      "end_at": "2027-04-20T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-0b48d3cc-bc62-4da6-8026-c4e37f4239ae",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-04-23T10:30:00",
-      "end_at": "2027-04-23T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-5f1a5756-b6bc-4ef4-8f84-e5e1775e19a7",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-04-27T10:30:00",
-      "end_at": "2027-04-27T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-9f004cbc-47cf-465f-a519-650899294bb1",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-04-30T10:30:00",
-      "end_at": "2027-04-30T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-31c9111f-e318-4aaa-8284-e882ddc5e3ca",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-05-04T10:30:00",
-      "end_at": "2027-05-04T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-0f5297d5-b313-4bf7-a475-f99026cd305a",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-05-07T10:30:00",
-      "end_at": "2027-05-07T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-ad569fe8-72a1-442a-8a37-be306a54a154",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-05-11T10:30:00",
-      "end_at": "2027-05-11T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-4229810e-9848-4467-b128-155b5edfe616",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-05-14T10:30:00",
-      "end_at": "2027-05-14T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-fdc348c8-ddaf-451c-b922-0cfffbb1e380",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-05-18T10:30:00",
-      "end_at": "2027-05-18T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-dc253792-6800-4437-b2df-13aa6a1f4e3b",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-05-21T10:30:00",
-      "end_at": "2027-05-21T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-a2fbe122-9d5f-4518-9757-792442c483e1",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-05-25T10:30:00",
-      "end_at": "2027-05-25T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-9be99f1e-5adb-4ec9-8169-67fd31a7e629",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-05-28T10:30:00",
-      "end_at": "2027-05-28T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-2818131a-49bc-42bb-a6e1-11bf971e8626",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-06-01T10:30:00",
-      "end_at": "2027-06-01T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-b547df06-d392-4506-b0f6-7502e4c332f8",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-06-04T10:30:00",
-      "end_at": "2027-06-04T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-00c080c0-7c3e-4841-a85f-3e0ba50c4e09",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-06-08T10:30:00",
-      "end_at": "2027-06-08T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-68a557f4-7a65-4bc1-b2db-7fb9be418fd0",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-06-11T10:30:00",
-      "end_at": "2027-06-11T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-4369feeb-f3a9-4603-a181-b607660cd2cd",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-06-15T10:30:00",
-      "end_at": "2027-06-15T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-06f0f553-36be-422d-a1ce-a58c549e0dee",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-06-18T10:30:00",
-      "end_at": "2027-06-18T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-c4dd2faf-21f3-4aa7-a199-99f0d602f459",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-06-22T10:30:00",
-      "end_at": "2027-06-22T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-759d1927-4c4c-4a35-bcdb-31dc88d32734",
-      "title": "Onsdags- og fredagstrim",
-      "start_at": "2027-06-25T10:30:00",
-      "end_at": "2027-06-25T11:15:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
-      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-f230af2c-e06e-4214-8f79-47e6627f5776",
-      "title": "Fredagstrim",
-      "start_at": "2026-12-18T10:30:00",
-      "end_at": "2026-12-18T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-69be0203-2271-487f-b3e8-e918cd61b14e",
-      "title": "Fredagstrim",
-      "start_at": "2027-01-08T10:30:00",
-      "end_at": "2027-01-08T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-b15e64cd-db72-47e6-8ced-c9f07fdd73ab",
-      "title": "Fredagstrim",
-      "start_at": "2027-01-15T10:30:00",
-      "end_at": "2027-01-15T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-8bbccc44-913a-4c45-9d4a-119f2f0a1cec",
-      "title": "Fredagstrim",
-      "start_at": "2027-01-22T10:30:00",
-      "end_at": "2027-01-22T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-a8f59236-ac2c-4369-8942-f7f4d43f910e",
-      "title": "Fredagstrim",
-      "start_at": "2027-01-29T10:30:00",
-      "end_at": "2027-01-29T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-c24c72c3-974c-4d50-b6d5-f6936786b5b1",
-      "title": "Fredagstrim",
-      "start_at": "2027-02-05T10:30:00",
-      "end_at": "2027-02-05T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-89207784-e16a-43cf-8be1-98dc13e3a066",
-      "title": "Fredagstrim",
-      "start_at": "2027-02-12T10:30:00",
-      "end_at": "2027-02-12T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-cc7fbe6d-b6d5-4412-865f-7f6ac22aa1a2",
-      "title": "Fredagstrim",
-      "start_at": "2027-02-19T10:30:00",
-      "end_at": "2027-02-19T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-cd49a6d2-cc82-445f-a098-a13d00344fbb",
-      "title": "Fredagstrim",
-      "start_at": "2027-02-26T10:30:00",
-      "end_at": "2027-02-26T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-04439023-afa2-4962-ab88-a6ec4d58288c",
-      "title": "Fredagstrim",
-      "start_at": "2027-03-05T10:30:00",
-      "end_at": "2027-03-05T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-5ac14067-29e4-4ec1-8dd6-d8f8e641cd40",
-      "title": "Fredagstrim",
-      "start_at": "2027-03-12T10:30:00",
-      "end_at": "2027-03-12T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-016cf5f9-6575-4546-a961-1c619fb08894",
-      "title": "Fredagstrim",
-      "start_at": "2027-03-19T10:30:00",
-      "end_at": "2027-03-19T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-772a8916-6d8b-4519-855a-5c9aaaf7ba35",
-      "title": "Fredagstrim",
-      "start_at": "2027-04-02T10:30:00",
-      "end_at": "2027-04-02T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-f13a5602-ed58-4fd5-83fb-03221129efe3",
-      "title": "Fredagstrim",
-      "start_at": "2027-04-09T10:30:00",
-      "end_at": "2027-04-09T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-19afd197-7fb8-46d4-9bf5-00bfaae1ccc4",
-      "title": "Fredagstrim",
-      "start_at": "2027-04-16T10:30:00",
-      "end_at": "2027-04-16T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-174236d5-9663-4c23-98a0-8be3ce9ed523",
-      "title": "Fredagstrim",
-      "start_at": "2027-04-23T10:30:00",
-      "end_at": "2027-04-23T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-b1ec5e87-33f1-463c-b216-590bd8bc4104",
-      "title": "Fredagstrim",
-      "start_at": "2027-04-30T10:30:00",
-      "end_at": "2027-04-30T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-9bb58e39-b19a-424b-bae8-587ebc9b095e",
-      "title": "Fredagstrim",
-      "start_at": "2027-05-07T10:30:00",
-      "end_at": "2027-05-07T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-e49f733c-0b10-40da-baba-55080b1b8d49",
-      "title": "Fredagstrim",
-      "start_at": "2027-05-14T10:30:00",
-      "end_at": "2027-05-14T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-cff054f7-4913-4a20-acba-0be90807cfbb",
-      "title": "Fredagstrim",
-      "start_at": "2027-05-21T10:30:00",
-      "end_at": "2027-05-21T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-e271a879-5eab-49c2-9f69-84160920f665",
-      "title": "Fredagstrim",
-      "start_at": "2027-05-28T10:30:00",
-      "end_at": "2027-05-28T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-c372fcfd-d85b-4de5-bd89-f941a90d8d47",
-      "title": "Fredagstrim",
-      "start_at": "2027-06-04T10:30:00",
-      "end_at": "2027-06-04T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-97aae7cb-7a7f-4e8d-87e5-e7b5dc641fc8",
-      "title": "Fredagstrim",
-      "start_at": "2027-06-11T10:30:00",
-      "end_at": "2027-06-11T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-c9ddc938-8367-4448-81a3-d55d9696f999",
-      "title": "Fredagstrim",
-      "start_at": "2027-06-18T10:30:00",
-      "end_at": "2027-06-18T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-e28c6b33-bf2f-4751-99c1-e5613f9aac0c",
-      "title": "Fredagstrim",
-      "start_at": "2027-06-25T10:30:00",
-      "end_at": "2027-06-25T11:15:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
-      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
       "source_id": "friskus-894ebe6d-ed9d-43c5-8392-85a40fe3d4db-0a52d347-938d-4bd9-9d8a-fb95d46b25c2",
       "title": "Gjenbrukskafe søker frivillige på Ålesund Frivilligsentral",
       "start_at": "2026-12-18T11:00:00",
@@ -3071,31 +1421,6 @@
       ],
       "is_recurring": true,
       "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-c5a52312-c50a-4a18-ac70-1b211c9e7b61-09da9743-f9c8-4d38-a140-7d094a8995b7",
-      "title": "Bokkino for barnehager (3 - 6 år)",
-      "start_at": "2026-12-18T12:00:00",
-      "end_at": "2026-12-18T12:30:00",
-      "is_free": true,
-      "location_name": "Ålesund Bibliotek",
-      "address": "Keiser Wilhelms g., Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.47142210000001,
-      "longitude": 6.1588479,
-      "organizer": "Ålesund bibliotek",
-      "image_url": "https://ucarecdn.com/da7879cf-57e4-4365-bb81-938a9be906bf/-/crop/855x233/0,150/-/preview/",
-      "url": "https://alesund.friskus.com/events/c5a52312-c50a-4a18-ac70-1b211c9e7b61",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
     },
     {
       "source": "friskus",
@@ -5445,6 +3770,1084 @@
         "children",
         "teenager",
         "senior"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-d6a724fe-8933-4682-9db4-5f61d31b516b",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2026-12-22T10:30:00",
+      "end_at": "2026-12-22T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-746dc6e0-a1e2-4e9e-8072-359b48c66bc2",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-01-05T10:30:00",
+      "end_at": "2027-01-05T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-492e29d7-b2a1-48b9-91aa-4088e936b4d9",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-01-08T10:30:00",
+      "end_at": "2027-01-08T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-19bca8e0-493d-47ee-aade-26b9271abfc8",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-01-12T10:30:00",
+      "end_at": "2027-01-12T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-03b153be-25a9-4251-94d7-aeae9dfff020",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-01-15T10:30:00",
+      "end_at": "2027-01-15T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-08d79451-96c1-4f16-b741-a2fc57835b4f",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-01-19T10:30:00",
+      "end_at": "2027-01-19T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-3817bc4f-501c-4308-b40e-72ebb4509395",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-01-22T10:30:00",
+      "end_at": "2027-01-22T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-9659aaca-c9bf-44c5-bdef-cccfd671b484",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-01-26T10:30:00",
+      "end_at": "2027-01-26T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-6afd6abc-a706-4830-80ea-d9242e7aed83",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-01-29T10:30:00",
+      "end_at": "2027-01-29T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-de0b033a-545b-4415-81b3-b6521ab23d70",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-02-02T10:30:00",
+      "end_at": "2027-02-02T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-6dd62135-66d1-4b94-9aa6-daa6eadb4472",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-02-05T10:30:00",
+      "end_at": "2027-02-05T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-81cbf0a9-1b49-4894-8684-8afbc7ca033e",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-02-09T10:30:00",
+      "end_at": "2027-02-09T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-e5b23ff3-a871-42d4-9bc3-13795a3aee54",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-02-12T10:30:00",
+      "end_at": "2027-02-12T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-ffec4c24-a078-4894-a036-f9375255e554",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-02-16T10:30:00",
+      "end_at": "2027-02-16T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-a5dd433a-369a-4db1-9ce8-d082531befc7",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-02-19T10:30:00",
+      "end_at": "2027-02-19T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-6f33b910-cc61-4b6a-88df-fdadacbedf07",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-02-23T10:30:00",
+      "end_at": "2027-02-23T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-12b2d5ac-c627-4710-8f63-c7950d7da2f0",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-02-26T10:30:00",
+      "end_at": "2027-02-26T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-854e1c46-e785-4417-8341-65fada4aec70",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-03-02T10:30:00",
+      "end_at": "2027-03-02T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-1cbabc3b-ccda-49ff-91c7-2db56ff50d3a",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-03-05T10:30:00",
+      "end_at": "2027-03-05T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-4120ed0e-502d-44de-bf11-e9e059831236",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-03-09T10:30:00",
+      "end_at": "2027-03-09T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-ed794c93-2cd8-4ca3-b9cb-4b4f2721a038",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-03-12T10:30:00",
+      "end_at": "2027-03-12T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-7c06c602-b77d-42a9-aa71-3137faac01bb",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-03-16T10:30:00",
+      "end_at": "2027-03-16T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-98fb6b02-e2ef-4407-a642-3690c717b727",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-03-19T10:30:00",
+      "end_at": "2027-03-19T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-a04f5403-678f-4d30-adc2-ea8f5f54a5ad",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-03-30T10:30:00",
+      "end_at": "2027-03-30T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-1d53024d-ed88-4e5c-802a-5d31e648f0ed",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-04-02T10:30:00",
+      "end_at": "2027-04-02T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-adbc7002-06f7-45bd-bebd-1a4fd8a7de5a",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-04-06T10:30:00",
+      "end_at": "2027-04-06T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-4679e1bc-83da-4839-9802-f2730554c499",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-04-09T10:30:00",
+      "end_at": "2027-04-09T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-e9815898-d966-4d57-9382-1c47a56870c0",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-04-13T10:30:00",
+      "end_at": "2027-04-13T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-3f4dc984-473c-4b4a-9aca-abe7905b6a09",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-04-16T10:30:00",
+      "end_at": "2027-04-16T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-72cbf3a0-5018-4b90-94db-32fa2a83269d",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-04-20T10:30:00",
+      "end_at": "2027-04-20T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-0b48d3cc-bc62-4da6-8026-c4e37f4239ae",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-04-23T10:30:00",
+      "end_at": "2027-04-23T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-5f1a5756-b6bc-4ef4-8f84-e5e1775e19a7",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-04-27T10:30:00",
+      "end_at": "2027-04-27T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-9f004cbc-47cf-465f-a519-650899294bb1",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-04-30T10:30:00",
+      "end_at": "2027-04-30T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-31c9111f-e318-4aaa-8284-e882ddc5e3ca",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-05-04T10:30:00",
+      "end_at": "2027-05-04T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-0f5297d5-b313-4bf7-a475-f99026cd305a",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-05-07T10:30:00",
+      "end_at": "2027-05-07T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-ad569fe8-72a1-442a-8a37-be306a54a154",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-05-11T10:30:00",
+      "end_at": "2027-05-11T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-4229810e-9848-4467-b128-155b5edfe616",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-05-14T10:30:00",
+      "end_at": "2027-05-14T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-fdc348c8-ddaf-451c-b922-0cfffbb1e380",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-05-18T10:30:00",
+      "end_at": "2027-05-18T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-dc253792-6800-4437-b2df-13aa6a1f4e3b",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-05-21T10:30:00",
+      "end_at": "2027-05-21T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-a2fbe122-9d5f-4518-9757-792442c483e1",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-05-25T10:30:00",
+      "end_at": "2027-05-25T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-9be99f1e-5adb-4ec9-8169-67fd31a7e629",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-05-28T10:30:00",
+      "end_at": "2027-05-28T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-2818131a-49bc-42bb-a6e1-11bf971e8626",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-06-01T10:30:00",
+      "end_at": "2027-06-01T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-b547df06-d392-4506-b0f6-7502e4c332f8",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-06-04T10:30:00",
+      "end_at": "2027-06-04T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-00c080c0-7c3e-4841-a85f-3e0ba50c4e09",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-06-08T10:30:00",
+      "end_at": "2027-06-08T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-68a557f4-7a65-4bc1-b2db-7fb9be418fd0",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-06-11T10:30:00",
+      "end_at": "2027-06-11T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-4369feeb-f3a9-4603-a181-b607660cd2cd",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-06-15T10:30:00",
+      "end_at": "2027-06-15T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-06f0f553-36be-422d-a1ce-a58c549e0dee",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-06-18T10:30:00",
+      "end_at": "2027-06-18T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-c4dd2faf-21f3-4aa7-a199-99f0d602f459",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-06-22T10:30:00",
+      "end_at": "2027-06-22T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-006c7c00-d4f5-46fe-9f75-5dae47136a14-759d1927-4c4c-4a35-bcdb-31dc88d32734",
+      "title": "Onsdags- og fredagstrim",
+      "start_at": "2027-06-25T10:30:00",
+      "end_at": "2027-06-25T11:15:00",
+      "is_free": false,
+      "location_name": "Kafe Rematun",
+      "address": "Olav Sundes veg 2, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Spjelkavik seniorsenter",
+      "image_url": "https://ucarecdn.com/463810e7-d870-4c7f-a565-dd0d242edc8a/-/crop/589x160/0,44/-/preview/",
+      "url": "https://alesund.friskus.com/events/006c7c00-d4f5-46fe-9f75-5dae47136a14",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
       ],
       "is_recurring": true,
       "category_ids": [
@@ -13310,6 +12713,560 @@
     },
     {
       "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-69be0203-2271-487f-b3e8-e918cd61b14e",
+      "title": "Fredagstrim",
+      "start_at": "2027-01-08T10:30:00",
+      "end_at": "2027-01-08T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-b15e64cd-db72-47e6-8ced-c9f07fdd73ab",
+      "title": "Fredagstrim",
+      "start_at": "2027-01-15T10:30:00",
+      "end_at": "2027-01-15T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-8bbccc44-913a-4c45-9d4a-119f2f0a1cec",
+      "title": "Fredagstrim",
+      "start_at": "2027-01-22T10:30:00",
+      "end_at": "2027-01-22T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-a8f59236-ac2c-4369-8942-f7f4d43f910e",
+      "title": "Fredagstrim",
+      "start_at": "2027-01-29T10:30:00",
+      "end_at": "2027-01-29T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-c24c72c3-974c-4d50-b6d5-f6936786b5b1",
+      "title": "Fredagstrim",
+      "start_at": "2027-02-05T10:30:00",
+      "end_at": "2027-02-05T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-89207784-e16a-43cf-8be1-98dc13e3a066",
+      "title": "Fredagstrim",
+      "start_at": "2027-02-12T10:30:00",
+      "end_at": "2027-02-12T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-cc7fbe6d-b6d5-4412-865f-7f6ac22aa1a2",
+      "title": "Fredagstrim",
+      "start_at": "2027-02-19T10:30:00",
+      "end_at": "2027-02-19T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-cd49a6d2-cc82-445f-a098-a13d00344fbb",
+      "title": "Fredagstrim",
+      "start_at": "2027-02-26T10:30:00",
+      "end_at": "2027-02-26T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-04439023-afa2-4962-ab88-a6ec4d58288c",
+      "title": "Fredagstrim",
+      "start_at": "2027-03-05T10:30:00",
+      "end_at": "2027-03-05T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-5ac14067-29e4-4ec1-8dd6-d8f8e641cd40",
+      "title": "Fredagstrim",
+      "start_at": "2027-03-12T10:30:00",
+      "end_at": "2027-03-12T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-016cf5f9-6575-4546-a961-1c619fb08894",
+      "title": "Fredagstrim",
+      "start_at": "2027-03-19T10:30:00",
+      "end_at": "2027-03-19T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-772a8916-6d8b-4519-855a-5c9aaaf7ba35",
+      "title": "Fredagstrim",
+      "start_at": "2027-04-02T10:30:00",
+      "end_at": "2027-04-02T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-f13a5602-ed58-4fd5-83fb-03221129efe3",
+      "title": "Fredagstrim",
+      "start_at": "2027-04-09T10:30:00",
+      "end_at": "2027-04-09T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-19afd197-7fb8-46d4-9bf5-00bfaae1ccc4",
+      "title": "Fredagstrim",
+      "start_at": "2027-04-16T10:30:00",
+      "end_at": "2027-04-16T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-174236d5-9663-4c23-98a0-8be3ce9ed523",
+      "title": "Fredagstrim",
+      "start_at": "2027-04-23T10:30:00",
+      "end_at": "2027-04-23T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-b1ec5e87-33f1-463c-b216-590bd8bc4104",
+      "title": "Fredagstrim",
+      "start_at": "2027-04-30T10:30:00",
+      "end_at": "2027-04-30T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-9bb58e39-b19a-424b-bae8-587ebc9b095e",
+      "title": "Fredagstrim",
+      "start_at": "2027-05-07T10:30:00",
+      "end_at": "2027-05-07T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-e49f733c-0b10-40da-baba-55080b1b8d49",
+      "title": "Fredagstrim",
+      "start_at": "2027-05-14T10:30:00",
+      "end_at": "2027-05-14T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-cff054f7-4913-4a20-acba-0be90807cfbb",
+      "title": "Fredagstrim",
+      "start_at": "2027-05-21T10:30:00",
+      "end_at": "2027-05-21T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-e271a879-5eab-49c2-9f69-84160920f665",
+      "title": "Fredagstrim",
+      "start_at": "2027-05-28T10:30:00",
+      "end_at": "2027-05-28T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-c372fcfd-d85b-4de5-bd89-f941a90d8d47",
+      "title": "Fredagstrim",
+      "start_at": "2027-06-04T10:30:00",
+      "end_at": "2027-06-04T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-97aae7cb-7a7f-4e8d-87e5-e7b5dc641fc8",
+      "title": "Fredagstrim",
+      "start_at": "2027-06-11T10:30:00",
+      "end_at": "2027-06-11T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-c9ddc938-8367-4448-81a3-d55d9696f999",
+      "title": "Fredagstrim",
+      "start_at": "2027-06-18T10:30:00",
+      "end_at": "2027-06-18T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-3cbc0dbe-22c2-43a5-8215-849230b0ae17-e28c6b33-bf2f-4751-99c1-e5613f9aac0c",
+      "title": "Fredagstrim",
+      "start_at": "2027-06-25T10:30:00",
+      "end_at": "2027-06-25T11:15:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/8f28d536-42a1-4489-8080-f6234b6fa591/-/crop/589x160/0,48/-/preview/",
+      "url": "https://alesund.friskus.com/events/3cbc0dbe-22c2-43a5-8215-849230b0ae17",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-b3b97b61-3392-4c24-b455-624660b99079",
+      "title": "Bokkino",
+      "start_at": "2027-01-09T12:00:00",
+      "end_at": "2027-01-09T12:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/def0cf81-37f7-491f-b351-48f210fdce2a/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/b3b97b61-3392-4c24-b455-624660b99079",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "family"
+      ],
+      "is_recurring": false,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
       "source_id": "friskus-oaaP9nfts2E37",
       "title": "Introduksjon til vintertelting",
       "start_at": "2027-01-09T14:00:00",
@@ -13839,6 +13796,581 @@
       "is_recurring": false,
       "category_ids": [
         "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-fbee0e89-ff7f-4488-8751-fdad1b2f2cd1",
+      "title": "Bokkino",
+      "start_at": "2027-01-12T11:00:00",
+      "end_at": "2027-01-12T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-d717ca09-f034-49ab-8941-2b3c01fbeedb",
+      "title": "Bokkino",
+      "start_at": "2027-01-19T11:00:00",
+      "end_at": "2027-01-19T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-b0575bef-1461-45c6-a9c1-ee8b88abf7ee",
+      "title": "Bokkino",
+      "start_at": "2027-01-26T11:00:00",
+      "end_at": "2027-01-26T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-6c64d329-4be2-4e3b-bd0b-cc770a1c187e",
+      "title": "Bokkino",
+      "start_at": "2027-02-02T11:00:00",
+      "end_at": "2027-02-02T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-5db9f67f-4820-45dc-8f37-ecbee4582fd9",
+      "title": "Bokkino",
+      "start_at": "2027-02-09T11:00:00",
+      "end_at": "2027-02-09T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-e2460de1-8ca9-4657-9900-aed89f71d864",
+      "title": "Bokkino",
+      "start_at": "2027-02-16T11:00:00",
+      "end_at": "2027-02-16T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-749825a6-efd7-4e57-9efb-43f78e87c4d3",
+      "title": "Bokkino",
+      "start_at": "2027-02-23T11:00:00",
+      "end_at": "2027-02-23T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-6acd6ce7-ab41-44ee-81e9-c52c97478b0b",
+      "title": "Bokkino",
+      "start_at": "2027-03-02T11:00:00",
+      "end_at": "2027-03-02T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-ee44f86e-6f08-4c41-bc42-78b221e5a3dd",
+      "title": "Bokkino",
+      "start_at": "2027-03-09T11:00:00",
+      "end_at": "2027-03-09T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-dae3e0a6-77cd-4fa2-8be0-4493ac66d7b9",
+      "title": "Bokkino",
+      "start_at": "2027-03-16T11:00:00",
+      "end_at": "2027-03-16T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-252e044e-5b48-4f81-aa7a-1fe653de90ca",
+      "title": "Bokkino",
+      "start_at": "2027-03-23T11:00:00",
+      "end_at": "2027-03-23T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-1fa00894-655c-40ee-a45b-17d36aadf9aa",
+      "title": "Bokkino",
+      "start_at": "2027-03-30T11:00:00",
+      "end_at": "2027-03-30T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-df3b6785-99ba-45ca-bd7d-c21fb0c9ac16",
+      "title": "Bokkino",
+      "start_at": "2027-04-06T11:00:00",
+      "end_at": "2027-04-06T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-0f9ae7a1-a908-49a5-ace3-23185f94c40d",
+      "title": "Bokkino",
+      "start_at": "2027-04-13T11:00:00",
+      "end_at": "2027-04-13T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-2c77fe24-cad9-45ba-bbaa-fc247a837346",
+      "title": "Bokkino",
+      "start_at": "2027-04-20T11:00:00",
+      "end_at": "2027-04-20T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-830dddad-6edc-4aa9-825c-94bc7f28e89b",
+      "title": "Bokkino",
+      "start_at": "2027-04-27T11:00:00",
+      "end_at": "2027-04-27T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-b9b0ae93-10b8-402c-b208-df8da6b6d413",
+      "title": "Bokkino",
+      "start_at": "2027-05-04T11:00:00",
+      "end_at": "2027-05-04T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-987a9cf2-3a8f-49b6-820b-ccdb1b5f1d65",
+      "title": "Bokkino",
+      "start_at": "2027-05-11T11:00:00",
+      "end_at": "2027-05-11T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-5310d5f9-d802-4758-b500-6745e53efc68",
+      "title": "Bokkino",
+      "start_at": "2027-05-18T11:00:00",
+      "end_at": "2027-05-18T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-957e7df1-2529-4f4f-9c97-789a0f42e88b",
+      "title": "Bokkino",
+      "start_at": "2027-05-25T11:00:00",
+      "end_at": "2027-05-25T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-4a9a42f7-2dd2-418b-8b6e-5c624117e7ab",
+      "title": "Bokkino",
+      "start_at": "2027-06-01T11:00:00",
+      "end_at": "2027-06-01T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-e08800e6-e184-42c3-a3f9-a85e6de158d1",
+      "title": "Bokkino",
+      "start_at": "2027-06-08T11:00:00",
+      "end_at": "2027-06-08T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9706f1a0-f512-4358-8abb-6c9c71309379-cf682b3f-b752-4ea6-86d0-e55590e72ac4",
+      "title": "Bokkino",
+      "start_at": "2027-06-15T11:00:00",
+      "end_at": "2027-06-15T11:30:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/250576a8-269c-49c7-a7e2-e3f63c52b39f/-/crop/1920x523/0,96/-/preview/",
+      "url": "https://alesund.friskus.com/events/9706f1a0-f512-4358-8abb-6c9c71309379",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
       ]
     },
     {
@@ -15076,6 +15608,29 @@
         "pensioner"
       ],
       "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-2cfb5363-9100-4ea4-be69-ee4b3e48fb3f",
+      "title": "Olaus Fjørtoft i litteraturen",
+      "start_at": "2027-01-21T18:00:00",
+      "end_at": "2027-01-21T19:00:00",
+      "is_free": true,
+      "location_name": "Ålesund bibliotek",
+      "address": "Keiser Wilhelms g. 15, 6003 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4714219,
+      "longitude": 6.1549194,
+      "organizer": "Ålesund bibliotek",
+      "image_url": "https://ucarecdn.com/e960a8cd-d06b-4e36-bab6-a2a71a34e0dd/-/crop/1099x300/0,0/-/preview/",
+      "url": "https://alesund.friskus.com/events/2cfb5363-9100-4ea4-be69-ee4b3e48fb3f",
+      "tags": [],
+      "age_groups": [
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false,
       "category_ids": []
     },
     {
@@ -16352,6 +16907,31 @@
       ],
       "is_recurring": false,
       "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-dda07dde-83fc-4807-bc36-8abdec9e7c5c",
+      "title": "Historien om villreinen  og menneskene  -med Barnas Turlag Ålesund",
+      "start_at": "2027-03-04T17:00:00",
+      "end_at": "2027-03-04T18:00:00",
+      "is_free": true,
+      "location_name": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "address": "Amfi Moa Syd, Langelandsvegen 35, 6010 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46543209999999,
+      "longitude": 6.3537491,
+      "organizer": "Moa Bibliotek",
+      "image_url": "https://ucarecdn.com/b556bddd-efb0-4276-b0b8-e92208e302ac/-/crop/1920x523/0,0/-/preview/",
+      "url": "https://alesund.friskus.com/events/dda07dde-83fc-4807-bc36-8abdec9e7c5c",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "family"
+      ],
+      "is_recurring": false,
+      "category_ids": [
+        "barn"
+      ]
     },
     {
       "source": "friskus",
@@ -19955,7 +20535,7 @@
       "source": "tikkio",
       "source_id": "tikkio-d52da5f405526d9468c64854374c131c",
       "title": "Warriors of Steel Festival 2027 // Terminalen",
-      "description": "<p><strong>Freedom Call - Headliner</strong><br>Germany&#039;s masters of happy power metal comes to Ålesund for the first time with an epic headline performance packed with fan favourites and festival anthems.</p><p><strong>Legend of Valley Doom feat. Ronnie Romero (Rainbow)</strong><br>An exclusive collaboration featuring epic fantasy metal and Rainbow classics.</p><p><strong>Highland Glory (Exclusive Reunion Show)</strong><br>The legendary Norwegian power metal band reunites exclusively for Warriors of Steel Festival 2027.</p><p></p><p>More bands and festival information will be announced in the coming months.</p><p>Facebook-event: <a href=\"https://www.facebook.com/events/2844855889209337/\">https://www.facebook.com/events/2844855889209337/</a><br><br><br><em>Changes to the festival program, including the cancellation of artists or bands, do not entitle the ticket holder to a refund. Refunds will only be issued if the entire event is cancelled, except in cases of force majeure.</em></p><p><em>The 7% ticket service fee is non-refundable.</em></p>",
+      "description": "<p><strong>Freedom Call (DE) – Headliner</strong><br>Germany’s masters of happy power metal come to Ålesund for the very first time with an epic headline performance packed with fan favourites and festival anthems.</p><p><strong>Legend of Valley Doom feat. Ronnie Romero (Rainbow vocalist)</strong><br>Ålesund&#039;s own Power Metal band Legend of Valley Doom join forces with Rainbow vocalist Ronnie Romero for an exclusive collaboration bringing together epic fantasy metal and timeless Rainbow classics.</p><p><strong>Cryonic Temple (SE) – Exclusive Reunion with Glenn Metal</strong><br>For one night only, Swedish power metal veterans Cryonic Temple reunite with original vocalist Glenn Metal for an exclusive performance celebrating their first three albums – <em>Chapter I</em>, <em>Blood, Guts &amp; Glory</em> and <em>In Thy Power</em>.</p><p><strong>Highland Glory (NO) – Exclusive Reunion Show</strong><br>The legendary Norwegian power metal band reunites exclusively for Warriors of Steel Festival 2027.</p><p><strong>Eunomia (NO)</strong><br>Norwegian symphonic power metal filled with soaring melodies, epic orchestrations and tales of fantasy.</p><p>More festival information will be announced in the coming months.</p><p><strong>Facebook event</strong><br><a href=\"https://www.facebook.com/events/2844855889209337/\">https://www.facebook.com/events/2844855889209337/</a></p><p></p><p><em>Changes to the festival programme, including the cancellation of individual artists or bands, do not entitle ticket holders to a refund. Refunds will only be issued if the entire event is cancelled, except in cases of force majeure.</em></p><p><em>The 7% ticket service fee is non-refundable.</em></p>",
       "start_at": "2027-05-28T17:30:00",
       "end_at": "2027-05-29T01:00:00",
       "is_free": false,
@@ -19965,7 +20545,7 @@
       "latitude": 62.4702872,
       "longitude": 6.1533313,
       "organizer": "Terminalen Byscene",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_0487b1fd58bd5e8b35143adc80aa3f8a.webp?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_f4ea7ac300c88ccbb2b01ae2b4417940.webp?class=w768",
       "url": "https://tikkio.com/events/64797-warriors-of-steel-festival-2027-terminalen",
       "tags": [],
       "age_groups": [],
@@ -21242,14 +21822,15 @@
     },
     {
       "source": "parken",
-      "source_id": "parken-52915-kompanito-fritt-fram",
-      "title": "KompaniTO: Fritt Fram",
+      "source_id": "parken-52915-fritt-fram",
+      "title": "Fritt Fram",
       "start_at": "2027-03-14T12:30:00",
       "end_at": "2027-03-14T13:15:00",
       "location_name": "Parken kulturhus – Hovedsal scenehus",
       "city": "Ålesund",
+      "organizer": "KompaniTO",
       "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F52915%2Fweb-square.webp?version=WIFI/Jgmthj+aOsjeb21Pg==",
-      "url": "https://www.parkenkulturhus.no/program/52915-kompanito-fritt-fram/",
+      "url": "https://www.parkenkulturhus.no/program/52915-fritt-fram/",
       "tags": [
         "dans"
       ],
@@ -21879,43 +22460,6 @@
     },
     {
       "source": "bibliotek",
-      "source_id": "bibliotek-33818",
-      "title": "Bokkino for barnehagar (3 - 6 år)",
-      "start_at": "2026-12-18T11:00:00",
-      "is_free": true,
-      "location_name": "Ålesund bibliotek",
-      "city": "Ålesund",
-      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/iba4374cf-3db5-4730-9af7-bc57f3ec8b05/w300/k4a9fa91e830d/bokkino-med-anna-kalenderbilde.png",
-      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33818&lang=1&MId1=18377",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "bibliotek",
-      "source_id": "bibliotek-33847",
-      "title": "Siste skuledag-karaoke",
-      "start_at": "2026-12-18T13:30:00",
-      "is_free": true,
-      "location_name": "Moa bibliotek",
-      "city": "Ålesund",
-      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/idc685677-e721-4134-b8f2-3c8f233e3384/w300/k83019e812427/sisteskuledagkaraoke.jpg",
-      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33847&lang=1&MId1=18377",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "bibliotek",
       "source_id": "bibliotek-33860",
       "title": "Minigolf med Skattkammeret",
       "start_at": "2026-12-21T14:00:00",
@@ -21970,18 +22514,22 @@
       "end_at": null
     },
     {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43299-2026-12-18",
-      "title": "Julefrokost på Skansekaia",
-      "start_at": "2026-12-18T07:00:00",
-      "end_at": "2026-12-18T09:30:00",
-      "location_name": "Quality Hotel Ålesund",
+      "source": "bibliotek",
+      "source_id": "bibliotek-33876",
+      "title": "Quiz på Klipra seniorsenter",
+      "start_at": "2027-01-12",
+      "is_free": true,
+      "location_name": "Klipra seniorsenter",
       "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/julefrokost-pa-skansekaia/?occurrence=2026-12-18",
+      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/i38bc8805-aea6-4a69-980d-e5df5e3d92eb/w300/kc47764bdf8e6/quiz-pa-klipra-hjemmesida.png",
+      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33876&lang=1&MId1=18377",
       "tags": [],
       "age_groups": [],
       "is_recurring": false,
-      "category_ids": []
+      "category_ids": [
+        "kultur"
+      ],
+      "end_at": null
     },
     {
       "source": "bypatrioten",
@@ -22044,37 +22592,6 @@
       "category_ids": [
         "barn"
       ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-39945-2026-12-18",
-      "title": "Bokkino i Ålesund bibliotek",
-      "start_at": "2026-12-18T12:00:00",
-      "end_at": "2026-12-18T12:30:00",
-      "location_name": "Ålesund bibliotek",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/bokkino-i-alesund-bibliotek/?occurrence=2026-12-18",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-44692-2026-12-18",
-      "title": "Dykkernissen til Atlanterhavsparken",
-      "start_at": "2026-12-18T13:00:00",
-      "end_at": "2026-12-18T13:30:00",
-      "location_name": "Atlanterhavsparken Akvarium og Vitensenter",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/dykkernissen-til-atlanterhavsparken/?occurrence=2026-12-18",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
     },
     {
       "source": "bypatrioten",
@@ -24183,224 +24700,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-a6839427-e460-4fe1-bf07-fd3c02ed259b",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-18T10:00:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "luxe",
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-4c63054c-268e-4d84-8f56-6f0bb546deaf",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-18T10:15:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-3e90895e-8851-4cdc-afdb-8d05300a4f33",
-      "title": "Hexe: det magiske riket",
-      "start_at": "2026-12-18T10:30:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/b86f0e379cb14d4c8bf5b1ee8ded36b4.jpg?w=1440&version=3F6DE4BC51E1ABF2044B1889C6BEF005",
-      "url": "https://www.odeonkino.no/film/hexe-det-magiske-riket/",
-      "tags": [
-        "animasjon",
-        "familiefilm",
-        "eventyr",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-66209adf-b250-4123-a538-2fe0878bebe5",
-      "title": "Pensjonskuppet",
-      "description": "Årets villeste komedie!",
-      "start_at": "2026-12-18T10:30:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15cc2d5b62ab48d4a8408cd332b400d3.jpg?w=1440&version=03F71CCE2C2D36F23AF7C505F8C7D18D",
-      "url": "https://www.odeonkino.no/film/pensjonskuppet/",
-      "tags": [
-        "luxe",
-        "komedie"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-83b6d64b-f3df-4842-8f4b-db44b7fb85b5",
-      "title": "Mysteriepakken",
-      "start_at": "2026-12-18T10:30:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/8bc5d963027843f99557b048c8e2eda5.jpg?w=1440&version=39F8AAFC0D79FE4CD69477F1C4924806",
-      "url": "https://www.odeonkino.no/film/mysteriepakken/",
-      "tags": [
-        "luxe",
-        "familiefilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-fdb54f3c-e011-468d-b3b8-a5c6bef180fe",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-18T11:00:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-32f3b40d-610d-4f9e-b735-3fc3f199c85b",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-18T12:00:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-feefb5d4-da91-49bd-b845-c8b7486ae123",
-      "title": "Ebenezer",
-      "start_at": "2026-12-18T12:45:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
-      "url": "https://www.odeonkino.no/film/ebenezer/",
-      "tags": [
-        "luxe",
-        "sort komedie",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-03b769b8-02d3-4c04-9355-49b2046bdcf6",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-18T13:00:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-cf9ba915-21fa-4388-9c59-716fdbf5da81",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-18T13:00:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
     },
     {
       "source": "odeon",
@@ -28719,6 +29018,29 @@
         "action",
         "eventyr",
         "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-63886c06-ad50-4800-94f6-eef700ccfa6c",
+      "title": "Dune: Part Three",
+      "description": "Alt har ledet til dette øyeblikket.",
+      "start_at": "2026-12-28T21:15:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
+      "url": "https://www.odeonkino.no/film/dune-part-three/",
+      "tags": [
+        "isense",
+        "sci-fi",
+        "drama",
+        "action"
       ],
       "age_groups": [],
       "is_recurring": false,
