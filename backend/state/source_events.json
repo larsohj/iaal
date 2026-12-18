@@ -41232,7 +41232,7 @@
     {
       "source": "tikkio",
       "source_id": "tikkio-997b7824c56da70bf2216375eada625b",
-      "title": "A1 // Terminalen",
+      "title": "UTSOLGT! A1 // Terminalen",
       "description": "<p>Ålesund, gjør dere klare for en kveld med låtene fra år 2000!</p><p>A1 består av Ben Adams, Mark Read, nordmannen Christian Ingebrigtsen og Paul Marazzi. Bandet fikk gjennombruddet i Storbritannia i 1999 og har siden hatt topp 10-plasseringer og førsteplasser i en rekke land, med låter som Caught in the Middle, Same Old Brand New You, Everytime og sin versjon av a-has Take on Me.</p><p>A1 vant Brit Award for beste britiske gjennombrudd i 2001, har gitt ut fem studioalbum og et samlealbum, og har solgt 10 millioner plater. De siste årene har bandet spilt for fulle hus i Skandinavia, Storbritannia og Asia.</p><p>Lørdag 6. februar 2027 står de på scenen på Terminalen, midt i Ålesund, med gamle favoritter og ny musikk.</p>",
       "start_at": "2027-02-06T18:00:00+00:00",
       "end_at": "2027-02-06T21:00:00+00:00",
@@ -41243,7 +41243,7 @@
       "latitude": 62.4702872,
       "longitude": 6.1533313,
       "organizer": "Terminalen Byscene",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_d502d34ea51249751a86e28b6a5a6d85.webp?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_9f86189ef0ef16a73b9b6dd90183ac2a.webp?class=w768",
       "url": "https://tikkio.com/events/68111-a1-terminalen",
       "tags": [],
       "age_groups": [],
@@ -42318,25 +42318,6 @@
       "organizer": "Bygdafestival",
       "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_fb0313a2461a0cc98bafd3cf2b7e5ca7.webp?class=w768",
       "url": "https://tikkio.com/events/67281-bygdafestival",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "tikkio",
-      "source_id": "tikkio-0113c244b4bde0c88cab24921abec615",
-      "title": "AARIL ANDRE AAM - UNPLUGGED PÅ STØDT // TORSDAG 17.DES // STØDT BAR & SCENE",
-      "description": "<p>Arill Andre Aam - unplugged på Stødt i Ørsta</p><p>Arill André Aam kjem til Stødt i Ørsta for ein kveld med nåken kjende og mest ukjende låtar.</p><p>Arill André Aam er ein norsk artist og låtskrivar med eit personleg og stemningsfullt uttrykk. Låtane hans kombinerer sterke melodiar med ærlege og nære tekstar. Det er musikk som kjennest ekte, og som mange vil kjenne seg att i.</p><p>Konserten på Stødt blir ein intim kveld der publikum kjem tett på både låtane og historiene bak dei. Ein sjeldan sjanse til å oppleve musikken hans live, i eit lokale som er som skapt for nærleik.</p><p>Kom tidleg, finn deg ein plass og bli med på ein kveld med musikk som får tid til å bli verande.</p><p></p><p>📅 17.12.2026 kl. 19:30</p><p>🕕 Dørene opnar kl..18:00</p><p>📍 Stødt, Ørsta</p><p>🎟️ I døra eller på TIKKIO:</p><p></p><p>🆔️ 18+</p>",
-      "start_at": "2026-12-17T17:00:00+00:00",
-      "end_at": "2026-12-17T22:30:00+00:00",
-      "is_free": true,
-      "location_name": "Stødt Bar & Scene",
-      "city": "Ålesund",
-      "latitude": 62.1969807,
-      "longitude": 6.1266414,
-      "organizer": "Musikk i Sentrum",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_58b07cf23577be73948783964f38afe5.webp?class=w768",
-      "url": "https://tikkio.com/events/67366-aaril-andre-aam-unplugged-pa-stodt-torsdag-17des-stodt-bar-scene",
       "tags": [],
       "age_groups": [],
       "is_recurring": false
@@ -43431,7 +43412,7 @@
       "latitude": 62.577801,
       "longitude": 7.7922426,
       "organizer": "VOKSENKLUBBEN ISFJORDEN",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-2.jpeg?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-3.jpeg?class=w768",
       "url": "https://tikkio.com/events/67507-2dagdans-2026",
       "tags": [],
       "age_groups": [],
@@ -47474,23 +47455,6 @@
     }
   ],
   "odeon": [
-    {
-      "source": "odeon",
-      "source_id": "odeon-8390b885-8cdf-48fa-85ba-f3a01429b5b9",
-      "title": "Violent Night 2",
-      "start_at": "2026-12-17T21:35:00Z",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0caa225ea96340079565ea36468b0ce1.jpg?w=1440&version=A54FFAEE3628A0E3A15B1C03232D85BF",
-      "url": "https://www.odeonkino.no/film/violent-night-2/",
-      "tags": [
-        "luxe",
-        "action",
-        "skrekkfilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
     {
       "source": "odeon",
       "source_id": "odeon-a6839427-e460-4fe1-bf07-fd3c02ed259b",

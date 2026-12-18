@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T22:11:02.563227+00:00",
-  "total": 1321,
+  "generated_at": "2026-12-18T05:28:28.431273+00:00",
+  "total": 1319,
   "failed_sources": [],
   "events": [
     {
@@ -19612,7 +19612,7 @@
     {
       "source": "tikkio",
       "source_id": "tikkio-997b7824c56da70bf2216375eada625b",
-      "title": "A1 // Terminalen",
+      "title": "UTSOLGT! A1 // Terminalen",
       "description": "<p>Ålesund, gjør dere klare for en kveld med låtene fra år 2000!</p><p>A1 består av Ben Adams, Mark Read, nordmannen Christian Ingebrigtsen og Paul Marazzi. Bandet fikk gjennombruddet i Storbritannia i 1999 og har siden hatt topp 10-plasseringer og førsteplasser i en rekke land, med låter som Caught in the Middle, Same Old Brand New You, Everytime og sin versjon av a-has Take on Me.</p><p>A1 vant Brit Award for beste britiske gjennombrudd i 2001, har gitt ut fem studioalbum og et samlealbum, og har solgt 10 millioner plater. De siste årene har bandet spilt for fulle hus i Skandinavia, Storbritannia og Asia.</p><p>Lørdag 6. februar 2027 står de på scenen på Terminalen, midt i Ålesund, med gamle favoritter og ny musikk.</p>",
       "start_at": "2027-02-06T19:00:00",
       "end_at": "2027-02-06T22:00:00",
@@ -19623,7 +19623,7 @@
       "latitude": 62.4702872,
       "longitude": 6.1533313,
       "organizer": "Terminalen Byscene",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_d502d34ea51249751a86e28b6a5a6d85.webp?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_9f86189ef0ef16a73b9b6dd90183ac2a.webp?class=w768",
       "url": "https://tikkio.com/events/68111-a1-terminalen",
       "tags": [],
       "age_groups": [],
@@ -21968,36 +21968,6 @@
         "kultur"
       ],
       "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43013-2026-12-17",
-      "title": "Valeria Duca «Home» – Kunstutstilling på Forum",
-      "start_at": "2026-12-17",
-      "location_name": "Forum Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/valeria-duca-home-kunstutstilling-pa-forum/?occurrence=2026-12-17",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-32516-2026-12-17",
-      "title": "Krystall Bar – Hotel 1904",
-      "start_at": "2026-12-17T17:00:00",
-      "end_at": "2026-12-17T23:55:00",
-      "location_name": "Hotel 1904",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/krystall-hotel-1904-358/?occurrence=2026-12-17",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
     },
     {
       "source": "bypatrioten",
