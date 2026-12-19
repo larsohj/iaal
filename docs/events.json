@@ -1,52 +1,8 @@
 {
-  "generated_at": "2026-12-19T05:17:37.124410+00:00",
-  "total": 1294,
+  "generated_at": "2026-12-19T12:12:42.163144+00:00",
+  "total": 1281,
   "failed_sources": [],
   "events": [
-    {
-      "source": "friskus",
-      "source_id": "friskus-36f76d04-60e2-4065-a2c3-afbc5779842a-9738c245-2ddc-45b7-b14b-496af6c91e44",
-      "title": "AKTIV LØRDAG på gården desember 2026",
-      "start_at": "2026-12-19T10:00:00",
-      "end_at": "2026-12-19T12:00:00",
-      "is_free": true,
-      "location_name": "Borgundgavlen 27",
-      "address": "Borgundgavlen 27",
-      "city": "Ålesund",
-      "organizer": "Borgund Dyreklubb Frivillig Organisasjon",
-      "image_url": "https://ucarecdn.com/27a159a0-bac6-436c-922d-dd3a803e65cb/-/crop/991x519/131,269/-/preview/",
-      "url": "https://alesund.friskus.com/events/36f76d04-60e2-4065-a2c3-afbc5779842a",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-2e0a43d0-d736-4431-ae26-7c968f839967",
-      "title": "Barneridning med julehester lørdag 19.12.26",
-      "start_at": "2026-12-19T12:00:00",
-      "end_at": "2026-12-19T12:45:00",
-      "is_free": true,
-      "location_name": "Ålesund",
-      "address": "Borgundgavlen 27",
-      "city": "Ålesund",
-      "organizer": "Borgund Dyreklubb",
-      "image_url": "https://ucarecdn.com/eb5b78d7-af78-4186-abb5-70f7ed733e32/-/crop/1153x604/0,125/-/preview/",
-      "url": "https://alesund.friskus.com/events/2e0a43d0-d736-4431-ae26-7c968f839967",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "barn"
-      ]
-    },
     {
       "source": "friskus",
       "source_id": "friskus-stikk-ut-vinter-2026-12-01-ålesund",
@@ -19524,6 +19480,28 @@
     },
     {
       "source": "tikkio",
+      "source_id": "tikkio-ebd1407866b5095ca83e0483a0366b40",
+      "title": "Ekstrashow! Humorgalla på Løvenvold Theater",
+      "description": "<p>Gladnyhet!</p><p>Vi setter opp et ekstra show klokken 21:00</p><p>Humorgalla på Løvenvold Theater!</p><p>Lørdag 30. januar 2027 tar dette trekløveret med seg mikrofonen og gjør seg klar for å underholde publikum i Ålesund og på ærverdige Løvenvold Theater.</p><p><br><strong>Javad El Bakali</strong> er forfatter og komiker fra Haugenstua i Oslo. Javad er best kjent som utlending.memes på Instagram og TikTok, og som en del av det faste ensemblet i «Humoretaten» på NRK. I 2022 vant han Humorprisen i kategorien «Morsomste på nett». Han er òg aktuell med podkasten «Javad &amp; Jørgen».</p><p></p><p><strong>Egil Skurdal</strong> er en av Norges beste musikalske komikere. Fra sine satiriske humorlåter på Senkveld og jobb i P3 Morgen, til den småfrekke Love Island-stemmen har han virkelig fått vist hva som bor i han! Som fast komiker på Latter i Oslo og med sine utsolgte show landet over, har han på rekordtid etablert seg i Norsk underholdningsbransje. En syngende, pianospillende energibombe med komisk timing!<br>Han er i tillegg trolig Norges blideste mann, noe som virkelig kommer fram i alle hans opptredener på scenen. November og desember 2026 er han aktuell med det velkjente juleshowet «julelatter» på LATTERS hovedscene med Javad El Bakali, Lisa Tønne og Jonna Støme.</p><p></p><p><strong>Henrik Bjørnson</strong> er en komiker stappfull av sjarm, energi og inkluderende humor. Han har underholdt på små og store standupscener 15 år og er et fast innslag på Latters Klubbscene, både som standup’er og konferansier. Sammen med Halvor Johansson og Olav Svarstad Haugland har han i 7 år vært programleder for den populære morgensendingen ”Stå Opp” på Radio Rock. Henrik har også vært driveren bak sommershowet i Ålesund som hadde 10 år på teaterfabrikken fra 2014-2024.</p><p>Kjøp billetter til en fartsfylt og hysterisk morsom kveld på Løvenvold Theater, med høy energi, skarpe poenger og en stemning du sent vil glemme.</p>",
+      "start_at": "2027-01-30T20:00:00",
+      "end_at": "2027-01-30T23:00:00",
+      "is_free": true,
+      "location_name": "Løvenvold Theater",
+      "city": "Ålesund",
+      "latitude": 62.4730488,
+      "longitude": 6.1582367,
+      "organizer": "Løvenvold Theater",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_479a3c650444f86450c1f35de1ce6afe.webp?class=w768",
+      "url": "https://tikkio.com/events/68225-ekstrashow-humorgalla-pa-lovenvold-theater",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "humor"
+      ]
+    },
+    {
+      "source": "tikkio",
       "source_id": "tikkio-f26d37b68971ecaf8155dd2785c845ca",
       "title": "Hilde Marie Kjersem med venner",
       "description": "<p>Opplev Hilde Marie Kjersem i en bukett av hennes favorittsanger, både egne og andres låter, i arrangement av Petter Winroth.</p><p><em>Varighet: 90 min inkl pause </em></p><p>Medvirkende: Hilde Marie Kjersem, Petter Winroth, Oskar Sletfjerding, Ålesund Strykekvartett.</p><p><em>Festivalpass kan kjøpes direkte på <a href=\"http://www.alesundkammermusikk.no\">www.alesundkammermusikk.no</a> <br></em><br><em>Konserten er samarbeid med Kammermusikkfestivalen.<br></em></p>",
@@ -20623,26 +20601,6 @@
       "organizer": "Myokard",
       "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_d6c463aba2cf0195fadf0bebe64bfe7c.JPEG?class=w768",
       "url": "https://tikkio.com/events/66430-myokard-medlemsskap-20262027",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "tikkio",
-      "source_id": "tikkio-23425195ac165538ac9cbfadb4b895ed",
-      "title": "Jul på gården - barneridning med julehester ",
-      "description": "<p>Velkommen til førjulstiden på gården og barneridning (barn i alderen 2-12 år) med julehester Nemi, Gerda og Vega🐴🎄⭐️🎅 Kos deg på hesteryggen med to store runder på Dyreklubbens ridebane. Ta med egen ride/sykkelhjelm om du har! Å hilse på hest, kose litt med hesten og ta bilder er inkludert. Gode minner for store og små :-)</p><p>Barn må møte opp til avtalt/bestilt tidspunkt med en voksen som kan hjelpe rytteren til å komme opp på hesten og som følger barn evt. på runderidning (gjelder særlig småbarn).</p><p>Begrenset antall plasser, gratis arrangement. Gratis billetten inkluderer IKKE inngang til gården. Vil du besøke griser, høner, kalkuner, kaniner, marsvin, fugler og chinchilla etterpå betaler dere 20 kr per person kontant eller med vipps 559869 ved inngangen.</p><p>Vi takker så mye Kjell Holm Stiftelsen og Borgund Dyreklubb Frivillig Organisasjon for tilskuddet til aktiviteten ❤️</p><p>Vi gjør oppmerksom på at all deltakelse skjer på eget ansvar og egen risiko. Borgund Dyreklubb frasier seg alt ansvar for skader på deltakere og deres utstyr/kklær. Det tas bilder under arrangementet som brukes til markedsføring. Dersom du ikke ønsker å være med på bilder, si fra på forhånd!</p>",
-      "start_at": "2026-12-19T12:00:00",
-      "end_at": "2026-12-19T12:40:00",
-      "is_free": true,
-      "location_name": "Borgund Dyreklubb ",
-      "city": "Ålesund",
-      "latitude": 62.4655268,
-      "longitude": 6.2354144,
-      "organizer": "Borgund Dyreklubb",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_03d4d32152e830666bfe4d0352e8153d.jpg?class=w768",
-      "url": "https://tikkio.com/events/68214-jul-pa-garden-barneridning-med-julehester",
       "tags": [],
       "age_groups": [],
       "is_recurring": false,
@@ -22267,20 +22225,6 @@
         "kultur"
       ],
       "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43299-2026-12-19",
-      "title": "Julefrokost på Skansekaia",
-      "start_at": "2026-12-19T07:00:00",
-      "end_at": "2026-12-19T09:30:00",
-      "location_name": "Quality Hotel Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/julefrokost-pa-skansekaia/?occurrence=2026-12-19",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
     },
     {
       "source": "bypatrioten",
@@ -24315,225 +24259,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-ae90ea95-a67b-47d6-8df3-3afba100f2d3",
-      "title": "Ebenezer",
-      "start_at": "2026-12-19T10:00:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
-      "url": "https://www.odeonkino.no/film/ebenezer/",
-      "tags": [
-        "luxe",
-        "sort komedie",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-dbc99932-5eaa-413e-8c59-3e2b1d136e71",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-19T10:00:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "luxe",
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-14e8ab44-8714-41b5-9a24-732a14b4770b",
-      "title": "Jul med Astrid Lindgren",
-      "description": "Opplev en magisk jul med Astrid Lindgrens klassiske figurer som Emil, Kajsa Kavat og Per Pusling i et hjertevarmt juleeventyr for hele familien.",
-      "start_at": "2026-12-19T10:30:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/80695c1ac5994dff99e41d5b6f02033f.jpg?w=1440&version=06A590A8CDD99CC65F945890E6F7E82B",
-      "url": "https://www.odeonkino.no/film/jul-med-astrid-lindgren/",
-      "tags": [
-        "luxe",
-        "animasjon",
-        "barnefilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-ccab6fa9-160d-4c9a-bf3b-f52c642e7806",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-19T10:30:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-1bb8f7d0-2481-4583-abfb-95fc9b1c4242",
-      "title": "Hexe: det magiske riket",
-      "start_at": "2026-12-19T10:40:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/b86f0e379cb14d4c8bf5b1ee8ded36b4.jpg?w=1440&version=3F6DE4BC51E1ABF2044B1889C6BEF005",
-      "url": "https://www.odeonkino.no/film/hexe-det-magiske-riket/",
-      "tags": [
-        "animasjon",
-        "familiefilm",
-        "eventyr",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-13430213-c222-4974-9de0-36f0e1a8dfa5",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-19T11:00:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-62962d7a-0c99-4d77-8f6b-2d0ae8939341",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-19T12:00:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-8f0fb52c-3deb-4fb5-97f7-e1fd9de42974",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "start_at": "2026-12-19T12:10:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
-      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
-      "tags": [
-        "luxe",
-        "action",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-6ab7b4b2-94eb-44e2-b293-b0e0e8a6a334",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-19T12:45:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-fd09963a-00b1-4ad1-9049-8027b8be1fe9",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-19T13:00:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
     },
     {
       "source": "odeon",
