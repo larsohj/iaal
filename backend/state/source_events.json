@@ -39074,32 +39074,12 @@
     },
     {
       "source": "tikkio",
-      "source_id": "tikkio-b1012e62f374dfcb5daa0577a919d1e2",
-      "title": "Ekstrakonsert! Darling West Juleturné 26",
-      "description": "<p>Det blir ekstrakonsert med Darling West!</p><p>Sikre deg billetter NÅ!</p><p></p><p>Darling West har skapt en ny juletradisjon på Løvenvold Theater!</p><p>Julekonserten har blitt omtalt like mye som fantastisk som legendarisk, og Darling West på Løvenvold er rein julemagi.</p><p>Husker du også julekonserten «Kvelden før kvelden» på NRK i 2022, da Darling West med venner strømmet inn i hundrevis av folks hjem og stuer?</p><p>Med seg på scenen hadde de gjester som Dagny, Odd Nordstoga, Sivert Høyem og Jarle Bernhoft, og konserten har blitt sett igjen og igjen av både fans og nye seere hvert år siden. Men ingenting slår den ekte versjonen, og den kan du også få oppleve på Løvenvold Theater.</p><p>Arrangør: Stageway Talent og Løvenvold Theater</p>",
-      "start_at": "2026-12-19T15:00:00+00:00",
-      "end_at": "2026-12-19T18:00:00+00:00",
-      "is_free": true,
-      "location_name": "Løvenvold Theater",
-      "city": "Ålesund",
-      "latitude": 62.4730488,
-      "longitude": 6.1582367,
-      "organizer": "Løvenvold Theater",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_8b72e8a76ba5af1a99fd04dff86970f5.webp?class=w768",
-      "url": "https://tikkio.com/events/66944-ekstrakonsert-darling-west-juleturne-26",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "tikkio",
       "source_id": "tikkio-5505ce2b56df8941cb2bca99c7909565",
       "title": "Darling West Juleturné 26 // Løvenvold Theater",
       "description": "<p>Darling West har skapt en ny juletradisjon på Løvenvold Theater!</p><p>Julekonserten har blitt omtalt like mye som fantastisk som legendarisk, og Darling West på Løvenvold er rein julemagi.</p><p>Husker du også julekonserten «Kvelden før kvelden» på NRK i 2022, da Darling West med venner strømmet inn i hundrevis av folks hjem og stuer?</p><p>Med seg på scenen hadde de gjester som Dagny, Odd Nordstoga, Sivert Høyem og Jarle Bernhoft, og konserten har blitt sett igjen og igjen av både fans og nye seere hvert år siden. Men ingenting slår den ekte versjonen, og den kan du også få oppleve på Løvenvold Theater.</p><p>Arrangør: Stageway Talent og Løvenvold Theater</p>",
       "start_at": "2026-12-19T18:00:00+00:00",
       "end_at": "2026-12-19T21:30:00+00:00",
-      "is_free": false,
-      "price_text": "NOK 520.00",
+      "is_free": true,
       "location_name": "Løvenvold Theater",
       "city": "Ålesund",
       "latitude": 62.4730488,
@@ -39181,7 +39161,7 @@
       "latitude": 62.4730488,
       "longitude": 6.1582367,
       "organizer": "Løvenvold Theater",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_32751bd0976c145515c97ea4c3ba46b1.webp?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_0cdd4796e0a582d50040444fda305575.webp?class=w768",
       "url": "https://tikkio.com/events/66909-humorgalla-pa-lovenvold-theater",
       "tags": [],
       "age_groups": [],
@@ -40156,8 +40136,8 @@
       "source": "tikkio",
       "source_id": "tikkio-aafa5806919d82971a7f29bb9711f750",
       "title": "Menneskemøte i verdas kriser",
-      "description": "<p><em>To sulamittar fortel frå internasjonalt hjelpearbeid</em></p><p></p><p>Kva får nokon til å reise ut for å hjelpe? Korleis er det å møte menneske i krig og katastrofar, og kva gjer slike møte med ein sjølv?</p><p>Gjennom sterke bilete, personlege forteljingar og samtale tek ein sjukepleiar og ein fotograf oss med ut i verda.</p><p>Ein kveld om menneskeleg styrke, sårbarheit, håp og medmenneskelegheit.</p><p><strong>Vel møtt til en inspirerande samtalekveld i samband med 100-årsjubileet til Langevåg Røde Kors!</strong></p><p></p>",
-      "start_at": "2027-02-04T17:30:00+00:00",
+      "description": "<p><em>To sulamittar fortel frå internasjonalt hjelpearbeid</em></p><p></p><p>Kva får nokon til å reise ut for å hjelpe? Korleis er det å møte menneske i krig og katastrofar, og kva gjer slike møte med ein sjølv?</p><p>Gjennom sterke bilete, personlege forteljingar og samtale tek ein sjukepleiar og ein fotograf oss med ut i verda.</p><p>Ein kveld om menneskeleg styrke, sårbarheit, håp og medmenneskelegheit.</p><p>Det vil være åpen kafe, salg av kaffe og kaker.</p><p><strong>Vel møtt til en inspirerande samtalekveld i samband med 100-årsjubileet til Langevåg Røde Kors!</strong></p><p></p>",
+      "start_at": "2027-02-04T17:00:00+00:00",
       "end_at": "2027-02-04T20:00:00+00:00",
       "is_free": false,
       "price_text": "NOK 150.00",
@@ -40596,8 +40576,7 @@
       "description": "<p></p>",
       "start_at": "2026-12-19T20:15:00+00:00",
       "end_at": "2026-12-19T22:55:00+00:00",
-      "is_free": false,
-      "price_text": "NOK 350.00",
+      "is_free": true,
       "location_name": "Sykkylven Kyrkje",
       "city": "Ålesund",
       "latitude": 62.3936111,
@@ -40616,8 +40595,7 @@
       "description": "<h3>Førjulsquiz &amp; Nattklubb | Børsen Scene</h3><p><strong>Kor godt kjenner du eigentleg jula? 🎅🏼</strong></p><p>Laurdag 19. desember inviterer vi til vår aller siste opningsdag før jul på Bankplassen, og det skal vi sjølvsagt markere med ein skikkeleg førjulsfest!</p><p>Vi startar kvelden med ein uhøgtideleg førjulsquiz, der jula er den raude tråden gjennom dei kjende og kjære quizkategoriane våre.</p><p>Frå julemusikk, film og tradisjonar til sport, historie og store og små hendingar som har funne stad i jula opp gjennom åra. Her kan både juleentusiasten og den sjølvutnemnde allvitaren på laget få noko å bryne seg på!</p><p><strong>🎁 Nokon har vore på besøk …</strong></p><p>Om det er julenissen eller rampenissen som har vore innom Bankplassen, er vi framleis litt usikre på. Men under juletreet vårt har det dukka opp fleire mystiske pakkar, og desse kan de vinne i løpet av quizen!</p><p>🏆 Vinnarlaget får som vanleg eit gåvekort på 500 kr frå Bankplassen!</p><p><strong>🪩 Frå quiz til nattklubb</strong></p><p>Når siste spørsmål er stilt, poenga er talde opp og gåvene er delte ut, skrur vi opp volumet og endrer stemninga til dansbar nattklubb!<br></p><p><strong>🎟️ Praktisk informasjon</strong></p><ul><li><p>📍 Børsen Scene – Bankplassen</p></li><li><p>📅 Laurdag 19. desember</p></li><li><p>🚪 Dørene opnar kl. 19.00</p></li><li><p>📝 Quizstart kl. 20.00</p></li><li><p>🪩 Nattklubb etter quizen Kl. 22.00</p></li><li><p>🔞 Aldersgrense 20 år</p></li></ul><p>Alle som deltek på quizen, er sikra plass resten av kvelden.<br>For dei som berre ønskjer å kome på nattklubben, blir det billettsal i døra etter quizen, så langt kapasiteten tillèt.<br><strong>CC nattklubb – 100 kr. Ingen plassgaranti ved kjøp i døra.</strong></p><p>PS! Førjulsquizen er ein frittståande spesialquiz og tel ikkje med i sesongrangeringa til «Oppgjeret».</p><p><strong>Vi gler oss til å sjå dykk ein siste gong før jul! 🎄❤️</strong></p>",
       "start_at": "2026-12-19T18:00:00+00:00",
       "end_at": "2026-12-20T02:00:00+00:00",
-      "is_free": false,
-      "price_text": "NOK 300.00",
+      "is_free": true,
       "location_name": "Bankplassen",
       "city": "Ålesund",
       "latitude": 62.3917269,
@@ -40985,25 +40963,6 @@
       "organizer": "STUDENTHUSET AS",
       "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_4d8359cebb5023078c79fa74dfc4bcfe.webp?class=w768",
       "url": "https://tikkio.com/events/68032-kakkmadafakka-rokken",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "tikkio",
-      "source_id": "tikkio-05c7fe4499e1d0f60a7b227dadd8e7e8",
-      "title": "Cormorant med Vennar",
-      "description": "<p>Cormorant, med vennar, inviterer til vår første julekonsert på Vonheim i Haugsbygda den 19. desember!</p><p>Velkommen inn til lune melodiar og sakrale skarveskrik tett opp mot juletida. Denne gongen blir det eitt parti utan ei lengre pause, då vi har meir å by på enn berre eigne tonar. Vi har nemleg fått med oss fire fantastiske solistar: Mathilde Hauge Saure, Trine-Lise Auflem Vik, Martine Almestad Hauge og Karina Beate Skare Longva! Med så godt lag kan vi garantere storslagen stemning, kanskje til og med julestemning.</p><p>Dørene opnar kl 18:00 og musikken startar 19:00.</p><p>Billettsal startar laurdag 21. november kl. 12:00!</p>",
-      "start_at": "2026-12-19T17:00:00+00:00",
-      "end_at": "2026-12-19T18:00:00+00:00",
-      "is_free": true,
-      "location_name": "Vonheim",
-      "city": "Ålesund",
-      "latitude": 62.2361291,
-      "longitude": 5.5850989,
-      "organizer": "Cormorant",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_9e0639081b6412fa512cb3a1ef7955a4.webp?class=w768",
-      "url": "https://tikkio.com/events/67614-cormorant-med-venner",
       "tags": [],
       "age_groups": [],
       "is_recurring": false
@@ -41720,7 +41679,7 @@
       "latitude": 62.577801,
       "longitude": 7.7922426,
       "organizer": "VOKSENKLUBBEN ISFJORDEN",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-1.jpeg?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-2.jpeg?class=w768",
       "url": "https://tikkio.com/events/67507-2dagdans-2026",
       "tags": [],
       "age_groups": [],
@@ -41728,23 +41687,6 @@
     }
   ],
   "parken": [
-    {
-      "source": "parken",
-      "source_id": "parken-48634-anita-valderhaug-m-gjester",
-      "title": "Anita Valderhaug m/gjester",
-      "start_at": "2026-12-19T19:00:00",
-      "end_at": "2026-12-19T20:30:00",
-      "location_name": "Parken kulturhus – Hovedscene",
-      "city": "Ålesund",
-      "organizer": "Julero",
-      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F48634%2Fweb-square.webp?version=8YS8S5CTlJlfw3kAHcP5vw==",
-      "url": "https://www.parkenkulturhus.no/program/48634-anita-valderhaug-m-gjester/",
-      "tags": [
-        "konsert"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
     {
       "source": "parken",
       "source_id": "parken-46386-snowing-on-my-piano",
@@ -45746,173 +45688,6 @@
     }
   ],
   "odeon": [
-    {
-      "source": "odeon",
-      "source_id": "odeon-244a4859-2c82-4d55-a062-929cce3f9011",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-19T16:15:00Z",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-80089551-f982-40eb-9887-853515370433",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-19T16:30:00Z",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-be6751d0-e678-4f6c-8e57-81d982c3d54c",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-19T16:45:00Z",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-a0ccc2d6-0e94-4602-92f2-b5fe92d0ebb3",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-19T17:30:00Z",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-f6f874a7-9c91-4395-bd58-52a7b65fbb32",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-19T17:45:00Z",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-799cd81b-60f6-4c6c-995f-e92b7f92a022",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-19T18:15:00Z",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-92ae73de-ffc1-41bc-8341-947fc9c46402",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-19T19:45:00Z",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-7972311e-8760-4c5e-80bd-bb17fb4ed3bb",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-19T20:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-c44aafd1-b1ee-4114-97c3-be1b79394597",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-19T20:15:00Z",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
     {
       "source": "odeon",
       "source_id": "odeon-bc75729e-fa45-4dc5-84d8-a1c103ef6b2d",
