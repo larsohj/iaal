@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T17:30:55.208937+00:00",
-  "total": 1208,
+  "generated_at": "2026-12-20T21:42:52.064107+00:00",
+  "total": 1198,
   "failed_sources": [],
   "events": [
     {
@@ -17132,32 +17132,6 @@
     },
     {
       "source": "friskus",
-      "source_id": "friskus-6fd71319-da7c-4e90-bd35-be7e7b7aacdb",
-      "title": "Julesangkveld i Langevåg kyrkje. Dørene opnar kl. 18.45",
-      "start_at": "2026-12-20T18:45:00",
-      "end_at": "2026-12-20T20:15:00",
-      "is_free": true,
-      "location_name": "Langevåg kyrkje",
-      "address": "Råsa 41, 6030 Langevåg, Norge",
-      "city": "Sula",
-      "latitude": 62.4395725,
-      "longitude": 6.204922799999999,
-      "organizer": "Sula sokn",
-      "image_url": "https://ucarecdn.com/7d06ecf5-5bc8-4b55-b4b1-0f97d169f0b9/-/crop/1000x272/0,14/-/preview/",
-      "url": "https://alesund.friskus.com/events/6fd71319-da7c-4e90-bd35-be7e7b7aacdb",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
       "source_id": "friskus-9431fe9b-7d5c-4c8f-9ca1-16e63fa3d8e6-d1b3b584-d3a3-4fda-a9c7-f2258025d89a",
       "title": "Sula sportsbibliotek",
       "start_at": "2026-12-21T19:00:00",
@@ -20689,26 +20663,6 @@
     },
     {
       "source": "parken",
-      "source_id": "parken-46386-snowing-on-my-piano",
-      "title": "Snowing on my Piano",
-      "start_at": "2026-12-20T18:00:00",
-      "end_at": "2026-12-20T19:15:00",
-      "location_name": "Parken kulturhus – Hovedscene",
-      "city": "Ålesund",
-      "organizer": "Bugge Wesseltoft",
-      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F46386%2Fweb-square.webp?version=TYQ1lIBgnc6XfVaszMKqew==",
-      "url": "https://www.parkenkulturhus.no/program/46386-snowing-on-my-piano/",
-      "tags": [
-        "julekonsert"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
-    },
-    {
-      "source": "parken",
       "source_id": "parken-45587-john-hammersmark",
       "title": "John Hammersmark",
       "start_at": "2027-01-07T19:00:00",
@@ -22144,20 +22098,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-42689-2026-12-20",
-      "title": "Bugge Wesseltoft: Snowing on my piano",
-      "start_at": "2026-12-20T18:00:00",
-      "end_at": "2026-12-20T19:15:00",
-      "location_name": "Parken kulturhus",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/bugge-wesseltoft-snowing-on-my-piano-923/?occurrence=2026-12-20",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-24474-2026-12-20",
       "title": "Brettspillkveld",
       "start_at": "2026-12-20T19:00:00",
@@ -22169,22 +22109,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43192-2026-12-20",
-      "title": "Egil Olsen: Julekonsert 2026",
-      "start_at": "2026-12-20T20:00:00",
-      "end_at": "2026-12-20T21:30:00",
-      "location_name": "Løvenvold Theater",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/egil-olsen-julekonsert-2026/?occurrence=2026-12-20",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
     },
     {
       "source": "bypatrioten",
@@ -23727,186 +23651,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-0c597d1c-30cb-4bec-abf3-63f9010241ff",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-20T18:45:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-51b3e68f-7194-48a1-a33b-f4ddebb065db",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-20T19:15:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-858d1369-abca-4a1b-84df-7f0b5adcb70f",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-20T20:30:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-2e0cfeb9-e891-43e1-9b8f-bd90c44adb7f",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-20T20:45:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-415584d9-f320-40e7-b3bd-50d8c0dad477",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-20T21:15:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-a143bbfb-acf8-4aed-81d0-a56683647156",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-20T21:45:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-6d85a19d-69dd-4731-ab4b-a40acf9d3dc2",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-20T21:55:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-db2fc032-2c62-4781-912e-85660206a238",
-      "title": "Violent Night 2",
-      "start_at": "2026-12-20T22:30:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0caa225ea96340079565ea36468b0ce1.jpg?w=1440&version=A54FFAEE3628A0E3A15B1C03232D85BF",
-      "url": "https://www.odeonkino.no/film/violent-night-2/",
-      "tags": [
-        "luxe",
-        "action",
-        "skrekkfilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
     },
     {
       "source": "odeon",
@@ -25945,6 +25689,49 @@
         "superheltfilm",
         "action",
         "eventyr",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-8c78179f-6136-4b19-a357-e721b9957a5c",
+      "title": "Dune: Part Three",
+      "description": "Alt har ledet til dette øyeblikket.",
+      "start_at": "2026-12-25T19:45:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
+      "url": "https://www.odeonkino.no/film/dune-part-three/",
+      "tags": [
+        "sci-fi",
+        "drama",
+        "action"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-e8501ebe-c03c-49d0-8d6c-18dd25df2013",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "start_at": "2026-12-25T20:35:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
+      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
+      "tags": [
+        "luxe",
+        "action",
         "sci-fi"
       ],
       "age_groups": [],
