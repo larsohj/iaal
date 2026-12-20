@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T21:23:58.869700+00:00",
-  "total": 1248,
+  "generated_at": "2026-12-20T05:05:29.794869+00:00",
+  "total": 1238,
   "failed_sources": [],
   "events": [
     {
@@ -19352,26 +19352,6 @@
     },
     {
       "source": "tikkio",
-      "source_id": "tikkio-5505ce2b56df8941cb2bca99c7909565",
-      "title": "Darling West Juleturné 26 // Løvenvold Theater",
-      "description": "<p>Darling West har skapt en ny juletradisjon på Løvenvold Theater!</p><p>Julekonserten har blitt omtalt like mye som fantastisk som legendarisk, og Darling West på Løvenvold er rein julemagi.</p><p>Husker du også julekonserten «Kvelden før kvelden» på NRK i 2022, da Darling West med venner strømmet inn i hundrevis av folks hjem og stuer?</p><p>Med seg på scenen hadde de gjester som Dagny, Odd Nordstoga, Sivert Høyem og Jarle Bernhoft, og konserten har blitt sett igjen og igjen av både fans og nye seere hvert år siden. Men ingenting slår den ekte versjonen, og den kan du også få oppleve på Løvenvold Theater.</p><p>Arrangør: Stageway Talent og Løvenvold Theater</p>",
-      "start_at": "2026-12-19T19:00:00",
-      "end_at": "2026-12-19T22:30:00",
-      "is_free": true,
-      "location_name": "Løvenvold Theater",
-      "city": "Ålesund",
-      "latitude": 62.4730488,
-      "longitude": 6.1582367,
-      "organizer": "Løvenvold Theater",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_54014003825a82349f47fde4888981d0.webp?class=w768",
-      "url": "https://tikkio.com/events/60670-darling-west-juleturne-26-lovenvold-theater",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "tikkio",
       "source_id": "tikkio-45897962f2321ea10e8c06be1ea9c76f",
       "title": "Egil Olsen // Julekonsert",
       "description": "<p>Tradisjonen tro tar Egil Olsen ferga fra Ørsta til byen, og spiller årets juleste julekonsert på den mest julete scena i byen!</p><p>Egil Olsen debuterte med julesingelen &#039;wonderful feel&#039; i 2001. Siden da har julen alltid hatt en spesiell plass i hjertet til sunnmøringen. Han har skrevet flere julesanger og tolket kjente juleklassikere på sin helt unike måte.</p><p>Egil Olsen har en unik evne til å skape nærhet og intimitet i sine konserter. Med sårbare tekster, humor og samtaler med publikum underveis, blir enhver konsert en personlig opplevelse. Vi som har sett ham før, får ikke nok, og alle dere andre: er det alltid nye musikalske innslag, overraskende covers og Egils helt unike måte å fortelle historier på.</p><p>Til julekonserten i Ålesund kan publikum forvente seg en lun kveld, en gøy kveld, en vakker kveld med både egne låter og kjente juleklassikere. Det blir ikke jul før Egil Olsen har spilt konsert på Løvenvold Theater, det kan Egil love deg.</p>",
@@ -19748,27 +19728,6 @@
       "organizer": "Pir Cowork",
       "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_28c15b2623efbbdaf25d4db8e886068d.jpg?class=w768",
       "url": "https://tikkio.com/events/49069-pir-cowork-day-pass",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "tikkio",
-      "source_id": "tikkio-3e78cbd8c88b5a8a6d24c029876df761",
-      "title": "FÅ BILL! Homecoming med Lars Hove Aase & Henrik Nesdal // Terminalen",
-      "description": "<p><strong>Homecoming klubb 2026</strong></p><p>Det er alt for lenge siden sist, og nå er vi endelig hjemme til jul! Lørdag 19. desember tar vi opp tråden igjen på Terminalen Byscene, med gamle venner, kjente fjes og en kveld vi har gledet oss til lenge.</p><p>Lars Hove Aase og Henrik Nesdal spiller hele kvelden, så ta med gjengen og møt opp ❤️</p><p>ID: 20 år<br>CC: 150 kr<br>Dører 23:00</p><p>Vi sees på dansegulvet!</p>",
-      "start_at": "2026-12-19T23:00:00",
-      "end_at": "2026-12-20T03:00:00",
-      "is_free": false,
-      "price_text": "NOK 150.00",
-      "location_name": "Terminalen",
-      "city": "Ålesund",
-      "latitude": 62.4702872,
-      "longitude": 6.1533313,
-      "organizer": "Terminalen Byscene",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_830d85bb74b04b090a737bf7884c4a28.webp?class=w768",
-      "url": "https://tikkio.com/events/67755-homecoming-med-lars-hove-aase-henrik-nesdal-terminalen",
       "tags": [],
       "age_groups": [],
       "is_recurring": false,
@@ -22186,110 +22145,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-28717-2026-12-19",
-      "title": "Helgeprogram i Atlanterhavsparken – akvarium og vitensenter",
-      "start_at": "2026-12-19",
-      "location_name": "Atlanterhavsparken Akvarium og Vitensenter",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/helgeprogram-i-atlanterhavsparken-akvarium-og-vitensenter-2/?occurrence=2026-12-19",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43013-2026-12-19",
-      "title": "Valeria Duca «Home» – Kunstutstilling på Forum",
-      "start_at": "2026-12-19",
-      "location_name": "Forum Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/valeria-duca-home-kunstutstilling-pa-forum/?occurrence=2026-12-19",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-32516-2026-12-19",
-      "title": "Krystall Bar – Hotel 1904",
-      "start_at": "2026-12-19T17:00:00",
-      "end_at": "2026-12-19T23:55:00",
-      "location_name": "Hotel 1904",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/krystall-hotel-1904-358/?occurrence=2026-12-19",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-45247-2026-12-19",
-      "title": "LIVE musikkquiz på Damp!",
-      "start_at": "2026-12-19T19:00:00",
-      "end_at": "2026-12-19T23:00:00",
-      "location_name": "Dampsentralen",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/live-musikkquiz-pa-damp-2/?occurrence=2026-12-19",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-44818-2026-12-19",
-      "title": "LIVE MUSIKKQUIZ PÅ DAMP!",
-      "start_at": "2026-12-19T19:30:00",
-      "end_at": "2026-12-19T23:00:00",
-      "location_name": "Dampsentralen",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/live-musikkquiz-pa-damp/?occurrence=2026-12-19",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-42358-2026-12-19",
-      "title": "Darling West: Lights – Juleturné 2026",
-      "start_at": "2026-12-19T20:00:00",
-      "end_at": "2026-12-19T22:30:00",
-      "location_name": "Løvenvold Theater",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/darling-west-lights-juleturne-2026-2/?occurrence=2026-12-19",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-45249-2026-12-19",
-      "title": "KLUBB DAMP – BACK IN TOWN",
-      "start_at": "2026-12-19T22:00:00",
-      "end_at": "2026-12-19T23:55:00",
-      "location_name": "Dampsentralen",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/klubb-damp-back-in-town/?occurrence=2026-12-19",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-43299-2026-12-20",
       "title": "Julefrokost på Skansekaia",
       "start_at": "2026-12-20T07:00:00",
@@ -24023,27 +23878,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-85913b63-4d34-4dee-9fde-042e086a2362",
-      "title": "Violent Night 2",
-      "start_at": "2026-12-19T22:30:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0caa225ea96340079565ea36468b0ce1.jpg?w=1440&version=A54FFAEE3628A0E3A15B1C03232D85BF",
-      "url": "https://www.odeonkino.no/film/violent-night-2/",
-      "tags": [
-        "luxe",
-        "action",
-        "skrekkfilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
     },
     {
       "source": "odeon",
