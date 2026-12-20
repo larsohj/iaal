@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T05:05:29.794869+00:00",
-  "total": 1238,
+  "generated_at": "2026-12-20T12:22:33.857200+00:00",
+  "total": 1224,
   "failed_sources": [],
   "events": [
     {
@@ -26,33 +26,6 @@
       "is_recurring": false,
       "category_ids": [
         "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-856f0722-e12e-426c-a461-f4e15002ad04-9dc2208e-008b-4050-9404-f803b03b39ec",
-      "title": "Prøv klatring",
-      "start_at": "2026-12-20T12:00:00",
-      "end_at": "2026-12-20T14:00:00",
-      "is_free": true,
-      "location_name": "Sparebanken Møre Arena - bruk klatreklubben sin inngang på baksiden av hallen",
-      "address": "Sjømannsvegen 16, 6008 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4696957,
-      "longitude": 6.1913487,
-      "organizer": "Klatreklubben Ålesund",
-      "image_url": "https://ucarecdn.com/323a9799-8c45-4fe8-a5da-2c9f84d2f4d1/-/crop/6870x2630/0,9/-/preview/",
-      "url": "https://alesund.friskus.com/events/856f0722-e12e-426c-a461-f4e15002ad04",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport",
-        "barn"
       ]
     },
     {
@@ -22145,20 +22118,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-43299-2026-12-20",
-      "title": "Julefrokost på Skansekaia",
-      "start_at": "2026-12-20T07:00:00",
-      "end_at": "2026-12-20T09:30:00",
-      "location_name": "Quality Hotel Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/julefrokost-pa-skansekaia/?occurrence=2026-12-20",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-28717-2026-12-20",
       "title": "Helgeprogram i Atlanterhavsparken – akvarium og vitensenter",
       "start_at": "2026-12-20",
@@ -22217,20 +22176,6 @@
       "category_ids": [
         "kultur"
       ],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-44972-2026-12-20",
-      "title": "Songfest for advent- vi syng jula inn",
-      "start_at": "2026-12-20T11:00:00",
-      "location_name": "Borgund kirke",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/songfest-for-advent-vi-syng-jula-inn/?occurrence=2026-12-20",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [],
       "end_at": null
     },
     {
@@ -23878,245 +23823,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-462fba0d-c4f0-4309-81c7-8897106151d3",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-20T10:00:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "luxe",
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-ac13c7a2-e5a8-4ec7-8fbf-1abac1bc5e0f",
-      "title": "Ebenezer",
-      "start_at": "2026-12-20T10:00:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
-      "url": "https://www.odeonkino.no/film/ebenezer/",
-      "tags": [
-        "luxe",
-        "sort komedie",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-5a431b4a-fa9d-4f96-afbf-c5b5a669b1ad",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-20T10:30:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-c25ed74b-6f6c-4e10-a01f-dda9c73366a7",
-      "title": "Jul med Astrid Lindgren",
-      "description": "Opplev en magisk jul med Astrid Lindgrens klassiske figurer som Emil, Kajsa Kavat og Per Pusling i et hjertevarmt juleeventyr for hele familien.",
-      "start_at": "2026-12-20T10:30:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/80695c1ac5994dff99e41d5b6f02033f.jpg?w=1440&version=06A590A8CDD99CC65F945890E6F7E82B",
-      "url": "https://www.odeonkino.no/film/jul-med-astrid-lindgren/",
-      "tags": [
-        "luxe",
-        "animasjon",
-        "barnefilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-3a38ae77-6a97-49e0-8e1f-e229d5407299",
-      "title": "Hexe: det magiske riket",
-      "start_at": "2026-12-20T10:40:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/b86f0e379cb14d4c8bf5b1ee8ded36b4.jpg?w=1440&version=3F6DE4BC51E1ABF2044B1889C6BEF005",
-      "url": "https://www.odeonkino.no/film/hexe-det-magiske-riket/",
-      "tags": [
-        "animasjon",
-        "familiefilm",
-        "eventyr",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-69fcbcb9-907d-4b38-95ee-3b64964ae09e",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-20T11:00:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-29853b73-72c3-4420-a5d5-d360ad035312",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-20T12:00:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-318d9c9f-4704-4595-b38c-51a9b1414e50",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "start_at": "2026-12-20T12:10:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
-      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
-      "tags": [
-        "luxe",
-        "action",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-f8636b81-7fa2-4c96-aff6-939712291b7c",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-20T12:45:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-c06c7b1d-0144-42c3-83b8-6a2474ef50cd",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-20T13:00:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-0ffd092e-ef18-4e82-8afe-9c5eb5c06b47",
-      "title": "Asterix: Kongeriket Nubia",
-      "start_at": "2026-12-20T13:15:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/3267edecd53742249eca95a481460fc2.jpg?w=1440&version=3A6A5D694A295888C41E70801A0EBC23",
-      "url": "https://www.odeonkino.no/film/asterix-kongeriket-nubia/",
-      "tags": [
-        "familiefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
     },
     {
       "source": "odeon",
