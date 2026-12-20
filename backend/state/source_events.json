@@ -24429,31 +24429,6 @@
     },
     {
       "source": "friskus",
-      "source_id": "friskus-ba05fdd8-d688-42cd-ae43-474ae54d7378",
-      "title": "Gudsteneste på Vonhytta kl. 12.00",
-      "start_at": "2026-12-20T11:00:00+0000",
-      "end_at": "2026-12-20T12:30:00+0000",
-      "is_free": true,
-      "location_name": "Vonhytta på Sulafjellet",
-      "address": "6030 Langevåg, Norge",
-      "city": "Sula",
-      "latitude": 62.42319569999999,
-      "longitude": 6.1577394,
-      "organizer": "Sula sokn",
-      "image_url": "https://ucarecdn.com/66ac685f-5e81-4bf8-8283-72b6d97fb0c9/-/crop/1000x272/0,14/-/preview/",
-      "url": "https://alesund.friskus.com/events/ba05fdd8-d688-42cd-ae43-474ae54d7378",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false
-    },
-    {
-      "source": "friskus",
       "source_id": "friskus-6fd71319-da7c-4e90-bd35-be7e7b7aacdb",
       "title": "Julesangkveld i Langevåg kyrkje. Dørene opnar kl. 18.45",
       "start_at": "2026-12-20T17:45:00+0000",
@@ -37390,6 +37365,25 @@
     },
     {
       "source": "tikkio",
+      "source_id": "tikkio-fc216891a72fe1ce8b4ece96b035e086",
+      "title": "Oppgjørets time... Og ti minutter – Et standupshow av og med André Jerman",
+      "description": "<p>André Jerman tar turen tilbake til Løvenvold Theater 3. april!</p><p>Selv om verden er truet av både krig, klimakrise og kunstig intelligens, har aldri drømmen om evig liv vært tydeligere. Vi trener, spiser sunt, teller skritt. Noen legger seg under kniven. Andre går Marcialonga. Enkelte tørrbader, bytter blod og overvåker søvnen med fire forskjellige apper. Alt for å utsette det uunngåelige. Men hva er verst, å bli gammel, eller finne ut at verden trenger at du blir det fortere?</p><p>Det blir et standupshow om alder, familie, dødelighet, klima, fremtidsfrykt – og den stadig mer forlokkende kunsten å bare gi faen mens alt går til hælvete.</p><p>Vi skal alle dø, men først skal vi le litt.</p>",
+      "start_at": "2027-04-03T16:00:00+00:00",
+      "end_at": "2027-04-03T21:00:00+00:00",
+      "is_free": true,
+      "location_name": "Løvenvold Theater",
+      "city": "Ålesund",
+      "latitude": 62.4730488,
+      "longitude": 6.1582367,
+      "organizer": "Løvenvold Theater",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_784c3d3b4de820ef65e36e01698c6cde.webp?class=w768",
+      "url": "https://tikkio.com/events/68229-oppgjorets-time-og-ti-minutter-et-standupshow-av-og-med-andre-jerman",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false
+    },
+    {
+      "source": "tikkio",
       "source_id": "tikkio-92ec6af1157531cc32c7bc6b7cc0a000",
       "title": "Hans Magne Skard – «Skruball»",
       "description": "<p>Julekampanje!</p><p>Kjøp 4 billetter til prisen av 3!</p><p><strong>Bruk rabattkoden: SKRUBALL-JUL</strong></p><p>Tilbudet varer frem til 24.12.2026</p><p></p><p>Hans Magne Skard er tilbake og klar med et helt nytt standupshow!</p><p>Og vi ønsker han velkommen for første gang på Løvenvold den 9. april!</p><p>Etter suksessen med «Rett i Pennalet» tar han nå steget videre med sitt andre soloshow, «Skruball».</p><p>Du har kanskje sett ham på «Ikke lov å le på hytta» eller hørt ham i podcasten «Skuddsikker fest» – men det er på scenen han virkelig er i sitt ess. Her får du servert hans originale humor og absurde betraktninger på sitt aller beste. I «Skruball» inviterer Hans Magne deg inn i sitt eget univers – en guidet tur der du aldri helt vet hvor ballen lander.</p><p>Len deg tilbake og gjør deg klar for en humoropplevelse utenom det vanlige!</p>",
@@ -40714,7 +40708,7 @@
       "url": "https://www.parkenkulturhus.no/program/51633-bettan-med-symfonisk-tonefolge/",
       "tags": [
         "musikk",
-        "få billetter igjen"
+        "utsolgt"
       ],
       "age_groups": [],
       "is_recurring": false
@@ -43579,185 +43573,6 @@
     }
   ],
   "odeon": [
-    {
-      "source": "odeon",
-      "source_id": "odeon-f8636b81-7fa2-4c96-aff6-939712291b7c",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-20T11:45:00Z",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-c06c7b1d-0144-42c3-83b8-6a2474ef50cd",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-20T12:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-0ffd092e-ef18-4e82-8afe-9c5eb5c06b47",
-      "title": "Asterix: Kongeriket Nubia",
-      "start_at": "2026-12-20T12:15:00Z",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/3267edecd53742249eca95a481460fc2.jpg?w=1440&version=3A6A5D694A295888C41E70801A0EBC23",
-      "url": "https://www.odeonkino.no/film/asterix-kongeriket-nubia/",
-      "tags": [
-        "familiefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-611d8437-542d-4a77-a7b9-e937672d4942",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-20T13:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-f880837c-ce65-4355-bb51-dbcf91c977d5",
-      "title": "ViQueens",
-      "start_at": "2026-12-20T14:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
-      "url": "https://www.odeonkino.no/film/viqueens/",
-      "tags": [
-        "familiefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-5a36cc20-33ac-4fdb-8379-87ba2c25079c",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-20T14:15:00Z",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-17cc9b69-b545-4650-99b7-05b0db3b4cfb",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-20T14:30:00Z",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-ef2397eb-71ba-4945-ad52-dc374705229a",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-20T14:30:00Z",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-79c2416b-a78c-41b0-8035-812ba0af2321",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-20T15:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-10b0a54d-8651-4ed8-b6e2-23664896f173",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-20T16:15:00Z",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
     {
       "source": "odeon",
       "source_id": "odeon-0a17ee80-0629-4a9e-8185-aa8fc788ee7b",
