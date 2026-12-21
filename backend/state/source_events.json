@@ -2,28 +2,6 @@
   "friskus": [
     {
       "source": "friskus",
-      "source_id": "friskus-stikk-ut-vinter-2026-12-01-ålesund",
-      "title": "Stikk UT! Vinter",
-      "start_at": "2026-12-01",
-      "end_at": "2027-04-15",
-      "is_free": true,
-      "location_name": "Ålesund kommune",
-      "city": "Ålesund",
-      "organizer": "Ålesund frivilligsentral",
-      "image_url": "https://ucarecdn.com/9e585dac-9bc3-4cc6-850a-5f568c6f1985/-/crop/1910x522/0,65/-/preview/",
-      "url": "https://alesund.friskus.com/events/ab9dde43-e525-4767-9345-c2e6be70270e",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false
-    },
-    {
-      "source": "friskus",
       "source_id": "friskus-338e3950-7597-4d2a-bb68-da497689f9da-52a06f4b-e055-4edb-a203-d15f61520809",
       "title": "Ressursgruppa til Frivilligsentralane i Ålesund kommune",
       "start_at": "2026-11-02T07:00:00+0000",
@@ -11612,6 +11590,28 @@
       "tags": [],
       "age_groups": [
         "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-stikk-ut-vinter-2026-12-01-ålesund",
+      "title": "Stikk UT! Vinter",
+      "start_at": "2026-12-01",
+      "end_at": "2027-04-15",
+      "is_free": true,
+      "location_name": "Ålesund kommune",
+      "city": "Ålesund",
+      "organizer": "Ålesund frivilligsentral",
+      "image_url": "https://ucarecdn.com/9e585dac-9bc3-4cc6-850a-5f568c6f1985/-/crop/1910x522/0,65/-/preview/",
+      "url": "https://alesund.friskus.com/events/ab9dde43-e525-4767-9345-c2e6be70270e",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
         "senior",
         "pensioner"
       ],
@@ -37092,25 +37092,6 @@
     },
     {
       "source": "tikkio",
-      "source_id": "tikkio-45897962f2321ea10e8c06be1ea9c76f",
-      "title": "Egil Olsen // Julekonsert",
-      "description": "<p>Tradisjonen tro tar Egil Olsen ferga fra Ørsta til byen, og spiller årets juleste julekonsert på den mest julete scena i byen!</p><p>Egil Olsen debuterte med julesingelen &#039;wonderful feel&#039; i 2001. Siden da har julen alltid hatt en spesiell plass i hjertet til sunnmøringen. Han har skrevet flere julesanger og tolket kjente juleklassikere på sin helt unike måte.</p><p>Egil Olsen har en unik evne til å skape nærhet og intimitet i sine konserter. Med sårbare tekster, humor og samtaler med publikum underveis, blir enhver konsert en personlig opplevelse. Vi som har sett ham før, får ikke nok, og alle dere andre: er det alltid nye musikalske innslag, overraskende covers og Egils helt unike måte å fortelle historier på.</p><p>Til julekonserten i Ålesund kan publikum forvente seg en lun kveld, en gøy kveld, en vakker kveld med både egne låter og kjente juleklassikere. Det blir ikke jul før Egil Olsen har spilt konsert på Løvenvold Theater, det kan Egil love deg.</p>",
-      "start_at": "2026-12-20T18:00:00+00:00",
-      "end_at": "2026-12-20T22:00:00+00:00",
-      "is_free": true,
-      "location_name": "Løvenvold Theater",
-      "city": "Ålesund",
-      "latitude": 62.4730488,
-      "longitude": 6.1582367,
-      "organizer": "Løvenvold Theater",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_cecd6c25a52778c871bfa8781fe91a56.webp?class=w768",
-      "url": "https://tikkio.com/events/67162-egil-olsen-julekonsert",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "tikkio",
       "source_id": "tikkio-e5a0b1990b5412994b3aa5189f61da4d",
       "title": "Høyt & Lavt - BAdesKen og Rune Nilson",
       "description": "<p>HØYT OG LAVT – EN STATUSRAPPORT FRA NORGES RIKESTE LAND</p><p><strong>Duoen kommer endelig tilbake til Ålesund!</strong></p><p>Ken André Ottesen, bedre kjent som BAdesKen, og Rune Nilson skal reise høyt og lavt i det langstrakte landet vårt denne høsten og vinteren.</p><p>Ingen følger norske lokalaviser tettere enn BAdesken, og ingen har et så godt innblikk i den norske folkesjela som Rune Nilson. Når disse to møtes, slår det gnister i hele Norge.</p><p>Rune Nilson og Ken André Ottesen (BAdesKen) har slått seg sammen for å fortelle deg hvordan det <u>egentlig</u> står til i Norges rikeste land. Den ene har begeistret radiolyttere og tv-seere med uforglemmelige karakterer og dialekter. Den andre har reist land og strand rundt og høstet latterkuler på scener både høyt og lavt i vårt langstrakte land. Samtidig som han har regjert på sosiale medier med lun humor fra lokalavisene. Felles for dem begge er at de elsker Norge. På godt. Og litt på vondt.</p><p><strong>Ken André Ottesen/BAdesKen</strong> er totningen og avismannen som fikk utløp for sin interesse for lokalnyheter på Instagram. Han har en av Norges største følgerskarer i sosiale medier og de får daglig små gulldrypp fra alt som rører seg, i hele det fantastiske landet vårt. I over to år har han turnért med showet «Ja, vi elsker dette landet».</p><p><strong>Rune Nilson</strong> er mannen bak en stemme du helt sikkert har hørt før. Han har ledet noen av Norges største radiosuksesser de siste årene, blant annet Lønsj, Kolafei og Landsmøte på P1. I tillegg har han ledet både Sommeråpent og Ikke gjør dette hjemme på NRK1. Gjennom kontakt med lytterne har han lært over snittet mye om den norske folkesjela – i tillegg til at han er helt rå på norske dialekter.</p><p>– Vi har ikke helt funnet ut hvem som er hånden og hvem som er hansken ennå, men vi vet i alle fall at vi passer såpass perfekt at vi ikke kommer til å fryse i vinter, sier Ken André.</p><p>Det er forresten Espen Alknes som har regissert humorsuksesser som Urbane Totninger og Dora Thorhallsdottir som har fått oppdraget med å holde herrene Nilson og Ottesen i tømmene.</p><p>Vi gleder oss til å se resultatet!</p>",
@@ -38086,26 +38067,6 @@
       "organizer": "Bobfloat Music",
       "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_a77dac13595e803ddb16c7e32d5aa56d.webp?class=w768",
       "url": "https://tikkio.com/events/67560-robert-post",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "tikkio",
-      "source_id": "tikkio-be099d5d275d5fa60d0af129022cb346",
-      "title": "9 Kretive småretter & 5 øl",
-      "description": "<p>«34 PERSONAR SØKAST TIL SMAKSEKSPERIMENT 29.DESEMBER !»</p><p>Siste sjanse til å synde før norsk ukeblad kjem med oppskrifter på salat &amp; vatn i januar.</p><p>Nesjemat og Kaab Bryggeri inviterer til ei gastronomisk romjulsutskeiing!</p><p>9 kreative smårettar</p><p>5 handverksøl som er nøye tilpassa maten</p><p>Skrøner, smakar og god stemning</p><p>Alkoholfritt alternativ for dei som vil hugse absolutt alt!</p><p>Her blir det verken ribbe, pinnekjøt eller oppvarma julemiddagar.</p><p>Berre god mat, godt øl og to arrangørar som meiner at romjula fortener noko langt meir spennande!</p><p>Alle rettigheter &amp; åpen bar</p>",
-      "start_at": "2026-12-29T17:00:00+00:00",
-      "end_at": "2026-12-30T01:00:00+00:00",
-      "is_free": false,
-      "price_text": "NOK 1499.00",
-      "location_name": "KaaB Bryggeri",
-      "city": "Ålesund",
-      "latitude": 62.4407847,
-      "longitude": 6.1915121,
-      "organizer": "Kaab Bryggeri",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_37c27076bd26aeb329fda5d6d1bf7bcd.webp?class=w768",
-      "url": "https://tikkio.com/events/67743-romjulsbaluba",
       "tags": [],
       "age_groups": [],
       "is_recurring": false
@@ -43531,61 +43492,6 @@
     }
   ],
   "odeon": [
-    {
-      "source": "odeon",
-      "source_id": "odeon-a143bbfb-acf8-4aed-81d0-a56683647156",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-20T20:45:00Z",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-6d85a19d-69dd-4731-ab4b-a40acf9d3dc2",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-20T20:55:00Z",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-db2fc032-2c62-4781-912e-85660206a238",
-      "title": "Violent Night 2",
-      "start_at": "2026-12-20T21:30:00Z",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0caa225ea96340079565ea36468b0ce1.jpg?w=1440&version=A54FFAEE3628A0E3A15B1C03232D85BF",
-      "url": "https://www.odeonkino.no/film/violent-night-2/",
-      "tags": [
-        "luxe",
-        "action",
-        "skrekkfilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
     {
       "source": "odeon",
       "source_id": "odeon-67cd03ed-de55-47b4-996e-86008dff3af9",
