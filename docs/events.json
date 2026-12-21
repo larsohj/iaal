@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T05:47:18.491465+00:00",
-  "total": 1193,
+  "generated_at": "2026-12-21T15:25:49.890567+00:00",
+  "total": 1164,
   "failed_sources": [],
   "events": [
     {
@@ -930,29 +930,6 @@
     },
     {
       "source": "friskus",
-      "source_id": "friskus-f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
-      "title": "Dugnad hele året",
-      "start_at": "2026-11-09",
-      "end_at": "2027-12-31",
-      "is_free": false,
-      "location_name": "Aksla stadion",
-      "address": "Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.47601899999999,
-      "longitude": 6.184220100000001,
-      "organizer": "Aksla Vel",
-      "image_url": "https://ucarecdn.com/1119cf43-d7c5-44cd-a96c-83cbe9b347b6/-/crop/1525x416/0,104/-/preview/",
-      "url": "https://alesund.friskus.com/events/f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
-      "tags": [],
-      "age_groups": [
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
       "source_id": "friskus-fb482108-e841-4933-856c-6ea9de65b87c",
       "title": "Vi ser etter Frivillige som kan bidra på dagsenter for hjemmeboende personer med demens",
       "start_at": "2026-06-15",
@@ -1000,486 +977,6 @@
     },
     {
       "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-b9b44dc5-b4f9-44ad-b1de-9d73598550cb",
-      "title": "Bingo",
-      "start_at": "2026-12-21T11:30:00",
-      "end_at": "2026-12-21T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-38d72e1f-5075-4993-926e-9b11506544ee",
-      "title": "Bingo",
-      "start_at": "2027-01-04T11:30:00",
-      "end_at": "2027-01-04T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-2d0843de-b66a-489e-9194-7a67cf0ace1e",
-      "title": "Bingo",
-      "start_at": "2027-01-11T11:30:00",
-      "end_at": "2027-01-11T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-329ff2cf-d50f-47e0-a479-fd2367dad55f",
-      "title": "Bingo",
-      "start_at": "2027-01-18T11:30:00",
-      "end_at": "2027-01-18T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-8478e932-c84e-4661-81f0-4b972461fe93",
-      "title": "Bingo",
-      "start_at": "2027-01-25T11:30:00",
-      "end_at": "2027-01-25T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-f995fc5b-701a-4b7d-b57d-a650ff5619c3",
-      "title": "Bingo",
-      "start_at": "2027-02-01T11:30:00",
-      "end_at": "2027-02-01T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-9c856c09-88db-4c9d-80c6-04f8f60e4e49",
-      "title": "Bingo",
-      "start_at": "2027-02-08T11:30:00",
-      "end_at": "2027-02-08T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-2b47f495-125a-48f2-aa73-218cd2e5e9b8",
-      "title": "Bingo",
-      "start_at": "2027-02-15T11:30:00",
-      "end_at": "2027-02-15T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-5c19f8c5-2abb-44e9-8b89-e4479dae520c",
-      "title": "Bingo",
-      "start_at": "2027-02-22T11:30:00",
-      "end_at": "2027-02-22T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-ed0d830e-94f6-4767-be24-5f62c7c9d932",
-      "title": "Bingo",
-      "start_at": "2027-03-01T11:30:00",
-      "end_at": "2027-03-01T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-74480223-c9cf-402b-a750-c9f25a18f8ab",
-      "title": "Bingo",
-      "start_at": "2027-03-08T11:30:00",
-      "end_at": "2027-03-08T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-6868bbf0-7a84-4cd9-b366-d315bbe59d3c",
-      "title": "Bingo",
-      "start_at": "2027-03-15T11:30:00",
-      "end_at": "2027-03-15T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-2d09d67e-f02d-4b17-a231-273ab0f784d4",
-      "title": "Bingo",
-      "start_at": "2027-04-05T11:30:00",
-      "end_at": "2027-04-05T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-5058952b-0d19-4990-8df4-6c6772c0910c",
-      "title": "Bingo",
-      "start_at": "2027-04-12T11:30:00",
-      "end_at": "2027-04-12T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-4412c47b-b3aa-479a-a4f5-cc46919470eb",
-      "title": "Bingo",
-      "start_at": "2027-04-19T11:30:00",
-      "end_at": "2027-04-19T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-154bc532-c365-4768-992d-84c99dd61a85",
-      "title": "Bingo",
-      "start_at": "2027-04-26T11:30:00",
-      "end_at": "2027-04-26T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-ed31bea2-54ac-4b87-9451-65b9a2712179",
-      "title": "Bingo",
-      "start_at": "2027-05-03T11:30:00",
-      "end_at": "2027-05-03T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-e9fb70b4-0853-4b5a-9a8f-b8bbad138dab",
-      "title": "Bingo",
-      "start_at": "2027-05-10T11:30:00",
-      "end_at": "2027-05-10T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-5ea76634-8591-474e-af85-f6dc30e6b73b",
-      "title": "Bingo",
-      "start_at": "2027-05-24T11:30:00",
-      "end_at": "2027-05-24T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-5cb06cc0-b16b-4b1f-a976-67e1b9ef46e8",
-      "title": "Bingo",
-      "start_at": "2027-05-31T11:30:00",
-      "end_at": "2027-05-31T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-493b0175-b0fc-4c22-a649-ff9f195baf53",
-      "title": "Bingo",
-      "start_at": "2027-06-07T11:30:00",
-      "end_at": "2027-06-07T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-0ccff974-f282-4c1c-a636-e213bf585c7f",
-      "title": "Bingo",
-      "start_at": "2027-06-14T11:30:00",
-      "end_at": "2027-06-14T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-b2395abd-f5a4-4251-8e32-94794e56005c",
-      "title": "Bingo",
-      "start_at": "2027-06-21T11:30:00",
-      "end_at": "2027-06-21T12:30:00",
-      "is_free": false,
-      "location_name": "Klipra seniorsenter",
-      "address": "Fjellgata 42, 6003 Ålesund",
-      "city": "Ålesund",
-      "organizer": "Klipra seniorsenter",
-      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
-      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-86b03b20-4afd-4df6-80ee-d172aedb9705-d68c7092-15d6-468c-8b93-15c92c9064c8",
-      "title": "Sangkafeer",
-      "start_at": "2026-12-21T11:30:00",
-      "end_at": "2026-12-21T12:30:00",
-      "is_free": false,
-      "location_name": "Kafe Rematun",
-      "address": "Olav Sundes veg 2, Ålesund",
-      "city": "Ålesund",
-      "organizer": "Spjelkavik seniorsenter",
-      "image_url": "https://ucarecdn.com/4f0edd34-b073-4730-a8c3-dbcef6e13cb2/-/crop/1190x324/0,150/-/preview/",
-      "url": "https://alesund.friskus.com/events/86b03b20-4afd-4df6-80ee-d172aedb9705",
-      "tags": [],
-      "age_groups": [
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
       "source_id": "friskus-c7cf743b-fbb7-4c9b-a3a9-d357325d00f2",
       "title": "Minigolf med Skattkammeret",
       "start_at": "2026-12-21T14:00:00",
@@ -1502,631 +999,6 @@
       "is_recurring": false,
       "category_ids": [
         "sport",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-e968b2e9-df39-4959-86b5-e2870ad89925",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2026-12-21T14:30:00",
-      "end_at": "2026-12-21T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-f1b426ba-78b4-4363-82b9-dfed6e61ceac",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2026-12-28T14:30:00",
-      "end_at": "2026-12-28T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-4e842298-5ac3-4950-a327-fd34f257b9b5",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-01-04T14:30:00",
-      "end_at": "2027-01-04T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-f5453644-a8ef-45f8-b49e-7c4536a96892",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-01-11T14:30:00",
-      "end_at": "2027-01-11T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-0c7cbe46-27d1-4d76-beda-2105c2d8f2d9",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-01-18T14:30:00",
-      "end_at": "2027-01-18T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-cbc36f4f-a0c2-4462-8835-aa1edf037fbf",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-01-25T14:30:00",
-      "end_at": "2027-01-25T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-84e72d05-92d9-468a-9886-bf9c7e3e2217",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-02-01T14:30:00",
-      "end_at": "2027-02-01T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-91a317a2-309c-4929-89e1-9536327b890e",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-02-08T14:30:00",
-      "end_at": "2027-02-08T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-f27670ad-46cd-4961-8ac1-3c499795526b",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-02-15T14:30:00",
-      "end_at": "2027-02-15T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-f1e340bf-7064-4f64-9c5e-8766b40226b2",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-02-22T14:30:00",
-      "end_at": "2027-02-22T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-7d560d13-2d29-420e-aa21-afdb21db2cb0",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-03-01T14:30:00",
-      "end_at": "2027-03-01T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-8a13b640-53ee-4fc9-a79f-5726591a4573",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-03-08T14:30:00",
-      "end_at": "2027-03-08T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-f801f02a-6a04-4a89-8bf2-c8fce2b00bdf",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-03-15T14:30:00",
-      "end_at": "2027-03-15T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-54cb700c-9979-4cc7-9acd-4160bb0fa2cf",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-03-22T14:30:00",
-      "end_at": "2027-03-22T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-27cc0b7f-83aa-4e23-8105-0a473872c716",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-03-29T14:30:00",
-      "end_at": "2027-03-29T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-2b2187f4-3bef-44dd-b471-a2d67243c86f",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-04-05T14:30:00",
-      "end_at": "2027-04-05T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-d1116a8b-7854-4d7c-9649-2468399e5e87",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-04-12T14:30:00",
-      "end_at": "2027-04-12T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-50f611e4-ea88-4816-b382-8c9283272736",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-04-19T14:30:00",
-      "end_at": "2027-04-19T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-393a21f1-3378-4383-921b-5d3af0c1f142",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-04-26T14:30:00",
-      "end_at": "2027-04-26T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-fc8ecefe-e9be-4585-a3f5-787653226de4",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-05-03T14:30:00",
-      "end_at": "2027-05-03T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-bec11725-85c0-4dfa-b4e5-4dc14dbcb30f",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-05-10T14:30:00",
-      "end_at": "2027-05-10T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-ec2826f1-48ca-4ae5-b714-34001c694635",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-05-17T14:30:00",
-      "end_at": "2027-05-17T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-656321dc-a6c2-4c05-8e71-90ee6fd7f453",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-05-24T14:30:00",
-      "end_at": "2027-05-24T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-3392ee22-d8d5-4eeb-9009-299a9144ddb4",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-05-31T14:30:00",
-      "end_at": "2027-05-31T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-dd99ae3b-8414-49d5-90da-e9be598c0c6b",
-      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
-      "start_at": "2027-06-07T14:30:00",
-      "end_at": "2027-06-07T16:00:00",
-      "is_free": true,
-      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
-      "address": "Øyravegen, Sjøholt, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4813266,
-      "longitude": 6.8139368,
-      "organizer": "Sjøholt bibliotek",
-      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
-      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "kultur",
         "barn"
       ]
     },
@@ -4632,678 +3504,6 @@
     },
     {
       "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b04715ef-3895-4305-a67e-16b056171654",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2026-12-22T18:30:00",
-      "end_at": "2026-12-22T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-97834f6e-22ce-40f8-97f0-3cb60b8ca0d1",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2026-12-29T18:30:00",
-      "end_at": "2026-12-29T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-219fad23-bf7a-4ed9-9461-a6df8e1fb469",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-01-05T18:30:00",
-      "end_at": "2027-01-05T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-de41eda7-568d-4e35-a994-341af6ac7f67",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-01-12T18:30:00",
-      "end_at": "2027-01-12T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-96799a2d-dea6-4237-93f9-fd069c56e66c",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-01-19T18:30:00",
-      "end_at": "2027-01-19T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-328700e6-fc4e-4fdf-a1c0-0f7c8bf668cc",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-01-26T18:30:00",
-      "end_at": "2027-01-26T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b9736dbd-0dd9-4aba-b1b5-58e2ee71a693",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-02-02T18:30:00",
-      "end_at": "2027-02-02T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-7a6b7b00-6559-44f7-a138-b6d579a39653",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-02-09T18:30:00",
-      "end_at": "2027-02-09T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-f2d9b05f-91dd-48f3-ad19-17799ce66a79",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-02-16T18:30:00",
-      "end_at": "2027-02-16T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-4005e87d-a88e-42c0-b0b0-57ae7b954f46",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-02-23T18:30:00",
-      "end_at": "2027-02-23T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b51dcd82-2a44-4cdf-ab55-ee03ab7af60e",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-03-02T18:30:00",
-      "end_at": "2027-03-02T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-6a0cfb81-b138-472c-a3a7-c28bbaf6eddb",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-03-09T18:30:00",
-      "end_at": "2027-03-09T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-1de93d1c-aa5a-42c6-b94a-4b7009bbfe3d",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-03-16T18:30:00",
-      "end_at": "2027-03-16T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-73abff9a-b7a1-4326-b3ec-a19163e85d82",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-03-23T18:30:00",
-      "end_at": "2027-03-23T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-2959ac92-e907-4ddb-9bad-b965dca12513",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-03-30T18:30:00",
-      "end_at": "2027-03-30T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-869ae4fb-1ae0-47e2-b529-d9a76cf3f13f",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-04-06T18:30:00",
-      "end_at": "2027-04-06T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-70d1fb4a-ac3d-4710-9de4-e644cb6de268",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-04-13T18:30:00",
-      "end_at": "2027-04-13T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-627aa4f6-2006-4d99-8e95-f197de5f2f1b",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-04-20T18:30:00",
-      "end_at": "2027-04-20T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b806240a-5365-492c-bf97-5a3c1c9ce080",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-04-27T18:30:00",
-      "end_at": "2027-04-27T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-238c3d00-9e53-424d-a685-7230f8784f88",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-05-04T18:30:00",
-      "end_at": "2027-05-04T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b773757c-b883-4f5a-94ca-eed56c1efa76",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-05-11T18:30:00",
-      "end_at": "2027-05-11T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-23bd1185-5186-406f-80c0-366ab487fe99",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-05-18T18:30:00",
-      "end_at": "2027-05-18T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-1084dd58-07f4-4af1-a8a9-1e500848cf3d",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-05-25T18:30:00",
-      "end_at": "2027-05-25T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-9bd5f9c4-6ec3-4cf5-945b-c7b985b09e2e",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-06-01T18:30:00",
-      "end_at": "2027-06-01T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b145bc4a-8ec7-496d-a78e-05587e12bea2",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-06-08T18:30:00",
-      "end_at": "2027-06-08T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-493683c9-85e1-40ba-98e9-bcef6578ffd4",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-06-15T18:30:00",
-      "end_at": "2027-06-15T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-81048849-c0aa-4071-a3cc-62b3e98f2fb1",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-06-22T18:30:00",
-      "end_at": "2027-06-22T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-3fa58870-16b4-43a3-9d89-7d5392b83a67",
-      "title": "Skodje blandakor - korøving",
-      "start_at": "2027-06-29T18:30:00",
-      "end_at": "2027-06-29T21:00:00",
-      "is_free": false,
-      "location_name": "Skodje",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
-      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
       "source_id": "friskus-29b74b7b-f8db-49ae-80de-eec080db28be",
       "title": "Jul på gården -  Aktivitetsdag med dyrestell, dyrekos og juleaktiviteter",
       "start_at": "2026-12-23T10:00:00",
@@ -5874,6 +4074,29 @@
       "tags": [],
       "age_groups": [
         "senior"
+      ],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
+      "title": "Dugnad hele året",
+      "start_at": "2026-11-09",
+      "end_at": "2027-12-31",
+      "is_free": false,
+      "location_name": "Aksla stadion",
+      "address": "Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.47601899999999,
+      "longitude": 6.184220100000001,
+      "organizer": "Aksla Vel",
+      "image_url": "https://ucarecdn.com/1119cf43-d7c5-44cd-a96c-83cbe9b347b6/-/crop/1525x416/0,104/-/preview/",
+      "url": "https://alesund.friskus.com/events/f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
+      "tags": [],
+      "age_groups": [
+        "senior",
+        "pensioner"
       ],
       "is_recurring": false,
       "category_ids": []
@@ -7280,6 +5503,606 @@
     },
     {
       "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-f1b426ba-78b4-4363-82b9-dfed6e61ceac",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2026-12-28T14:30:00",
+      "end_at": "2026-12-28T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-4e842298-5ac3-4950-a327-fd34f257b9b5",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-01-04T14:30:00",
+      "end_at": "2027-01-04T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-f5453644-a8ef-45f8-b49e-7c4536a96892",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-01-11T14:30:00",
+      "end_at": "2027-01-11T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-0c7cbe46-27d1-4d76-beda-2105c2d8f2d9",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-01-18T14:30:00",
+      "end_at": "2027-01-18T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-cbc36f4f-a0c2-4462-8835-aa1edf037fbf",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-01-25T14:30:00",
+      "end_at": "2027-01-25T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-84e72d05-92d9-468a-9886-bf9c7e3e2217",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-02-01T14:30:00",
+      "end_at": "2027-02-01T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-91a317a2-309c-4929-89e1-9536327b890e",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-02-08T14:30:00",
+      "end_at": "2027-02-08T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-f27670ad-46cd-4961-8ac1-3c499795526b",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-02-15T14:30:00",
+      "end_at": "2027-02-15T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-f1e340bf-7064-4f64-9c5e-8766b40226b2",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-02-22T14:30:00",
+      "end_at": "2027-02-22T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-7d560d13-2d29-420e-aa21-afdb21db2cb0",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-03-01T14:30:00",
+      "end_at": "2027-03-01T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-8a13b640-53ee-4fc9-a79f-5726591a4573",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-03-08T14:30:00",
+      "end_at": "2027-03-08T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-f801f02a-6a04-4a89-8bf2-c8fce2b00bdf",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-03-15T14:30:00",
+      "end_at": "2027-03-15T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-54cb700c-9979-4cc7-9acd-4160bb0fa2cf",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-03-22T14:30:00",
+      "end_at": "2027-03-22T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-27cc0b7f-83aa-4e23-8105-0a473872c716",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-03-29T14:30:00",
+      "end_at": "2027-03-29T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-2b2187f4-3bef-44dd-b471-a2d67243c86f",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-04-05T14:30:00",
+      "end_at": "2027-04-05T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-d1116a8b-7854-4d7c-9649-2468399e5e87",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-04-12T14:30:00",
+      "end_at": "2027-04-12T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-50f611e4-ea88-4816-b382-8c9283272736",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-04-19T14:30:00",
+      "end_at": "2027-04-19T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-393a21f1-3378-4383-921b-5d3af0c1f142",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-04-26T14:30:00",
+      "end_at": "2027-04-26T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-fc8ecefe-e9be-4585-a3f5-787653226de4",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-05-03T14:30:00",
+      "end_at": "2027-05-03T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-bec11725-85c0-4dfa-b4e5-4dc14dbcb30f",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-05-10T14:30:00",
+      "end_at": "2027-05-10T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-ec2826f1-48ca-4ae5-b714-34001c694635",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-05-17T14:30:00",
+      "end_at": "2027-05-17T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-656321dc-a6c2-4c05-8e71-90ee6fd7f453",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-05-24T14:30:00",
+      "end_at": "2027-05-24T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-3392ee22-d8d5-4eeb-9009-299a9144ddb4",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-05-31T14:30:00",
+      "end_at": "2027-05-31T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f8e38778-441a-4fa5-9937-b1c1449d9a48-dd99ae3b-8414-49d5-90da-e9be598c0c6b",
+      "title": "Hobbyverkstad for barn ved Sjøholt bibliotek - Haust 2026",
+      "start_at": "2027-06-07T14:30:00",
+      "end_at": "2027-06-07T16:00:00",
+      "is_free": true,
+      "location_name": "På biblioteket i 1. etasje, Sjøholt tenestehus",
+      "address": "Øyravegen, Sjøholt, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4813266,
+      "longitude": 6.8139368,
+      "organizer": "Sjøholt bibliotek",
+      "image_url": "https://ucarecdn.com/95be2824-e4f5-4091-a1c8-a3863319adcc/-/crop/1448x395/0,953/-/preview/",
+      "url": "https://alesund.friskus.com/events/f8e38778-441a-4fa5-9937-b1c1449d9a48",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "kultur",
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
       "source_id": "friskus-b2b3b364-5588-4cfb-a7bf-7bdd7d248c0e",
       "title": "JULEJAZZ 26",
       "start_at": "2026-12-29T19:00:00",
@@ -7328,6 +6151,446 @@
         "pensioner"
       ],
       "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-38d72e1f-5075-4993-926e-9b11506544ee",
+      "title": "Bingo",
+      "start_at": "2027-01-04T11:30:00",
+      "end_at": "2027-01-04T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-2d0843de-b66a-489e-9194-7a67cf0ace1e",
+      "title": "Bingo",
+      "start_at": "2027-01-11T11:30:00",
+      "end_at": "2027-01-11T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-329ff2cf-d50f-47e0-a479-fd2367dad55f",
+      "title": "Bingo",
+      "start_at": "2027-01-18T11:30:00",
+      "end_at": "2027-01-18T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-8478e932-c84e-4661-81f0-4b972461fe93",
+      "title": "Bingo",
+      "start_at": "2027-01-25T11:30:00",
+      "end_at": "2027-01-25T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-f995fc5b-701a-4b7d-b57d-a650ff5619c3",
+      "title": "Bingo",
+      "start_at": "2027-02-01T11:30:00",
+      "end_at": "2027-02-01T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-9c856c09-88db-4c9d-80c6-04f8f60e4e49",
+      "title": "Bingo",
+      "start_at": "2027-02-08T11:30:00",
+      "end_at": "2027-02-08T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-2b47f495-125a-48f2-aa73-218cd2e5e9b8",
+      "title": "Bingo",
+      "start_at": "2027-02-15T11:30:00",
+      "end_at": "2027-02-15T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-5c19f8c5-2abb-44e9-8b89-e4479dae520c",
+      "title": "Bingo",
+      "start_at": "2027-02-22T11:30:00",
+      "end_at": "2027-02-22T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-ed0d830e-94f6-4767-be24-5f62c7c9d932",
+      "title": "Bingo",
+      "start_at": "2027-03-01T11:30:00",
+      "end_at": "2027-03-01T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-74480223-c9cf-402b-a750-c9f25a18f8ab",
+      "title": "Bingo",
+      "start_at": "2027-03-08T11:30:00",
+      "end_at": "2027-03-08T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-6868bbf0-7a84-4cd9-b366-d315bbe59d3c",
+      "title": "Bingo",
+      "start_at": "2027-03-15T11:30:00",
+      "end_at": "2027-03-15T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-2d09d67e-f02d-4b17-a231-273ab0f784d4",
+      "title": "Bingo",
+      "start_at": "2027-04-05T11:30:00",
+      "end_at": "2027-04-05T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-5058952b-0d19-4990-8df4-6c6772c0910c",
+      "title": "Bingo",
+      "start_at": "2027-04-12T11:30:00",
+      "end_at": "2027-04-12T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-4412c47b-b3aa-479a-a4f5-cc46919470eb",
+      "title": "Bingo",
+      "start_at": "2027-04-19T11:30:00",
+      "end_at": "2027-04-19T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-154bc532-c365-4768-992d-84c99dd61a85",
+      "title": "Bingo",
+      "start_at": "2027-04-26T11:30:00",
+      "end_at": "2027-04-26T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-ed31bea2-54ac-4b87-9451-65b9a2712179",
+      "title": "Bingo",
+      "start_at": "2027-05-03T11:30:00",
+      "end_at": "2027-05-03T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-e9fb70b4-0853-4b5a-9a8f-b8bbad138dab",
+      "title": "Bingo",
+      "start_at": "2027-05-10T11:30:00",
+      "end_at": "2027-05-10T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-5ea76634-8591-474e-af85-f6dc30e6b73b",
+      "title": "Bingo",
+      "start_at": "2027-05-24T11:30:00",
+      "end_at": "2027-05-24T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-5cb06cc0-b16b-4b1f-a976-67e1b9ef46e8",
+      "title": "Bingo",
+      "start_at": "2027-05-31T11:30:00",
+      "end_at": "2027-05-31T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-493b0175-b0fc-4c22-a649-ff9f195baf53",
+      "title": "Bingo",
+      "start_at": "2027-06-07T11:30:00",
+      "end_at": "2027-06-07T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-0ccff974-f282-4c1c-a636-e213bf585c7f",
+      "title": "Bingo",
+      "start_at": "2027-06-14T11:30:00",
+      "end_at": "2027-06-14T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-070ae3b9-804a-4a1f-aabb-7d89d55f2557-b2395abd-f5a4-4251-8e32-94794e56005c",
+      "title": "Bingo",
+      "start_at": "2027-06-21T11:30:00",
+      "end_at": "2027-06-21T12:30:00",
+      "is_free": false,
+      "location_name": "Klipra seniorsenter",
+      "address": "Fjellgata 42, 6003 Ålesund",
+      "city": "Ålesund",
+      "organizer": "Klipra seniorsenter",
+      "image_url": "https://ucarecdn.com/4fdf71ce-1f1c-4746-ad9c-e2637d35193c/-/crop/650x177/0,76/-/preview/",
+      "url": "https://alesund.friskus.com/events/070ae3b9-804a-4a1f-aabb-7d89d55f2557",
+      "tags": [],
+      "age_groups": [
+        "pensioner"
+      ],
+      "is_recurring": true,
       "category_ids": []
     },
     {
@@ -8026,6 +7289,630 @@
       "category_ids": [
         "sport"
       ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-219fad23-bf7a-4ed9-9461-a6df8e1fb469",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-01-05T18:30:00",
+      "end_at": "2027-01-05T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-de41eda7-568d-4e35-a994-341af6ac7f67",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-01-12T18:30:00",
+      "end_at": "2027-01-12T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-96799a2d-dea6-4237-93f9-fd069c56e66c",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-01-19T18:30:00",
+      "end_at": "2027-01-19T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-328700e6-fc4e-4fdf-a1c0-0f7c8bf668cc",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-01-26T18:30:00",
+      "end_at": "2027-01-26T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b9736dbd-0dd9-4aba-b1b5-58e2ee71a693",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-02-02T18:30:00",
+      "end_at": "2027-02-02T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-7a6b7b00-6559-44f7-a138-b6d579a39653",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-02-09T18:30:00",
+      "end_at": "2027-02-09T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-f2d9b05f-91dd-48f3-ad19-17799ce66a79",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-02-16T18:30:00",
+      "end_at": "2027-02-16T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-4005e87d-a88e-42c0-b0b0-57ae7b954f46",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-02-23T18:30:00",
+      "end_at": "2027-02-23T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b51dcd82-2a44-4cdf-ab55-ee03ab7af60e",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-03-02T18:30:00",
+      "end_at": "2027-03-02T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-6a0cfb81-b138-472c-a3a7-c28bbaf6eddb",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-03-09T18:30:00",
+      "end_at": "2027-03-09T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-1de93d1c-aa5a-42c6-b94a-4b7009bbfe3d",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-03-16T18:30:00",
+      "end_at": "2027-03-16T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-73abff9a-b7a1-4326-b3ec-a19163e85d82",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-03-23T18:30:00",
+      "end_at": "2027-03-23T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-2959ac92-e907-4ddb-9bad-b965dca12513",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-03-30T18:30:00",
+      "end_at": "2027-03-30T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-869ae4fb-1ae0-47e2-b529-d9a76cf3f13f",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-04-06T18:30:00",
+      "end_at": "2027-04-06T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-70d1fb4a-ac3d-4710-9de4-e644cb6de268",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-04-13T18:30:00",
+      "end_at": "2027-04-13T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-627aa4f6-2006-4d99-8e95-f197de5f2f1b",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-04-20T18:30:00",
+      "end_at": "2027-04-20T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b806240a-5365-492c-bf97-5a3c1c9ce080",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-04-27T18:30:00",
+      "end_at": "2027-04-27T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-238c3d00-9e53-424d-a685-7230f8784f88",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-05-04T18:30:00",
+      "end_at": "2027-05-04T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b773757c-b883-4f5a-94ca-eed56c1efa76",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-05-11T18:30:00",
+      "end_at": "2027-05-11T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-23bd1185-5186-406f-80c0-366ab487fe99",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-05-18T18:30:00",
+      "end_at": "2027-05-18T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-1084dd58-07f4-4af1-a8a9-1e500848cf3d",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-05-25T18:30:00",
+      "end_at": "2027-05-25T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-9bd5f9c4-6ec3-4cf5-945b-c7b985b09e2e",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-06-01T18:30:00",
+      "end_at": "2027-06-01T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-b145bc4a-8ec7-496d-a78e-05587e12bea2",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-06-08T18:30:00",
+      "end_at": "2027-06-08T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-493683c9-85e1-40ba-98e9-bcef6578ffd4",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-06-15T18:30:00",
+      "end_at": "2027-06-15T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-81048849-c0aa-4071-a3cc-62b3e98f2fb1",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-06-22T18:30:00",
+      "end_at": "2027-06-22T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-ad886f78-4387-4d8d-8e68-9a25b3fad309-3fa58870-16b4-43a3-9d89-7d5392b83a67",
+      "title": "Skodje blandakor - korøving",
+      "start_at": "2027-06-29T18:30:00",
+      "end_at": "2027-06-29T21:00:00",
+      "is_free": false,
+      "location_name": "Skodje",
+      "address": "Stadionvegen 25, 6260 Skodje, Norge",
+      "city": "Ålesund",
+      "latitude": 62.5043392,
+      "longitude": 6.6770214,
+      "organizer": "Skodje Blandakor",
+      "image_url": "https://ucarecdn.com/fe4864dc-8a51-4e1e-869d-ca65d76633e7/-/crop/960x262/0,229/-/preview/",
+      "url": "https://alesund.friskus.com/events/ad886f78-4387-4d8d-8e68-9a25b3fad309",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
     },
     {
       "source": "friskus",
@@ -17782,32 +17669,6 @@
     },
     {
       "source": "friskus",
-      "source_id": "friskus-4099e8e2-02df-4c0a-880e-02130c8fd1c7-8816a983-389b-40ee-bd1a-822a2f545be0",
-      "title": "Biblioteket er ope :)",
-      "start_at": "2026-12-21T10:30:00",
-      "end_at": "2026-12-21T15:30:00",
-      "is_free": true,
-      "location_name": "I underetasjen i rådhuset. Det er heis frå servicetorget",
-      "address": "Valderhaug 4, 6050 Valderhaugstranda, Norge",
-      "city": "Giske",
-      "latitude": 62.500817,
-      "longitude": 6.1344866,
-      "organizer": "Giske folkebibliotek",
-      "image_url": "https://ucarecdn.com/291cb93f-fd25-460e-a4da-21b6d9547361/-/crop/1200x328/0,170/-/preview/",
-      "url": "https://alesund.friskus.com/events/4099e8e2-02df-4c0a-880e-02130c8fd1c7",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
       "source_id": "friskus-4099e8e2-02df-4c0a-880e-02130c8fd1c7-70b6bb5c-2d0d-4d78-ab7b-33326a12e63a",
       "title": "Biblioteket er ope :)",
       "start_at": "2026-12-22T10:30:00",
@@ -20631,7 +20492,7 @@
       "url": "https://www.parkenkulturhus.no/program/45587-john-hammersmark/",
       "tags": [
         "foredrag",
-        "få billetter igjen"
+        "utsolgt"
       ],
       "age_groups": [],
       "is_recurring": false,
@@ -21593,6 +21454,25 @@
     },
     {
       "source": "parken",
+      "source_id": "parken-52720-petter-wettre",
+      "title": "Petter Wettre",
+      "start_at": "2027-05-02T19:00:00",
+      "end_at": "2027-05-02T20:30:00",
+      "location_name": "Parken kulturhus – Foajeen",
+      "city": "Ålesund",
+      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F52720%2Fweb-square.webp?version=WHuA23hNK/huY1y5M4SZtQ==",
+      "url": "https://www.parkenkulturhus.no/program/52720-petter-wettre/",
+      "tags": [
+        "musikk"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "konsert"
+      ]
+    },
+    {
+      "source": "parken",
       "source_id": "parken-51385-erika-fatland",
       "title": "Erika Fatland",
       "start_at": "2027-05-04T19:00:00",
@@ -21683,13 +21563,32 @@
       "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F45656%2Fweb-square.webp?version=0OEAN8YwQvJA2Iq3Ejkrtg==",
       "url": "https://www.parkenkulturhus.no/program/45656-pulse-of-floyd/",
       "tags": [
-        "konsert",
+        "musikk",
         "få billetter igjen"
       ],
       "age_groups": [],
       "is_recurring": false,
       "category_ids": [
         "konsert"
+      ]
+    },
+    {
+      "source": "parken",
+      "source_id": "parken-53005-asne-seierstad-ufred",
+      "title": "Åsne Seierstad: Ufred",
+      "start_at": "2027-06-13T19:00:00",
+      "end_at": "2027-06-13T21:00:00",
+      "location_name": "Parken kulturhus – Hovedscene",
+      "city": "Ålesund",
+      "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F53005%2Fweb-square.webp?version=CbXPCeu3kIDCyb4xNHyD5A==",
+      "url": "https://www.parkenkulturhus.no/program/53005-asne-seierstad-ufred/",
+      "tags": [
+        "foredrag"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kultur"
       ]
     },
     {
@@ -21723,8 +21622,7 @@
       "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F51632%2Fweb-square.webp?version=eBTSr1bod2iq7K0PkbwABg==",
       "url": "https://www.parkenkulturhus.no/program/51632-unge-solister/",
       "tags": [
-        "musikk",
-        "få billetter igjen"
+        "musikk"
       ],
       "age_groups": [],
       "is_recurring": false,
@@ -21783,8 +21681,7 @@
       "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F51633%2Fweb-square.webp?version=h4oRf4WvtagPopsp9T8D7g==",
       "url": "https://www.parkenkulturhus.no/program/51633-bettan-med-symfonisk-tonefolge/",
       "tags": [
-        "musikk",
-        "utsolgt"
+        "musikk"
       ],
       "age_groups": [],
       "is_recurring": false,
@@ -21952,43 +21849,6 @@
     },
     {
       "source": "bibliotek",
-      "source_id": "bibliotek-33860",
-      "title": "Minigolf med Skattkammeret",
-      "start_at": "2026-12-21T14:00:00",
-      "is_free": true,
-      "location_name": "Ålesund bibliotek",
-      "city": "Ålesund",
-      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/i30529b65-cf5a-4448-9ad0-73d70fffc03c/w300/k0b8ebb05feb8/minigolf-pa-biblioteket.png",
-      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33860&lang=1&MId1=18377",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "sport",
-        "kultur"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "bibliotek",
-      "source_id": "bibliotek-33713",
-      "title": "Hobbyverkstad ved Sjøholt bibliotek",
-      "start_at": "2026-12-21T14:30:00",
-      "is_free": true,
-      "location_name": "Sjøholt bibliotek",
-      "city": "Ålesund",
-      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/i82c6a62c-cad8-4a7c-a34f-6ddc805ef989/w300/k22dec3fd25ed/hobbyverkstad-sjoholt.png",
-      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33713&lang=1&MId1=18377",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "bibliotek",
       "source_id": "bibliotek-33922",
       "title": "Leksehjelp for vaksne",
       "start_at": "2027-01-11T14:30:00",
@@ -22024,78 +21884,22 @@
       "end_at": null
     },
     {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43299-2026-12-21",
-      "title": "Julefrokost på Skansekaia",
-      "start_at": "2026-12-21T07:00:00",
-      "end_at": "2026-12-21T09:30:00",
-      "location_name": "Quality Hotel Ålesund",
+      "source": "bibliotek",
+      "source_id": "bibliotek-33959",
+      "title": "Samlesing i Sjøholt bibliotek",
+      "start_at": "2027-01-14T12:00:00",
+      "is_free": true,
+      "location_name": "Sjøholt bibliotek",
       "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/julefrokost-pa-skansekaia/?occurrence=2026-12-21",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-23231-2026-12-21",
-      "title": "Seniorsvømming",
-      "start_at": "2026-12-21T08:00:00",
-      "end_at": "2026-12-21T11:00:00",
-      "location_name": "Bybadet",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/seniorsvomming/?occurrence=2026-12-21",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-42281-2026-12-21",
-      "title": "Cowork Sunnmøre 2026",
-      "start_at": "2026-12-21T08:00:00",
-      "location_name": "PIR",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/cowork-sunnmore-2026/?occurrence=2026-12-21",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-32362-2026-12-21",
-      "title": "Sommerfuglen Aktivitet",
-      "start_at": "2026-12-21T10:00:00",
-      "end_at": "2026-12-21T15:00:00",
-      "location_name": "Sommerfuglen Aktivitet",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/sommerfuglen-aktivitet/?occurrence=2026-12-21",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-35112-2026-12-21",
-      "title": "Aalesunds Museum er åpent hver dag, hele året!",
-      "start_at": "2026-12-21T10:00:00",
-      "end_at": "2026-12-21T16:00:00",
-      "location_name": "Aalesunds Museum",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/aalesunds-museum-er-apent-hver-dag-hele-aret/?occurrence=2026-12-21",
+      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/i010473d5-4b91-45fa-9a70-6a619252398b/w300/k439f1577d970/samlesing-sjoholt-var-27-fb-banner-1.png",
+      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33959&lang=1&MId1=18377",
       "tags": [],
       "age_groups": [],
       "is_recurring": false,
       "category_ids": [
         "kultur"
-      ]
+      ],
+      "end_at": null
     },
     {
       "source": "bypatrioten",
@@ -22131,20 +21935,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-44692-2026-12-21",
-      "title": "Dykkernissen til Atlanterhavsparken",
-      "start_at": "2026-12-21T13:00:00",
-      "end_at": "2026-12-21T13:30:00",
-      "location_name": "Atlanterhavsparken Akvarium og Vitensenter",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/dykkernissen-til-atlanterhavsparken/?occurrence=2026-12-21",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-44214-2026-12-21",
       "title": "Minigolf i biblioteket",
       "start_at": "2026-12-21T14:00:00",
@@ -22157,22 +21947,6 @@
       "is_recurring": false,
       "category_ids": [
         "sport"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-44816-2026-12-21",
-      "title": "Hobbyverkstad på Sjøholt bibliotek",
-      "start_at": "2026-12-21T14:30:00",
-      "end_at": "2026-12-21T16:00:00",
-      "location_name": "Sjøholt bibliotek",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/hobbyverkstad-pa-sjoholt-bibliotek/?occurrence=2026-12-21",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
       ]
     },
     {
@@ -23564,380 +23338,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-67cd03ed-de55-47b4-996e-86008dff3af9",
-      "title": "Asterix: Kongeriket Nubia",
-      "start_at": "2026-12-21T10:00:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/3267edecd53742249eca95a481460fc2.jpg?w=1440&version=3A6A5D694A295888C41E70801A0EBC23",
-      "url": "https://www.odeonkino.no/film/asterix-kongeriket-nubia/",
-      "tags": [
-        "luxe",
-        "familiefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-878708db-a18a-4c92-bc68-aa048d78bbf4",
-      "title": "Hexe: det magiske riket",
-      "start_at": "2026-12-21T10:00:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/b86f0e379cb14d4c8bf5b1ee8ded36b4.jpg?w=1440&version=3F6DE4BC51E1ABF2044B1889C6BEF005",
-      "url": "https://www.odeonkino.no/film/hexe-det-magiske-riket/",
-      "tags": [
-        "animasjon",
-        "familiefilm",
-        "eventyr",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-b8bf3d0e-7abe-483d-9f16-e08c5fef164b",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-21T10:00:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "luxe",
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-86033382-367c-4aa6-818c-f22fb9eb7dfc",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-21T10:15:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-f3dd40d8-751c-480f-a0f2-e6222dbe1d63",
-      "title": "Katten med hatten",
-      "description": "Møt Katten med hatten – som du aldri har sett ham før! I den vidunderlig fantasifulle ånden til Dr. Seuss kommer Katten med hatten til det store lerretet i sin første animerte helaftens spillefilm – et helt nytt, episk eventyr med en skarp vri, der rampestreker, magi og kaos råder",
-      "start_at": "2026-12-21T10:30:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e93bac4161b64a40a3b5853700e96999.jpg?w=1440&version=4FE0ED62045BEFD6BDB726270B7F9555",
-      "url": "https://www.odeonkino.no/film/katten-med-hatten/",
-      "tags": [
-        "luxe",
-        "familiefilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-9d29f5ab-1299-4dc6-ae50-4f29d75b9ad9",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-21T11:00:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-e36abd12-0795-47d2-aa1a-c8734c12762d",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-21T12:00:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-3d080240-062c-4c01-b474-1efb57ac1aa6",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-21T12:15:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-7ed6b9f7-bdb0-4d14-90d2-cb1d51c308e1",
-      "title": "Asterix: Kongeriket Nubia",
-      "start_at": "2026-12-21T12:30:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/3267edecd53742249eca95a481460fc2.jpg?w=1440&version=3A6A5D694A295888C41E70801A0EBC23",
-      "url": "https://www.odeonkino.no/film/asterix-kongeriket-nubia/",
-      "tags": [
-        "familiefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-a0948438-defd-4f57-8dc2-34e6e0e422af",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-21T13:00:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-df3c0a0d-84fc-4b01-9719-b078d535c47b",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-21T13:00:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-e3b477a8-e7e1-4ae1-948a-214c2d926609",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-21T14:00:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-b5c110c8-f410-4ef0-8106-f679f501ba8b",
-      "title": "Hexe: det magiske riket",
-      "start_at": "2026-12-21T14:40:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/b86f0e379cb14d4c8bf5b1ee8ded36b4.jpg?w=1440&version=3F6DE4BC51E1ABF2044B1889C6BEF005",
-      "url": "https://www.odeonkino.no/film/hexe-det-magiske-riket/",
-      "tags": [
-        "animasjon",
-        "familiefilm",
-        "eventyr",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-d803e640-a831-4088-9b60-73cacd32b0e3",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-21T15:00:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-e65b6fd2-0e49-46a2-b856-4a9b28aea861",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-21T15:15:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-83289af8-fdb1-49c3-98a1-556020da54b7",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-21T15:30:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-7feec4e3-8bf4-42f4-8847-02eabb1062a2",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-21T16:15:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "luxe",
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
     },
     {
       "source": "odeon",
