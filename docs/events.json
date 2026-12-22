@@ -1,56 +1,8 @@
 {
-  "generated_at": "2026-12-22T14:06:09.013808+00:00",
-  "total": 1265,
+  "generated_at": "2026-12-22T23:12:04.496804+00:00",
+  "total": 1244,
   "failed_sources": [],
   "events": [
-    {
-      "source": "friskus",
-      "source_id": "friskus-fb482108-e841-4933-856c-6ea9de65b87c",
-      "title": "Vi ser etter Frivillige som kan bidra på dagsenter for hjemmeboende personer med demens",
-      "start_at": "2026-06-15",
-      "end_at": "2027-06-18",
-      "is_free": true,
-      "location_name": "Borgundheimen dagsenter",
-      "address": "Borgundgavlen 52, 6015 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46525689999999,
-      "longitude": 6.2317746,
-      "organizer": "Dagplass for personer med demens",
-      "image_url": "https://ucarecdn.com/005dfadf-c7b6-4bb6-ac57-41e06d82142c/friskusdefaultcover1.png",
-      "url": "https://alesund.friskus.com/events/fb482108-e841-4933-856c-6ea9de65b87c",
-      "tags": [],
-      "age_groups": [
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-43fbfab6-6c15-4ee0-877b-f0fb5511f5d3",
-      "title": "Fellesverket søker frivillige: Vil du være der for ungdommene?",
-      "start_at": "2025-07-21",
-      "end_at": "2026-12-31",
-      "is_free": true,
-      "location_name": "Storgata 25, 6002 Ålesund, Norway",
-      "address": "Storgata 25, 6002 Ålesund, Norway",
-      "city": "Ålesund",
-      "latitude": 62.47438279999999,
-      "longitude": 6.1576276,
-      "organizer": "Fellesverket Dragen",
-      "image_url": "https://ucarecdn.com/86e08a04-1898-4c9e-adc7-b4789057f13b/-/crop/1536x419/0,246/-/preview/",
-      "url": "https://alesund.friskus.com/events/43fbfab6-6c15-4ee0-877b-f0fb5511f5d3",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
     {
       "source": "friskus",
       "source_id": "friskus-29b74b7b-f8db-49ae-80de-eec080db28be",
@@ -74,6 +26,29 @@
       "category_ids": [
         "barn"
       ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-fb482108-e841-4933-856c-6ea9de65b87c",
+      "title": "Vi ser etter Frivillige som kan bidra på dagsenter for hjemmeboende personer med demens",
+      "start_at": "2026-06-15",
+      "end_at": "2027-06-18",
+      "is_free": true,
+      "location_name": "Borgundheimen dagsenter",
+      "address": "Borgundgavlen 52, 6015 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46525689999999,
+      "longitude": 6.2317746,
+      "organizer": "Dagplass for personer med demens",
+      "image_url": "https://ucarecdn.com/005dfadf-c7b6-4bb6-ac57-41e06d82142c/friskusdefaultcover1.png",
+      "url": "https://alesund.friskus.com/events/fb482108-e841-4933-856c-6ea9de65b87c",
+      "tags": [],
+      "age_groups": [
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false,
+      "category_ids": []
     },
     {
       "source": "bibliotek",
@@ -691,6 +666,31 @@
       "url": "https://alesund.friskus.com/events/e55174be-0faa-4560-8feb-3aa46b7e2121",
       "tags": [],
       "age_groups": [
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-43fbfab6-6c15-4ee0-877b-f0fb5511f5d3",
+      "title": "Fellesverket søker frivillige: Vil du være der for ungdommene?",
+      "start_at": "2025-07-21",
+      "end_at": "2026-12-31",
+      "is_free": true,
+      "location_name": "Storgata 25, 6002 Ålesund, Norway",
+      "address": "Storgata 25, 6002 Ålesund, Norway",
+      "city": "Ålesund",
+      "latitude": 62.47438279999999,
+      "longitude": 6.1576276,
+      "organizer": "Fellesverket Dragen",
+      "image_url": "https://ucarecdn.com/86e08a04-1898-4c9e-adc7-b4789057f13b/-/crop/1536x419/0,246/-/preview/",
+      "url": "https://alesund.friskus.com/events/43fbfab6-6c15-4ee0-877b-f0fb5511f5d3",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "family",
         "senior",
         "pensioner"
       ],
@@ -18917,19 +18917,19 @@
     },
     {
       "source": "friskus",
-      "source_id": "friskus-4099e8e2-02df-4c0a-880e-02130c8fd1c7-70b6bb5c-2d0d-4d78-ab7b-33326a12e63a",
-      "title": "Biblioteket er ope :)",
-      "start_at": "2026-12-22T10:30:00",
-      "end_at": "2026-12-22T15:30:00",
-      "is_free": true,
-      "location_name": "I underetasjen i rådhuset. Det er heis frå servicetorget",
-      "address": "Valderhaug 4, 6050 Valderhaugstranda, Norge",
+      "source_id": "friskus-cb765ce4-6205-4627-95c9-32f0215b1e2c-13857f27-fdc9-45c1-9f2f-c74558344b53",
+      "title": "Formiddagstreff",
+      "start_at": "2026-12-24T11:00:00",
+      "end_at": "2026-12-24T14:00:00",
+      "is_free": false,
+      "location_name": "Vigra",
+      "address": "Postvegen 615, 6040 Vigra",
       "city": "Giske",
-      "latitude": 62.500817,
-      "longitude": 6.1344866,
-      "organizer": "Giske folkebibliotek",
-      "image_url": "https://ucarecdn.com/291cb93f-fd25-460e-a4da-21b6d9547361/-/crop/1200x328/0,170/-/preview/",
-      "url": "https://alesund.friskus.com/events/4099e8e2-02df-4c0a-880e-02130c8fd1c7",
+      "latitude": 62.5819217,
+      "longitude": 6.1254902,
+      "organizer": "Vigra Aktivitets og Frivillighetssentral VAF",
+      "image_url": "https://ucarecdn.com/1a2a6ea2-a5a0-4192-a3a5-7df8680151dc/-/scale_crop/1100x300/smart/-/resize/x300/-/setfill/6E37CB/-/crop/1100x300/center/",
+      "url": "https://alesund.friskus.com/events/cb765ce4-6205-4627-95c9-32f0215b1e2c",
       "tags": [],
       "age_groups": [
         "children",
@@ -18940,6 +18940,82 @@
       ],
       "is_recurring": true,
       "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-cb765ce4-6205-4627-95c9-32f0215b1e2c-7fca7664-2751-4c0c-9162-9fbffa6ba1a6",
+      "title": "Formiddagstreff",
+      "start_at": "2026-12-29T11:00:00",
+      "end_at": "2026-12-29T14:00:00",
+      "is_free": false,
+      "location_name": "Vigra",
+      "address": "Postvegen 615, 6040 Vigra",
+      "city": "Giske",
+      "latitude": 62.5819217,
+      "longitude": 6.1254902,
+      "organizer": "Vigra Aktivitets og Frivillighetssentral VAF",
+      "image_url": "https://ucarecdn.com/1a2a6ea2-a5a0-4192-a3a5-7df8680151dc/-/scale_crop/1100x300/smart/-/resize/x300/-/setfill/6E37CB/-/crop/1100x300/center/",
+      "url": "https://alesund.friskus.com/events/cb765ce4-6205-4627-95c9-32f0215b1e2c",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-cb765ce4-6205-4627-95c9-32f0215b1e2c-dbf193b9-56d7-4990-aae9-9adebfae7854",
+      "title": "Formiddagstreff",
+      "start_at": "2026-12-31T11:00:00",
+      "end_at": "2026-12-31T14:00:00",
+      "is_free": false,
+      "location_name": "Vigra",
+      "address": "Postvegen 615, 6040 Vigra",
+      "city": "Giske",
+      "latitude": 62.5819217,
+      "longitude": 6.1254902,
+      "organizer": "Vigra Aktivitets og Frivillighetssentral VAF",
+      "image_url": "https://ucarecdn.com/1a2a6ea2-a5a0-4192-a3a5-7df8680151dc/-/scale_crop/1100x300/smart/-/resize/x300/-/setfill/6E37CB/-/crop/1100x300/center/",
+      "url": "https://alesund.friskus.com/events/cb765ce4-6205-4627-95c9-32f0215b1e2c",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f0c03db0-3b74-4b07-8244-a3ccaff5a5bf",
+      "title": "Aktivitetsdag i Giskehallen 29. desember",
+      "start_at": "2026-12-29T11:00:00",
+      "end_at": "2026-12-29T14:00:00",
+      "is_free": true,
+      "location_name": "Valderhaug 10, 6050 Valderøya, Norge",
+      "address": "Valderhaug 10, 6050 Valderøya, Norge",
+      "city": "Giske",
+      "latitude": 62.50092919999999,
+      "longitude": 6.1328827,
+      "organizer": "IL Valder",
+      "image_url": "https://ucarecdn.com/ce7c2539-f56a-46d1-b183-be7f34406110/-/crop/1182x322/0,114/-/preview/",
+      "url": "https://alesund.friskus.com/events/f0c03db0-3b74-4b07-8244-a3ccaff5a5bf",
+      "tags": [],
+      "age_groups": [
+        "children"
+      ],
+      "is_recurring": false,
+      "category_ids": [
+        "barn"
+      ]
     },
     {
       "source": "friskus",
@@ -19200,108 +19276,6 @@
       ],
       "is_recurring": true,
       "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-cb765ce4-6205-4627-95c9-32f0215b1e2c-13857f27-fdc9-45c1-9f2f-c74558344b53",
-      "title": "Formiddagstreff",
-      "start_at": "2026-12-24T11:00:00",
-      "end_at": "2026-12-24T14:00:00",
-      "is_free": false,
-      "location_name": "Vigra",
-      "address": "Postvegen 615, 6040 Vigra",
-      "city": "Giske",
-      "latitude": 62.5819217,
-      "longitude": 6.1254902,
-      "organizer": "Vigra Aktivitets og Frivillighetssentral VAF",
-      "image_url": "https://ucarecdn.com/1a2a6ea2-a5a0-4192-a3a5-7df8680151dc/-/scale_crop/1100x300/smart/-/resize/x300/-/setfill/6E37CB/-/crop/1100x300/center/",
-      "url": "https://alesund.friskus.com/events/cb765ce4-6205-4627-95c9-32f0215b1e2c",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-cb765ce4-6205-4627-95c9-32f0215b1e2c-7fca7664-2751-4c0c-9162-9fbffa6ba1a6",
-      "title": "Formiddagstreff",
-      "start_at": "2026-12-29T11:00:00",
-      "end_at": "2026-12-29T14:00:00",
-      "is_free": false,
-      "location_name": "Vigra",
-      "address": "Postvegen 615, 6040 Vigra",
-      "city": "Giske",
-      "latitude": 62.5819217,
-      "longitude": 6.1254902,
-      "organizer": "Vigra Aktivitets og Frivillighetssentral VAF",
-      "image_url": "https://ucarecdn.com/1a2a6ea2-a5a0-4192-a3a5-7df8680151dc/-/scale_crop/1100x300/smart/-/resize/x300/-/setfill/6E37CB/-/crop/1100x300/center/",
-      "url": "https://alesund.friskus.com/events/cb765ce4-6205-4627-95c9-32f0215b1e2c",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-cb765ce4-6205-4627-95c9-32f0215b1e2c-dbf193b9-56d7-4990-aae9-9adebfae7854",
-      "title": "Formiddagstreff",
-      "start_at": "2026-12-31T11:00:00",
-      "end_at": "2026-12-31T14:00:00",
-      "is_free": false,
-      "location_name": "Vigra",
-      "address": "Postvegen 615, 6040 Vigra",
-      "city": "Giske",
-      "latitude": 62.5819217,
-      "longitude": 6.1254902,
-      "organizer": "Vigra Aktivitets og Frivillighetssentral VAF",
-      "image_url": "https://ucarecdn.com/1a2a6ea2-a5a0-4192-a3a5-7df8680151dc/-/scale_crop/1100x300/smart/-/resize/x300/-/setfill/6E37CB/-/crop/1100x300/center/",
-      "url": "https://alesund.friskus.com/events/cb765ce4-6205-4627-95c9-32f0215b1e2c",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f0c03db0-3b74-4b07-8244-a3ccaff5a5bf",
-      "title": "Aktivitetsdag i Giskehallen 29. desember",
-      "start_at": "2026-12-29T11:00:00",
-      "end_at": "2026-12-29T14:00:00",
-      "is_free": true,
-      "location_name": "Valderhaug 10, 6050 Valderøya, Norge",
-      "address": "Valderhaug 10, 6050 Valderøya, Norge",
-      "city": "Giske",
-      "latitude": 62.50092919999999,
-      "longitude": 6.1328827,
-      "organizer": "IL Valder",
-      "image_url": "https://ucarecdn.com/ce7c2539-f56a-46d1-b183-be7f34406110/-/crop/1182x322/0,114/-/preview/",
-      "url": "https://alesund.friskus.com/events/f0c03db0-3b74-4b07-8244-a3ccaff5a5bf",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "barn"
-      ]
     },
     {
       "source": "friskus",
@@ -20694,27 +20668,6 @@
     },
     {
       "source": "tikkio",
-      "source_id": "tikkio-75e29ace453eb9e8124483ea07ce9422",
-      "title": "Pir Cowork Day pass",
-      "description": "<p><strong><em>* NB! WE ARE CLOSED FOR DROP IN DAY PASS IN WEEK  27 TO 32 *</em></strong></p><p>In need of a work space for a few hours?</p><p>A day pass gives you access to our workspace for the day, and includes Wifi, Coffee, and Community.</p><p>Just show your ticket in Dampsentralen (the restaurant on our ground floor) to borrow a key chip and get wifi details. Feel at home in the open space on the 2nd floor.</p><p>Opening hours for the public:</p><p>Monday-Friday: 08:00 - 21:00</p><p>Saturday: 11:30 - 21:00</p><p>Sunday: Closed</p><p>Reach out if you have any questions: pirwork.no/en/contact/</p>",
-      "start_at": "2024-07-29T08:00:00",
-      "end_at": "2026-12-22T21:00:00",
-      "is_free": false,
-      "price_text": "NOK 362.50",
-      "location_name": "Pir Cowork",
-      "city": "Ålesund",
-      "latitude": 62.4711956,
-      "longitude": 6.1580087,
-      "organizer": "Pir Cowork",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_28c15b2623efbbdaf25d4db8e886068d.jpg?class=w768",
-      "url": "https://tikkio.com/events/49069-pir-cowork-day-pass",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "tikkio",
       "source_id": "tikkio-bcae517d561b4e3eefebd4b2aec8f313",
       "title": "KLUBB 2. juledag // Terminalen",
       "description": "<p>Andre juledag er Luis Salto tilbake på Terminalen!</p><p>I fjor gikk billettene fortere enn ribba på julaften, så denne gangen lønner det seg å være tidlig ute.</p><p>Finn frem nisselua, børst snøen av sleden og ta turen innom. Luis Salto tar seg av musikken, og vi står for julestemningen.</p><p>Lørdag 26. desember<br>Dørene åpner kl. 22:00<br>CC: 250 kr<br>ID: 20 år</p>",
@@ -21165,7 +21118,7 @@
       "source": "tikkio",
       "source_id": "tikkio-42e4336b609a445133be8ec15f651496",
       "title": "Kakkmaddafakka // Terminalen ",
-      "description": "<p>Kakkmaddafakka kommer tilbake til Terminalen og Ålesund i april!</p><p>Bergensbandet Kakkmaddafakka tar Hest 15-turneen til Ålesund, og fredag 10. april spiller bandet på Terminalen!</p><p>Kakkmaddafakka har i over tjue år vært et av Norges mest energiske liveband, med fulle hus over store deler av verden. Turnénavnet Hest 15 markerer at det er femten år siden gjennombruddsalbumet Hest, og jubileumsturneen har i høst tatt bandet gjennom Norge og Latin-Amerika før den fortsetter ut i Europa vinteren 2027. Nå er det altså Terminalen  sin tur igjen.</p>",
+      "description": "<p>Kakkmaddafakka kommer tilbake til Terminalen og Ålesund i april!</p><p>Bergensbandet Kakkmaddafakka tar Hest 15-turneen til Ålesund, og lørdag 10. april spiller bandet på Terminalen!</p><p>Kakkmaddafakka har i over tjue år vært et av Norges mest energiske liveband, med fulle hus over store deler av verden. Turnénavnet Hest 15 markerer at det er femten år siden gjennombruddsalbumet Hest, og jubileumsturneen har i høst tatt bandet gjennom Norge og Latin-Amerika før den fortsetter ut i Europa vinteren 2027. Nå er det altså Terminalen  sin tur igjen.</p>",
       "start_at": "2027-04-10T20:00:00",
       "end_at": "2027-04-10T23:00:00",
       "is_free": false,
@@ -21369,6 +21322,26 @@
       "organizer": "Bobfloat Music",
       "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_a77dac13595e803ddb16c7e32d5aa56d.webp?class=w768",
       "url": "https://tikkio.com/events/67560-robert-post",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "tikkio",
+      "source_id": "tikkio-ae5bb9dd5f8a2052fad7677f1da8bfd1",
+      "title": "Romjulsløp med Funkygine",
+      "description": "<p><strong>Velkommen til Romjulsløp med Funkygine og Devold!</strong></p><p></p><p>Bli med på en sosial løpetur i romjula! Vi inviterer til en felles løpeøkt med Funkygine og Devold, med oppvarming, løping og hyggelig samling i butikken etterpå.</p><p></p><p><strong>Oppmøte: Utenfor Devoldbutikken i Langevåg. </strong></p><p><strong>Oppvarmingen starter kl. 11:00, før vi legger ut på en felles løpetur.</strong></p><p><strong>Distanse: Ca. 5 km<br>Pace: 6:30–7:00 min/km</strong></p><p><strong>Adresse: O. A. Devold-vegen 16, 6030 Langevåg.</strong></p><p>Parkering finner du på forsiden av Devoldfabrikken. Følg kaia bort til Devoldbutikken – og følg musikken.</p><p></p><p><strong>Kle deg for vinterløping</strong></p><p>Dette er en ypperlig anledning til å teste løping ute på vinteren – med ull innerst. Sjekk værmeldingen før du kommer, og ta gjerne med brodder til joggeskoene dersom forholdene krever det.</p><p></p><p><strong>Etter løpeturen</strong></p><p>Etter løpeturen inviterer vi på noe å bite i og noe godt å drikke. I Devoldbutikken får du <strong>25 % rabatt på alle ordinære varer gjennom hele romjula</strong>, i tillegg til gode priser på utvalgte outletvarer.</p><p></p><p>De første 50 som handler hos Devold får med seg en goodiebag. Det blir også trekning av fine premier.</p><p>Vi gleder oss til å samle løpeglade folk til en skikkelig romjulsøkt med Funkygine og Devold!</p>",
+      "start_at": "2026-12-28T10:00:00",
+      "end_at": "2026-12-28T13:00:00",
+      "is_free": true,
+      "location_name": "Devoldfabrikken",
+      "city": "Sula",
+      "latitude": 62.4407847,
+      "longitude": 6.1915121,
+      "organizer": "Devold of Norway",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_52ba41b0f2879dd5aec70de81c910202.webp?class=w768",
+      "url": "https://tikkio.com/events/68240-romjulslop-med-funkygine",
       "tags": [],
       "age_groups": [],
       "is_recurring": false,
@@ -23098,98 +23071,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-35112-2026-12-22",
-      "title": "Aalesunds Museum er åpent hver dag, hele året!",
-      "start_at": "2026-12-22T10:00:00",
-      "end_at": "2026-12-22T16:00:00",
-      "location_name": "Aalesunds Museum",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/aalesunds-museum-er-apent-hver-dag-hele-aret/?occurrence=2026-12-22",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43013-2026-12-22",
-      "title": "Valeria Duca «Home» – Kunstutstilling på Forum",
-      "start_at": "2026-12-22",
-      "location_name": "Forum Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/valeria-duca-home-kunstutstilling-pa-forum/?occurrence=2026-12-22",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-30716-2026-12-22",
-      "title": "Åpen gård – Borgund Dyreklubb",
-      "start_at": "2026-12-22T12:00:00",
-      "end_at": "2026-12-22T18:00:00",
-      "location_name": "Borgund Dyreklubb",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/apen-gard-borgund-dyreklubb-2/?occurrence=2026-12-22",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-21920-2026-12-22",
-      "title": "Hybeltreff på Fellesverket",
-      "start_at": "2026-12-22T14:00:00",
-      "end_at": "2026-12-22T19:00:00",
-      "location_name": "Fellesverket Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/hybeltreff-pa-fellesverket/?occurrence=2026-12-22",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-21930-2026-12-22",
-      "title": "STUDIECAFÉ!",
-      "start_at": "2026-12-22T17:00:00",
-      "location_name": "Fellesverket Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/studiecafe/?occurrence=2026-12-22",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-41689-2026-12-22",
-      "title": "Fotball – JoinUs",
-      "start_at": "2026-12-22T20:00:00",
-      "end_at": "2026-12-22T21:30:00",
-      "location_name": "Color Line Stadion",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/fotball-joinus/?occurrence=2026-12-22",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-32362-2026-12-23",
       "title": "Sommerfuglen Aktivitet",
       "start_at": "2026-12-23T10:00:00",
@@ -24395,297 +24276,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-584f160e-5910-414d-b8b6-a7da1b191a0c",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-22T15:15:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-1dc73c06-28fb-4efa-be58-d0299ac5ebae",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-22T15:30:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-42cf7a50-fb5e-41f7-85a2-7cfd39d093fe",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-22T16:30:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-69f4ff2f-cc09-475d-800c-3f861776477d",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-22T17:00:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-4f9a20f0-136c-4358-88e6-d820e056d087",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-22T17:30:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-2f6e1a5b-8f54-47e6-a449-c137577f70f9",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-22T17:45:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-e1bd6c48-e9c5-4366-826d-0e7e38174ca3",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-22T18:15:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-13f11d4f-1dd4-45d5-aa36-2166872ca833",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-22T19:00:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-d7f4346e-2333-4afb-ad59-71386898c361",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-22T19:45:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-e3ca7dc3-5ea3-4a30-8f43-c51f08375c61",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-22T20:15:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-5ba90a7c-7b97-426b-9072-0c93977cff94",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-22T20:45:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-86a3ac9a-3600-4b89-9db3-648336b6365d",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-22T21:00:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-8d38fc44-d91a-4642-a40d-48535008b4be",
-      "title": "Violent Night 2",
-      "start_at": "2026-12-22T21:30:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0caa225ea96340079565ea36468b0ce1.jpg?w=1440&version=A54FFAEE3628A0E3A15B1C03232D85BF",
-      "url": "https://www.odeonkino.no/film/violent-night-2/",
-      "tags": [
-        "luxe",
-        "action",
-        "skrekkfilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
     },
     {
       "source": "odeon",
@@ -27824,27 +27414,6 @@
         "sci-fi",
         "drama",
         "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-fd16b860-1d1b-4844-aded-6ef2635989df",
-      "title": "I Play Rocky",
-      "start_at": "2027-01-02T21:30:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/02e6e74dfba54da8aff3770c7b16787e.jpg?w=1440&version=C6763C66F22C777F048ADD30390AAB89",
-      "url": "https://www.odeonkino.no/film/i-play-rocky/",
-      "tags": [
-        "luxe",
-        "drama",
-        "biografi"
       ],
       "age_groups": [],
       "is_recurring": false,
