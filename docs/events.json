@@ -1,32 +1,8 @@
 {
-  "generated_at": "2026-12-23T06:05:29.097170+00:00",
-  "total": 1242,
+  "generated_at": "2026-12-23T13:54:37.634463+00:00",
+  "total": 1305,
   "failed_sources": [],
   "events": [
-    {
-      "source": "friskus",
-      "source_id": "friskus-29b74b7b-f8db-49ae-80de-eec080db28be",
-      "title": "Jul på gården -  Aktivitetsdag med dyrestell, dyrekos og juleaktiviteter",
-      "start_at": "2026-12-23T10:00:00",
-      "end_at": "2026-12-23T12:00:00",
-      "is_free": true,
-      "location_name": "Ålesund",
-      "address": "Borgundgavlen 27, 6015 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4655268,
-      "longitude": 6.2354144,
-      "organizer": "Borgund Dyreklubb",
-      "image_url": "https://ucarecdn.com/57478bf8-5810-4209-8a17-45dfe80f2d9c/-/crop/1454x761/0,165/-/preview/",
-      "url": "https://alesund.friskus.com/events/29b74b7b-f8db-49ae-80de-eec080db28be",
-      "tags": [],
-      "age_groups": [
-        "children"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "barn"
-      ]
-    },
     {
       "source": "friskus",
       "source_id": "friskus-fb482108-e841-4933-856c-6ea9de65b87c",
@@ -49,56 +25,6 @@
       ],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "bibliotek",
-      "source_id": "bibliotek-33862",
-      "title": "Juleverksted i Ålesund bibliotek",
-      "start_at": "2026-12-23T12:00:00",
-      "is_free": true,
-      "location_name": "Ålesund bibliotek",
-      "city": "Ålesund",
-      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/i7f043a2c-ab78-4e51-af20-c3d474ecdb72/w300/kc91b77aa6118/juleverksted-infoskjerm.png",
-      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33862&lang=1&MId1=18377",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "family"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur",
-        "barn"
-      ],
-      "end_at": "2026-12-23T14:00:00",
-      "address": "Keiser Wilhelms g. 15, 6003 Ålesund, Norge",
-      "organizer": "Ålesund bibliotek"
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-1a4e42c7-43cd-404e-b27d-0200023568e9",
-      "title": "Jul på gården - kaninkos og julequiz",
-      "start_at": "2026-12-23T12:30:00",
-      "end_at": "2026-12-23T13:00:00",
-      "is_free": true,
-      "location_name": "Ålesund",
-      "address": "Borgundgavlen 27",
-      "city": "Ålesund",
-      "organizer": "Borgund Dyreklubb",
-      "image_url": "https://ucarecdn.com/8be0fa97-6fc4-4a83-a181-9f5aa4bea9a3/-/crop/886x464/0,354/-/preview/",
-      "url": "https://alesund.friskus.com/events/1a4e42c7-43cd-404e-b27d-0200023568e9",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
     },
     {
       "source": "friskus",
@@ -19046,6 +18972,32 @@
     },
     {
       "source": "friskus",
+      "source_id": "friskus-3ce9a8d7-3120-49cc-91e2-b20571a07c0b",
+      "title": "Julefest i Valderøy kyrkje",
+      "start_at": "2026-12-29T17:00:00",
+      "end_at": "2026-12-29T18:30:00",
+      "is_free": true,
+      "location_name": "Valderøy kyrkje",
+      "address": "Øvstevegen 28, 6050 Valderøya, Norge",
+      "city": "Giske",
+      "latitude": 62.50323179999999,
+      "longitude": 6.1301675,
+      "organizer": "Giske kyrkjelege fellesråd",
+      "image_url": "https://ucarecdn.com/8373c3c8-1d08-4725-baab-494b7716312a/-/crop/1254x342/0,240/-/preview/",
+      "url": "https://alesund.friskus.com/events/3ce9a8d7-3120-49cc-91e2-b20571a07c0b",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
       "source_id": "friskus-4099e8e2-02df-4c0a-880e-02130c8fd1c7-644d4c90-6006-4d8a-a357-b9794a7bbbf5",
       "title": "Biblioteket er ope :)",
       "start_at": "2027-01-04T13:00:00",
@@ -21358,7 +21310,7 @@
       "source": "tikkio",
       "source_id": "tikkio-ae5bb9dd5f8a2052fad7677f1da8bfd1",
       "title": "Romjulsløp med Funkygine",
-      "description": "<p><strong>Velkommen til Romjulsløp med Funkygine og Devold!</strong></p><p></p><p>Bli med på en sosial løpetur i romjula! Vi inviterer til en felles løpeøkt med Funkygine og Devold, med oppvarming, løping og hyggelig samling i butikken etterpå.</p><p></p><p><strong>Oppmøte: Utenfor Devoldbutikken i Langevåg. </strong></p><p><strong>Oppvarmingen starter kl. 11:00, før vi legger ut på en felles løpetur.</strong></p><p><strong>Distanse: Ca. 5 km<br>Pace: 6:30–7:00 min/km</strong></p><p><strong>Adresse: O. A. Devold-vegen 16, 6030 Langevåg.</strong></p><p>Parkering finner du på forsiden av Devoldfabrikken. Følg kaia bort til Devoldbutikken – og følg musikken.</p><p></p><p><strong>Kle deg for vinterløping</strong></p><p>Dette er en ypperlig anledning til å teste løping ute på vinteren – med ull innerst. Sjekk værmeldingen før du kommer, og ta gjerne med brodder til joggeskoene dersom forholdene krever det.</p><p></p><p><strong>Etter løpeturen</strong></p><p>Etter løpeturen inviterer vi på noe å bite i og noe godt å drikke. I Devoldbutikken får du <strong>25 % rabatt på alle ordinære varer gjennom hele romjula</strong>, i tillegg til gode priser på utvalgte outletvarer.</p><p></p><p>De første 50 som handler hos Devold får med seg en goodiebag. Det blir også trekning av fine premier.</p><p>Vi gleder oss til å samle løpeglade folk til en skikkelig romjulsøkt med Funkygine og Devold!</p>",
+      "description": "<p><strong>Velkommen til Romjulsløp med Funkygine og Devold, mandag 4.juledag, klokken 11:00!</strong></p><p></p><p>Bli med på en sosial løpetur i romjula! Vi inviterer til en felles løpeøkt med Funkygine og Devold, med oppvarming, løping og hyggelig samling i butikken etterpå.</p><p></p><p><strong>Oppmøte: Utenfor Devoldbutikken i Langevåg. </strong></p><p><strong>Oppvarmingen starter kl. 11:00, før vi legger ut på en felles løpetur.</strong></p><p><strong>Distanse: Ca. 5 km<br>Pace: 6:30–7:00 min/km</strong></p><p><strong>Adresse: O. A. Devold-vegen 16, 6030 Langevåg.</strong></p><p>Parkering finner du på forsiden av Devoldfabrikken. Følg kaia bort til Devoldbutikken – og følg musikken.</p><p></p><p><strong>Kle deg for vinterløping</strong></p><p>Dette er en ypperlig anledning til å teste løping ute på vinteren – med ull innerst. Sjekk værmeldingen før du kommer, og ta gjerne med brodder til joggeskoene dersom forholdene krever det.</p><p></p><p><strong>Etter løpeturen</strong></p><p>Etter løpeturen inviterer vi på noe å bite i og noe godt å drikke. I Devoldbutikken får du <strong>30 % rabatt på alle ordinære varer gjennom hele romjula</strong>, i tillegg til gode priser på utvalgte outletvarer.</p><p></p><p>De første 50 som handler hos Devold får med seg en goodiebag. Det blir også trekning av fine premier.</p><p>Vi gleder oss til å samle løpeglade folk til en skikkelig romjulsøkt med Funkygine og Devold!</p>",
       "start_at": "2026-12-28T10:00:00",
       "end_at": "2026-12-28T13:00:00",
       "is_free": true,
@@ -21501,48 +21453,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "tikkio",
-      "source_id": "tikkio-03b795a954b4f6ae9976b788a02b4cbc",
-      "title": "Jul på gården - aktivitetsdag med dyrestell, dyrekos og juleaktiviteter ",
-      "description": "<p>Velkommen til aktivitetsdag for barn fra 8 år på lille juleaften på gården :-) Aktiviteten starter kl. 10.00 med en liten bli-kjent runde/god morgen runde og omvisning med læring om dyr, dyrevelferd og dyrestell. Gruppen tar ansvar for stell og fôring av griser, høner, kalkuner, katten Figaro, kaniner, marsvin, chinchilla, vaktler, fugler, ponnier og hester. Det blir tid til dyrekos og i slutten av arrangement blir det juleaktiviteter og julestemning på salrom. Vi er ute og alle deltakere må ha med seg</p><p>- klær etter vær</p><p>- vanntette sko uansett vær</p><p>- matpakke</p><p>- drikkeflaske/vannflaske, evtl. termos med varm drikke ved kalde dager</p><p>Begrenset antall plasser, hver deltaker må ha egen billett! Vi har dessverre ikke muligheten til å bytte eller refundere kjøpte billetter.</p><p>Vi gjør oppmerksom på at all deltakelse skjer på eget ansvar og egen risiko. Borgund Dyreklubb frasier seg alt ansvar for skader på deltakere og deres utstyr/klær.</p><p>Vi tar bilder/situasjonsbilder og små videosnut under arrangement som brukes til markedsføring. Dersom du ikke ønsker at ditt barn er med på bilder/video, si fra på forhånd/seinest ved registrering av barnet på aktivitetsdagen.</p><p>Vi takker Borgund Dyreklubb Frivillig Organisasjon og Stiftelsen Kjell Holm for tilskuddet til aktiviteten.</p>",
-      "start_at": "2026-12-23T10:00:00",
-      "end_at": "2026-12-23T12:00:00",
-      "is_free": true,
-      "location_name": "Borgund Dyreklubb ",
-      "city": "Ålesund",
-      "latitude": 62.4655268,
-      "longitude": 6.2354144,
-      "organizer": "Borgund Dyreklubb",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_9274617c467cf34d015330ea9e3561b7.webp?class=w768",
-      "url": "https://tikkio.com/events/68215-jul-pa-garden-aktivitetsdag-med-dyrestell-dyrekos-og-juleaktiviteter",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "tikkio",
-      "source_id": "tikkio-87cccb73913684a5634d0fa4709eb30e",
-      "title": "Jul på gården - kaninkos og julequiz ",
-      "description": "<p>Velkommen til førjulstiden på gården med kaninkos og julequiz 🐷🐰🐴🐓🦃🪄🎄⭐️🎅 Fine opplevelser for store og små ❤️</p><p>Barn under 10 år må ha med en voksen. Hver deltaker (også voksne) trenger egen billett. Oppmøte foran stallen 10 min før aktiviteten starter.</p><p>Begrenset antall plasser, gratis arrangement. Barnehager, SFO og andre grupper er velkommen dersom vi har ledig kapasitet, men ta helst kontakt med oss på forhånd 📩 judith.damm@alesund.kommune.no.</p><p>Vi takker så mye Kjell Holm Stiftelsen og Borgund Dyreklubb Frivillig Organisasjon for tilskuddet til aktiviteten ❤️</p><p>Vi gjør oppmerksom på at all deltakelse skjer på eget ansvar og egen risiko. Borgund Dyreklubb frasier seg alt ansvar for skader på deltakere og deres utstyr/kklær. Det tas bilder under arrangementet som brukes til markedsføring. Dersom du ikke ønsker å være med på bilder, si fra på forhånd!</p>",
-      "start_at": "2026-12-23T12:30:00",
-      "end_at": "2026-12-23T13:00:00",
-      "is_free": true,
-      "location_name": "Borgund Dyreklubb ",
-      "city": "Ålesund",
-      "latitude": 62.4655268,
-      "longitude": 6.2354144,
-      "organizer": "Borgund Dyreklubb",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_d556c3cd6ed7f30a1e91cd38f57c745e.webp?class=w768",
-      "url": "https://tikkio.com/events/68217-jul-pa-garden-kaninkos-og-julequiz",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
     },
     {
       "source": "tikkio",
@@ -22157,7 +22067,8 @@
       "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F49633%2Fweb-square.webp?version=0Q86IHlzEvq9F31RcBRbjA==",
       "url": "https://www.parkenkulturhus.no/program/49633-hvis-gud-vil/",
       "tags": [
-        "humor"
+        "humor",
+        "få billetter igjen"
       ],
       "age_groups": [],
       "is_recurring": false,
@@ -23097,6 +23008,25 @@
       "end_at": null
     },
     {
+      "source": "bibliotek",
+      "source_id": "bibliotek-33883",
+      "title": "Friluftsforedrag: Vinterfriluftsliv med Odd Lennart Vikene",
+      "start_at": "2027-01-14T19:00:00",
+      "is_free": true,
+      "location_name": "Ålesund bibliotek",
+      "city": "Ålesund",
+      "image_url": "https://alesundsbiblioteka.no/handlers/bv.ashx/i2eb978c0-2ced-4deb-8efa-1abb537ea20d/w300/k67ff28af4550/dnt-14-jan.png",
+      "url": "https://alesundsbiblioteka.no/Kalender/CalendarEvent.aspx?Id=33883&lang=1&MId1=18377",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kultur",
+        "sport"
+      ],
+      "end_at": null
+    },
+    {
       "source": "bypatrioten",
       "source_id": "bypatrioten-32362-2026-12-23",
       "title": "Sommerfuglen Aktivitet",
@@ -23157,36 +23087,6 @@
       "category_ids": [
         "barn"
       ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-45254-2026-12-23-1798027200",
-      "title": "Juleverksted på Ålesund Bibliotek",
-      "start_at": "2026-12-23T12:00:00",
-      "end_at": "2026-12-23T14:00:00",
-      "location_name": "Ålesund bibliotek",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/juleverksted-pa-alesund-bibliotek/?occurrence=2026-12-23&time=1798027200",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-44692-2026-12-23",
-      "title": "Dykkernissen til Atlanterhavsparken",
-      "start_at": "2026-12-23T13:00:00",
-      "end_at": "2026-12-23T13:30:00",
-      "location_name": "Atlanterhavsparken Akvarium og Vitensenter",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/dykkernissen-til-atlanterhavsparken/?occurrence=2026-12-23",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
     },
     {
       "source": "bypatrioten",
@@ -24265,225 +24165,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-d7ee7854-8d1d-40e0-8df8-eeebecf286c6",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-23T11:00:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "luxe",
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-26d6d503-90ae-4cd1-a7a1-bd705459b8da",
-      "title": "Hexe: det magiske riket",
-      "start_at": "2026-12-23T11:15:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/b86f0e379cb14d4c8bf5b1ee8ded36b4.jpg?w=1440&version=3F6DE4BC51E1ABF2044B1889C6BEF005",
-      "url": "https://www.odeonkino.no/film/hexe-det-magiske-riket/",
-      "tags": [
-        "animasjon",
-        "familiefilm",
-        "eventyr",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-c85b985b-fda5-43fe-9211-3f4214eeb39e",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-23T11:30:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-f680a02d-a91e-41a8-84a0-7d0cefb20c81",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-23T11:45:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-8067201b-84e1-455b-abd7-f6a33e06c70c",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-23T12:15:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-e5de34e9-2215-4db7-b631-cec1d4a4b825",
-      "title": "Asterix: Kongeriket Nubia",
-      "start_at": "2026-12-23T12:15:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/3267edecd53742249eca95a481460fc2.jpg?w=1440&version=3A6A5D694A295888C41E70801A0EBC23",
-      "url": "https://www.odeonkino.no/film/asterix-kongeriket-nubia/",
-      "tags": [
-        "luxe",
-        "familiefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-a9db87d5-9885-4830-b245-bbb6e1544413",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-23T13:00:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-61351e61-da4f-437d-8240-91d38ff3624f",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-23T14:00:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-b95d10c3-3e45-4422-ac5c-6de10f0e10aa",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-23T14:15:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-76d079f2-110f-495c-9197-ee89b1c20f5a",
-      "title": "Ebenezer",
-      "start_at": "2026-12-23T14:30:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15b99639fc434bc2a025a491a7842a31.jpg?w=1440&version=825DE2DB31E1ED04D80EB38BFEA52824",
-      "url": "https://www.odeonkino.no/film/ebenezer/",
-      "tags": [
-        "luxe",
-        "sort komedie",
-        "drama"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
     },
     {
       "source": "odeon",
@@ -26279,18 +25960,15 @@
     },
     {
       "source": "odeon",
-      "source_id": "odeon-2b9d033d-9a56-4796-aed4-89ce7d6a9f63",
-      "title": "Hexe: det magiske riket",
+      "source_id": "odeon-4d246b2a-ba6f-49ba-bbbf-b52e766a6636",
+      "title": "ViQueens",
       "start_at": "2026-12-29T10:10:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "location_name": "ODEON Ålesund – Sal 3",
       "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/b86f0e379cb14d4c8bf5b1ee8ded36b4.jpg?w=1440&version=3F6DE4BC51E1ABF2044B1889C6BEF005",
-      "url": "https://www.odeonkino.no/film/hexe-det-magiske-riket/",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
       "tags": [
-        "luxe",
-        "animasjon",
         "familiefilm",
-        "eventyr",
         "animasjon"
       ],
       "age_groups": [],
@@ -26302,14 +25980,15 @@
     },
     {
       "source": "odeon",
-      "source_id": "odeon-4d246b2a-ba6f-49ba-bbbf-b52e766a6636",
-      "title": "ViQueens",
-      "start_at": "2026-12-29T10:10:00",
-      "location_name": "ODEON Ålesund – Sal 3",
+      "source_id": "odeon-6b31c20f-73c7-41da-8c21-c4b52150f635",
+      "title": "Asterix: Kongeriket Nubia",
+      "start_at": "2026-12-29T10:30:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
       "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
-      "url": "https://www.odeonkino.no/film/viqueens/",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/3267edecd53742249eca95a481460fc2.jpg?w=1440&version=3A6A5D694A295888C41E70801A0EBC23",
+      "url": "https://www.odeonkino.no/film/asterix-kongeriket-nubia/",
       "tags": [
+        "luxe",
         "familiefilm",
         "animasjon"
       ],
@@ -27086,6 +26765,353 @@
     },
     {
       "source": "odeon",
+      "source_id": "odeon-310e867d-bb30-417f-9fb6-7403a940c622",
+      "title": "Asterix: Kongeriket Nubia",
+      "start_at": "2027-01-01T10:30:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/3267edecd53742249eca95a481460fc2.jpg?w=1440&version=3A6A5D694A295888C41E70801A0EBC23",
+      "url": "https://www.odeonkino.no/film/asterix-kongeriket-nubia/",
+      "tags": [
+        "luxe",
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-c8429df9-0ca4-476d-9a73-d8455e51f3b5",
+      "title": "ViQueens",
+      "start_at": "2027-01-01T11:00:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-98d42cf9-73d7-4816-9ea0-d0fc31e238e6",
+      "title": "Avengers: Doomsday",
+      "start_at": "2027-01-01T12:45:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
+      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
+      "tags": [
+        "luxe",
+        "superheltfilm",
+        "action",
+        "eventyr",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-faa5fddf-5eb6-4143-9380-102943334e4d",
+      "title": "ViQueens",
+      "start_at": "2027-01-01T13:15:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-52a9972b-4cd4-4741-90b7-9d21a46b2c7d",
+      "title": "ViQueens",
+      "start_at": "2027-01-01T15:40:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-99618b76-871a-434c-927c-d6dd3fb2f0b3",
+      "title": "Dune: Part Three",
+      "description": "Alt har ledet til dette øyeblikket.",
+      "start_at": "2027-01-01T16:00:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
+      "url": "https://www.odeonkino.no/film/dune-part-three/",
+      "tags": [
+        "luxe",
+        "sci-fi",
+        "drama",
+        "action"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-ac4362bc-eae4-447d-8667-058b7d6ce2f0",
+      "title": "Avengers: Doomsday",
+      "start_at": "2027-01-01T16:15:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
+      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
+      "tags": [
+        "luxe",
+        "superheltfilm",
+        "action",
+        "eventyr",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-f041fbee-f5bf-4528-aaca-2d8d15be8d10",
+      "title": "Avengers: Doomsday",
+      "start_at": "2027-01-01T18:00:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
+      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
+      "tags": [
+        "superheltfilm",
+        "action",
+        "eventyr",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-68fd2197-9712-46f0-95ec-86d7c232a24c",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "start_at": "2027-01-01T18:10:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
+      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
+      "tags": [
+        "luxe",
+        "action",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-b0de1533-7a8b-4b9b-b3b9-ca96b440adec",
+      "title": "Dune: Part Three",
+      "description": "Alt har ledet til dette øyeblikket.",
+      "start_at": "2027-01-01T18:30:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
+      "url": "https://www.odeonkino.no/film/dune-part-three/",
+      "tags": [
+        "isense",
+        "sci-fi",
+        "drama",
+        "action"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-24e6d41e-bfa7-4b01-bb29-39a36e360b0c",
+      "title": "I Play Rocky",
+      "start_at": "2027-01-01T19:30:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/02e6e74dfba54da8aff3770c7b16787e.jpg?w=1440&version=C6763C66F22C777F048ADD30390AAB89",
+      "url": "https://www.odeonkino.no/film/i-play-rocky/",
+      "tags": [
+        "luxe",
+        "drama",
+        "biografi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-b8dd1e98-b19b-4e5a-956a-cd7482570ccf",
+      "title": "Avengers: Doomsday",
+      "start_at": "2027-01-01T20:15:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
+      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
+      "tags": [
+        "superheltfilm",
+        "action",
+        "eventyr",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-c123c500-2be4-4a49-b816-0c376d63d9e5",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "start_at": "2027-01-01T21:30:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
+      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
+      "tags": [
+        "luxe",
+        "action",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-d684dbd1-3b51-4359-be6c-eb8e6b94423f",
+      "title": "Avengers: Doomsday",
+      "start_at": "2027-01-01T21:45:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
+      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
+      "tags": [
+        "isense",
+        "superheltfilm",
+        "action",
+        "eventyr",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-dba7f0f4-7553-4aa1-b6c1-963cf63b60e1",
+      "title": "Dune: Part Three",
+      "description": "Alt har ledet til dette øyeblikket.",
+      "start_at": "2027-01-01T22:00:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
+      "url": "https://www.odeonkino.no/film/dune-part-three/",
+      "tags": [
+        "luxe",
+        "sci-fi",
+        "drama",
+        "action"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-e328b878-86d9-49e1-b73c-1312926903c0",
+      "title": "Wild Horse Nine",
+      "start_at": "2027-01-01T22:20:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/a5c76ccc78e044728366ccf99a51f8a3.jpg?w=1440&version=82D402B0D82CD84473D39498F456DE22",
+      "url": "https://www.odeonkino.no/film/wild-horse-nine/",
+      "tags": [
+        "luxe",
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
       "source_id": "odeon-d048966c-3086-40c7-b171-66c9b31e96e5",
       "title": "Lille spøkelset Laban skøyer igjen",
       "start_at": "2027-01-02T10:00:00",
@@ -27314,28 +27340,6 @@
         "sci-fi",
         "drama",
         "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-65277dde-82e3-4bf4-bdc5-403543e77677",
-      "title": "Avengers: Doomsday",
-      "start_at": "2027-01-02T20:00:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
       ],
       "age_groups": [],
       "is_recurring": false,
@@ -27730,6 +27734,1362 @@
         "luxe",
         "sort komedie",
         "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-a855e54b-1175-48c0-a532-65f5f02a7e4e",
+      "title": "ViQueens",
+      "start_at": "2027-01-04T10:45:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-158d3069-b857-433e-b59e-886b562e0660",
+      "title": "Avengers: Doomsday",
+      "start_at": "2027-01-04T11:00:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
+      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
+      "tags": [
+        "luxe",
+        "superheltfilm",
+        "action",
+        "eventyr",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-6c3cd203-29de-448d-b85d-e2cfaaeadecd",
+      "title": "ViQueens",
+      "start_at": "2027-01-04T13:10:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-b503651e-82b0-444b-97a2-be35f03947f3",
+      "title": "Avengers: Doomsday",
+      "start_at": "2027-01-04T14:15:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
+      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
+      "tags": [
+        "luxe",
+        "superheltfilm",
+        "action",
+        "eventyr",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-ace64534-5b79-4774-9795-e4ba7542623b",
+      "title": "Dune: Part Three",
+      "description": "Alt har ledet til dette øyeblikket.",
+      "start_at": "2027-01-04T15:15:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
+      "url": "https://www.odeonkino.no/film/dune-part-three/",
+      "tags": [
+        "luxe",
+        "sci-fi",
+        "drama",
+        "action"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-0556bfb9-2585-4446-9126-830ef59cb975",
+      "title": "ViQueens",
+      "start_at": "2027-01-04T15:30:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-e9bbb5b6-d50a-465b-826c-526c1c3ead9a",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "start_at": "2027-01-04T17:00:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
+      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
+      "tags": [
+        "luxe",
+        "action",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-0ce0591e-c149-4c4a-9266-326c8be59ac2",
+      "title": "Dune: Part Three",
+      "description": "Alt har ledet til dette øyeblikket.",
+      "start_at": "2027-01-04T17:30:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
+      "url": "https://www.odeonkino.no/film/dune-part-three/",
+      "tags": [
+        "luxe",
+        "sci-fi",
+        "drama",
+        "action"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-41153d58-1bde-45cb-8605-548444967fab",
+      "title": "Avengers: Doomsday",
+      "start_at": "2027-01-04T17:45:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
+      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
+      "tags": [
+        "isense",
+        "superheltfilm",
+        "action",
+        "eventyr",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-24a7b08c-6864-433c-8218-ca2fc4ce3213",
+      "title": "I Play Rocky",
+      "start_at": "2027-01-04T18:30:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/02e6e74dfba54da8aff3770c7b16787e.jpg?w=1440&version=C6763C66F22C777F048ADD30390AAB89",
+      "url": "https://www.odeonkino.no/film/i-play-rocky/",
+      "tags": [
+        "luxe",
+        "drama",
+        "biografi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-ed579d45-cf9e-4b11-b676-23785de24ab3",
+      "title": "Avengers: Doomsday",
+      "start_at": "2027-01-04T19:30:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
+      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
+      "tags": [
+        "superheltfilm",
+        "action",
+        "eventyr",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-84857463-552d-48de-910b-8ad6b075a5ad",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "start_at": "2027-01-04T20:30:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
+      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
+      "tags": [
+        "luxe",
+        "action",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-5e55267f-3cba-459c-ba22-069ba23dabdc",
+      "title": "Avengers: Doomsday",
+      "start_at": "2027-01-04T20:45:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
+      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
+      "tags": [
+        "luxe",
+        "superheltfilm",
+        "action",
+        "eventyr",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-6300dc4c-ca1a-4d48-bf45-6567d28f21df",
+      "title": "Dune: Part Three",
+      "description": "Alt har ledet til dette øyeblikket.",
+      "start_at": "2027-01-04T21:00:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
+      "url": "https://www.odeonkino.no/film/dune-part-three/",
+      "tags": [
+        "isense",
+        "sci-fi",
+        "drama",
+        "action"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-1db9a38c-5f09-4bab-b57d-f7d9d1e4dc24",
+      "title": "Wild Horse Nine",
+      "start_at": "2027-01-04T21:20:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/a5c76ccc78e044728366ccf99a51f8a3.jpg?w=1440&version=82D402B0D82CD84473D39498F456DE22",
+      "url": "https://www.odeonkino.no/film/wild-horse-nine/",
+      "tags": [
+        "luxe",
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-32da9772-f1e2-4b2a-928a-5299749a08dd",
+      "title": "Velkommen til familien",
+      "description": "Oscar-nominerte Inga Ibsdotter Lilleaas inviterer til julens klammeste og morsomste familieselskap.",
+      "start_at": "2027-01-05T12:00:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/7b10325ddf2d4aa4996ea5be35707bac.jpg?w=1440&version=EAE45DA652E2A919CB45EC52F0A86F2F",
+      "url": "https://www.odeonkino.no/film/velkommen-til-familien/",
+      "tags": [
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-5149c48a-86a7-4606-91e2-87ab3c84d038",
+      "title": "Pensjonskuppet",
+      "description": "Årets villeste komedie!",
+      "start_at": "2027-01-05T12:00:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15cc2d5b62ab48d4a8408cd332b400d3.jpg?w=1440&version=03F71CCE2C2D36F23AF7C505F8C7D18D",
+      "url": "https://www.odeonkino.no/film/pensjonskuppet/",
+      "tags": [
+        "isense",
+        "komedie"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-fd030f83-7b38-4747-a26a-90702e9a0853",
+      "title": "Wild Horse Nine",
+      "start_at": "2027-01-05T12:30:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/a5c76ccc78e044728366ccf99a51f8a3.jpg?w=1440&version=82D402B0D82CD84473D39498F456DE22",
+      "url": "https://www.odeonkino.no/film/wild-horse-nine/",
+      "tags": [
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-1baf0329-9b73-4cc0-a5fc-1a087df54719",
+      "title": "You Can See Everything",
+      "start_at": "2027-01-05T13:00:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2b118f8cce79421998b4443e38a6cda8.jpg?w=1440&version=736D6B0C6724FDCAEF3E7D19123626F5",
+      "url": "https://www.odeonkino.no/film/you-can-see-everything/",
+      "tags": [
+        "luxe",
+        "dokumentar",
+        "biografi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-199a911d-1774-420e-a418-6b09bf35fc03",
+      "title": "Avengers: Doomsday",
+      "start_at": "2027-01-05T13:45:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
+      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
+      "tags": [
+        "luxe",
+        "superheltfilm",
+        "action",
+        "eventyr",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-94626fb7-4ac7-4515-9018-3559c9026226",
+      "title": "Markens grøde",
+      "description": "Hans Petter Moland bringer Knut Hamsuns udødelige mesterverk Markens grøde til det store lerretet",
+      "start_at": "2027-01-05T14:10:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/ed68a212c5d64d08884a312bff232c7b.jpg?w=1440&version=E2B795DA436F583A0962792CC84266AA",
+      "url": "https://www.odeonkino.no/film/markens-grode/",
+      "tags": [
+        "luxe",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-c2f7a7a1-25a1-434f-9e3b-d6f40d6c59ad",
+      "title": "Dune: Part Three",
+      "description": "Alt har ledet til dette øyeblikket.",
+      "start_at": "2027-01-05T14:30:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
+      "url": "https://www.odeonkino.no/film/dune-part-three/",
+      "tags": [
+        "isense",
+        "sci-fi",
+        "drama",
+        "action"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-a271e32a-1a47-41ea-a987-4d792aad3676",
+      "title": "Focker In-Law",
+      "start_at": "2027-01-05T15:00:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/c8dbf5ce369d4c4bac79002ba0230e3a.jpg?w=1440&version=CC293F06BA153DD5A6CAE02660EFB211",
+      "url": "https://www.odeonkino.no/film/focker-in-law/",
+      "tags": [
+        "komedie"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-493a22f0-20d7-4acb-8426-4e227a95be48",
+      "title": "Dune: Part Three",
+      "description": "Alt har ledet til dette øyeblikket.",
+      "start_at": "2027-01-05T17:00:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
+      "url": "https://www.odeonkino.no/film/dune-part-three/",
+      "tags": [
+        "luxe",
+        "sci-fi",
+        "drama",
+        "action"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-56b340a8-561b-4951-892e-cb2f1427c633",
+      "title": "ViQueens",
+      "start_at": "2027-01-05T17:30:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-80d7c998-5a80-4626-bf90-103f80aa6821",
+      "title": "Avengers: Doomsday",
+      "start_at": "2027-01-05T17:45:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
+      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
+      "tags": [
+        "isense",
+        "superheltfilm",
+        "action",
+        "eventyr",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-5438ce51-522c-46bb-b590-74d1239d7aac",
+      "title": "Wild Horse Nine",
+      "start_at": "2027-01-05T18:40:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/a5c76ccc78e044728366ccf99a51f8a3.jpg?w=1440&version=82D402B0D82CD84473D39498F456DE22",
+      "url": "https://www.odeonkino.no/film/wild-horse-nine/",
+      "tags": [
+        "luxe",
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-b43c5289-f234-4b87-b931-5150f94b8089",
+      "title": "You Can See Everything",
+      "start_at": "2027-01-05T19:40:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2b118f8cce79421998b4443e38a6cda8.jpg?w=1440&version=736D6B0C6724FDCAEF3E7D19123626F5",
+      "url": "https://www.odeonkino.no/film/you-can-see-everything/",
+      "tags": [
+        "luxe",
+        "dokumentar",
+        "biografi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-ca0c49f0-9d96-413a-86c3-6d523dd9d1d8",
+      "title": "Avengers: Doomsday",
+      "start_at": "2027-01-05T19:50:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
+      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
+      "tags": [
+        "superheltfilm",
+        "action",
+        "eventyr",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-30aef757-999a-4ec2-a738-4c46d98cbd3a",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "start_at": "2027-01-05T20:15:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
+      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
+      "tags": [
+        "luxe",
+        "action",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-8218dcf6-f368-44b8-88d3-5818da0c53f7",
+      "title": "Dune: Part Three",
+      "description": "Alt har ledet til dette øyeblikket.",
+      "start_at": "2027-01-05T21:00:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
+      "url": "https://www.odeonkino.no/film/dune-part-three/",
+      "tags": [
+        "isense",
+        "sci-fi",
+        "drama",
+        "action"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-ad1f5b49-a9d2-40a5-a5a3-7b31bbf8bdcd",
+      "title": "I Play Rocky",
+      "start_at": "2027-01-05T21:20:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/02e6e74dfba54da8aff3770c7b16787e.jpg?w=1440&version=C6763C66F22C777F048ADD30390AAB89",
+      "url": "https://www.odeonkino.no/film/i-play-rocky/",
+      "tags": [
+        "luxe",
+        "drama",
+        "biografi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-17b70c50-76c6-45bb-a5eb-f96883664f70",
+      "title": "You Can See Everything",
+      "start_at": "2027-01-06T12:00:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2b118f8cce79421998b4443e38a6cda8.jpg?w=1440&version=736D6B0C6724FDCAEF3E7D19123626F5",
+      "url": "https://www.odeonkino.no/film/you-can-see-everything/",
+      "tags": [
+        "luxe",
+        "dokumentar",
+        "biografi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-65264fff-6529-47f4-bae0-7c8f74dd5938",
+      "title": "Pensjonskuppet",
+      "description": "Årets villeste komedie!",
+      "start_at": "2027-01-06T12:00:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15cc2d5b62ab48d4a8408cd332b400d3.jpg?w=1440&version=03F71CCE2C2D36F23AF7C505F8C7D18D",
+      "url": "https://www.odeonkino.no/film/pensjonskuppet/",
+      "tags": [
+        "isense",
+        "komedie"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-dc03fb3d-eb8d-4903-80fa-e3383fa0f314",
+      "title": "Velkommen til familien",
+      "description": "Oscar-nominerte Inga Ibsdotter Lilleaas inviterer til julens klammeste og morsomste familieselskap.",
+      "start_at": "2027-01-06T12:00:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/7b10325ddf2d4aa4996ea5be35707bac.jpg?w=1440&version=EAE45DA652E2A919CB45EC52F0A86F2F",
+      "url": "https://www.odeonkino.no/film/velkommen-til-familien/",
+      "tags": [
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-80e614b7-f111-4069-ad37-43498c9dab3d",
+      "title": "Wild Horse Nine",
+      "start_at": "2027-01-06T12:30:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/a5c76ccc78e044728366ccf99a51f8a3.jpg?w=1440&version=82D402B0D82CD84473D39498F456DE22",
+      "url": "https://www.odeonkino.no/film/wild-horse-nine/",
+      "tags": [
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-800073f4-eef7-4a09-9922-cb8f7b4be7ec",
+      "title": "Avengers: Doomsday",
+      "start_at": "2027-01-06T13:45:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
+      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
+      "tags": [
+        "luxe",
+        "superheltfilm",
+        "action",
+        "eventyr",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-0fa186c6-b7e9-4f95-a3cc-5be7cefcbb2c",
+      "title": "Markens grøde",
+      "description": "Hans Petter Moland bringer Knut Hamsuns udødelige mesterverk Markens grøde til det store lerretet",
+      "start_at": "2027-01-06T14:10:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/ed68a212c5d64d08884a312bff232c7b.jpg?w=1440&version=E2B795DA436F583A0962792CC84266AA",
+      "url": "https://www.odeonkino.no/film/markens-grode/",
+      "tags": [
+        "luxe",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-cfcf3e72-8267-4db9-833c-e1cb0e0901e7",
+      "title": "Dune: Part Three",
+      "description": "Alt har ledet til dette øyeblikket.",
+      "start_at": "2027-01-06T14:30:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
+      "url": "https://www.odeonkino.no/film/dune-part-three/",
+      "tags": [
+        "isense",
+        "sci-fi",
+        "drama",
+        "action"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-b6338f5c-6920-49d9-942d-c666470a4fcc",
+      "title": "ViQueens",
+      "start_at": "2027-01-06T16:30:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-c618a7c9-7d92-4b68-9598-a1073e63bd7a",
+      "title": "Dune: Part Three",
+      "description": "Alt har ledet til dette øyeblikket.",
+      "start_at": "2027-01-06T17:00:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
+      "url": "https://www.odeonkino.no/film/dune-part-three/",
+      "tags": [
+        "luxe",
+        "sci-fi",
+        "drama",
+        "action"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-ef7d5bf7-f3d2-4981-a1a2-ec70812d90fc",
+      "title": "Avengers: Doomsday",
+      "start_at": "2027-01-06T17:45:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
+      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
+      "tags": [
+        "isense",
+        "superheltfilm",
+        "action",
+        "eventyr",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-af25295e-712a-4afd-9e94-2efe4c08a037",
+      "title": "Wild Horse Nine",
+      "start_at": "2027-01-06T18:40:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/a5c76ccc78e044728366ccf99a51f8a3.jpg?w=1440&version=82D402B0D82CD84473D39498F456DE22",
+      "url": "https://www.odeonkino.no/film/wild-horse-nine/",
+      "tags": [
+        "luxe",
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-ac643309-269f-4cf4-98ab-a6626f93910b",
+      "title": "You Can See Everything",
+      "start_at": "2027-01-06T19:40:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2b118f8cce79421998b4443e38a6cda8.jpg?w=1440&version=736D6B0C6724FDCAEF3E7D19123626F5",
+      "url": "https://www.odeonkino.no/film/you-can-see-everything/",
+      "tags": [
+        "luxe",
+        "dokumentar",
+        "biografi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-8ade9f6c-9b06-420f-aa35-6f777d9c668b",
+      "title": "Avengers: Doomsday",
+      "start_at": "2027-01-06T20:15:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
+      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
+      "tags": [
+        "luxe",
+        "superheltfilm",
+        "action",
+        "eventyr",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-1b9fd3eb-1c61-4d42-9454-02885592f409",
+      "title": "Dune: Part Three",
+      "description": "Alt har ledet til dette øyeblikket.",
+      "start_at": "2027-01-06T21:00:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
+      "url": "https://www.odeonkino.no/film/dune-part-three/",
+      "tags": [
+        "isense",
+        "sci-fi",
+        "drama",
+        "action"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-b19e466c-f7b1-4764-bd02-a5cb6e0ad2f8",
+      "title": "I Play Rocky",
+      "start_at": "2027-01-06T21:20:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/02e6e74dfba54da8aff3770c7b16787e.jpg?w=1440&version=C6763C66F22C777F048ADD30390AAB89",
+      "url": "https://www.odeonkino.no/film/i-play-rocky/",
+      "tags": [
+        "luxe",
+        "drama",
+        "biografi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-0277e91b-9650-471b-bc21-b33f721eb9fb",
+      "title": "You Can See Everything",
+      "start_at": "2027-01-07T12:00:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2b118f8cce79421998b4443e38a6cda8.jpg?w=1440&version=736D6B0C6724FDCAEF3E7D19123626F5",
+      "url": "https://www.odeonkino.no/film/you-can-see-everything/",
+      "tags": [
+        "dokumentar",
+        "biografi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-10a42325-874e-4b2e-9dad-452018b45b5b",
+      "title": "Wild Horse Nine",
+      "start_at": "2027-01-07T12:00:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/a5c76ccc78e044728366ccf99a51f8a3.jpg?w=1440&version=82D402B0D82CD84473D39498F456DE22",
+      "url": "https://www.odeonkino.no/film/wild-horse-nine/",
+      "tags": [
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-420a937a-d924-4c4d-b84c-d224a4b00196",
+      "title": "Pensjonskuppet",
+      "description": "Årets villeste komedie!",
+      "start_at": "2027-01-07T12:00:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/15cc2d5b62ab48d4a8408cd332b400d3.jpg?w=1440&version=03F71CCE2C2D36F23AF7C505F8C7D18D",
+      "url": "https://www.odeonkino.no/film/pensjonskuppet/",
+      "tags": [
+        "isense",
+        "komedie"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-5feffff0-aa03-4ddd-aa44-fd2c8de9eb61",
+      "title": "Avengers: Doomsday",
+      "start_at": "2027-01-07T13:45:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
+      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
+      "tags": [
+        "luxe",
+        "superheltfilm",
+        "action",
+        "eventyr",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-ebbbb832-023a-4392-a3fc-de32c79d2f3e",
+      "title": "Markens grøde",
+      "description": "Hans Petter Moland bringer Knut Hamsuns udødelige mesterverk Markens grøde til det store lerretet",
+      "start_at": "2027-01-07T14:10:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/ed68a212c5d64d08884a312bff232c7b.jpg?w=1440&version=E2B795DA436F583A0962792CC84266AA",
+      "url": "https://www.odeonkino.no/film/markens-grode/",
+      "tags": [
+        "luxe",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-db96c96a-da19-439f-8a65-006f7716d970",
+      "title": "Dune: Part Three",
+      "description": "Alt har ledet til dette øyeblikket.",
+      "start_at": "2027-01-07T14:30:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
+      "url": "https://www.odeonkino.no/film/dune-part-three/",
+      "tags": [
+        "isense",
+        "sci-fi",
+        "drama",
+        "action"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-0d567b5a-bc1b-4c08-858f-0648cc97ea08",
+      "title": "Focker In-Law",
+      "start_at": "2027-01-07T15:00:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/c8dbf5ce369d4c4bac79002ba0230e3a.jpg?w=1440&version=CC293F06BA153DD5A6CAE02660EFB211",
+      "url": "https://www.odeonkino.no/film/focker-in-law/",
+      "tags": [
+        "komedie"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-7eb47ffc-4b17-464e-9e05-8a9440d72d18",
+      "title": "Dune: Part Three",
+      "description": "Alt har ledet til dette øyeblikket.",
+      "start_at": "2027-01-07T17:00:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
+      "url": "https://www.odeonkino.no/film/dune-part-three/",
+      "tags": [
+        "luxe",
+        "sci-fi",
+        "drama",
+        "action"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-4879f3be-e012-4f1a-8bcf-df70e125c202",
+      "title": "ViQueens",
+      "start_at": "2027-01-07T17:30:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
+      "url": "https://www.odeonkino.no/film/viqueens/",
+      "tags": [
+        "familiefilm",
+        "animasjon"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-0aaf4178-02a6-4461-88fb-c958aba783a0",
+      "title": "Avengers: Doomsday",
+      "start_at": "2027-01-07T17:45:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
+      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
+      "tags": [
+        "isense",
+        "superheltfilm",
+        "action",
+        "eventyr",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-2276c881-5686-4b92-92af-b9bb8fd11a0d",
+      "title": "Wild Horse Nine",
+      "start_at": "2027-01-07T18:40:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/a5c76ccc78e044728366ccf99a51f8a3.jpg?w=1440&version=82D402B0D82CD84473D39498F456DE22",
+      "url": "https://www.odeonkino.no/film/wild-horse-nine/",
+      "tags": [
+        "luxe",
+        "sort komedie",
+        "drama"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-85bf1cd8-83db-4ea4-b195-08dbbe6bc845",
+      "title": "You Can See Everything",
+      "start_at": "2027-01-07T19:40:00",
+      "location_name": "ODEON Ålesund – Sal 5 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2b118f8cce79421998b4443e38a6cda8.jpg?w=1440&version=736D6B0C6724FDCAEF3E7D19123626F5",
+      "url": "https://www.odeonkino.no/film/you-can-see-everything/",
+      "tags": [
+        "luxe",
+        "dokumentar",
+        "biografi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-06a263b1-8b9a-4c3c-bc48-303c37ef13e4",
+      "title": "Avengers: Doomsday",
+      "start_at": "2027-01-07T19:50:00",
+      "location_name": "ODEON Ålesund – Sal 3",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
+      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
+      "tags": [
+        "superheltfilm",
+        "action",
+        "eventyr",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-0bc9d385-e9a4-4617-9d9f-ba77a4f1d0e0",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "start_at": "2027-01-07T20:15:00",
+      "location_name": "ODEON Ålesund – Sal 2 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
+      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
+      "tags": [
+        "luxe",
+        "action",
+        "sci-fi"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-d90be9b9-62e2-466e-8266-f8dd9d24cac4",
+      "title": "Dune: Part Three",
+      "description": "Alt har ledet til dette øyeblikket.",
+      "start_at": "2027-01-07T21:00:00",
+      "location_name": "ODEON Ålesund – Sal 1 - iSense",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
+      "url": "https://www.odeonkino.no/film/dune-part-three/",
+      "tags": [
+        "isense",
+        "sci-fi",
+        "drama",
+        "action"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-a4dc85d7-b187-480d-806f-1c978d8d6e58",
+      "title": "I Play Rocky",
+      "start_at": "2027-01-07T21:20:00",
+      "location_name": "ODEON Ålesund – Sal 6 LUXE",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/02e6e74dfba54da8aff3770c7b16787e.jpg?w=1440&version=C6763C66F22C777F048ADD30390AAB89",
+      "url": "https://www.odeonkino.no/film/i-play-rocky/",
+      "tags": [
+        "luxe",
+        "drama",
+        "biografi"
       ],
       "age_groups": [],
       "is_recurring": false,
