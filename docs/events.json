@@ -1,537 +1,8 @@
 {
-  "generated_at": "2026-12-23T13:54:37.634463+00:00",
-  "total": 1305,
+  "generated_at": "2026-12-23T23:01:27.443003+00:00",
+  "total": 1287,
   "failed_sources": [],
   "events": [
-    {
-      "source": "friskus",
-      "source_id": "friskus-fb482108-e841-4933-856c-6ea9de65b87c",
-      "title": "Vi ser etter Frivillige som kan bidra på dagsenter for hjemmeboende personer med demens",
-      "start_at": "2026-06-15",
-      "end_at": "2027-06-18",
-      "is_free": true,
-      "location_name": "Borgundheimen dagsenter",
-      "address": "Borgundgavlen 52, 6015 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46525689999999,
-      "longitude": 6.2317746,
-      "organizer": "Dagplass for personer med demens",
-      "image_url": "https://ucarecdn.com/005dfadf-c7b6-4bb6-ac57-41e06d82142c/friskusdefaultcover1.png",
-      "url": "https://alesund.friskus.com/events/fb482108-e841-4933-856c-6ea9de65b87c",
-      "tags": [],
-      "age_groups": [
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-b9d25027-21ab-417f-923b-a6f6330ed30f",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2026-12-23T14:30:00",
-      "end_at": "2026-12-23T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-d9841904-aa03-40ba-8092-a40a99c065e0",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-01-06T14:30:00",
-      "end_at": "2027-01-06T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-42ca4467-119a-4eb5-8b02-8313d4ee9061",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-01-13T14:30:00",
-      "end_at": "2027-01-13T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-eddbe8d5-11eb-4a4b-bdcd-f5926aca6796",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-01-20T14:30:00",
-      "end_at": "2027-01-20T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-c71b7e03-991f-49fe-9f74-6baf4c3de9e6",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-01-27T14:30:00",
-      "end_at": "2027-01-27T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-54db4680-bb69-4f4a-9f15-208c2f5c15c5",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-02-03T14:30:00",
-      "end_at": "2027-02-03T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-b9e109c8-9077-4f45-b6f5-d1d07a36921f",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-02-10T14:30:00",
-      "end_at": "2027-02-10T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-ee7bb0db-a30b-4f88-a7dd-68c79bb3e5fb",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-02-17T14:30:00",
-      "end_at": "2027-02-17T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-00290227-cc62-42cd-97ab-bfd7376866a4",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-03-03T14:30:00",
-      "end_at": "2027-03-03T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-9e472d50-0c28-4452-bb69-2700c1b56ce7",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-03-10T14:30:00",
-      "end_at": "2027-03-10T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-f1e7ca42-2bf8-49e6-8cd2-b9a596c762f1",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-03-17T14:30:00",
-      "end_at": "2027-03-17T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-37a8a5f5-9a3e-474d-9c33-6687951d2424",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-03-31T14:30:00",
-      "end_at": "2027-03-31T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-9f7c4b9b-79e8-4898-9650-7e14001b4b0d",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-04-07T14:30:00",
-      "end_at": "2027-04-07T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-ee6a2bf4-f385-4db3-9d44-808f1ba2d3e5",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-04-14T14:30:00",
-      "end_at": "2027-04-14T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-f600be77-28f8-40ad-bd60-2697e1fe0578",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-04-21T14:30:00",
-      "end_at": "2027-04-21T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-10a0a712-25c2-4656-b840-4bba709b6dd2",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-04-28T14:30:00",
-      "end_at": "2027-04-28T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-af8e832f-042b-4439-835a-7e670b73d6f7",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-05-05T14:30:00",
-      "end_at": "2027-05-05T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-ca722858-26d8-4e1c-a208-96157e154e24",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-05-12T14:30:00",
-      "end_at": "2027-05-12T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-734c4d03-e491-4d8d-b2ec-80d6df4f2bf9",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-05-19T14:30:00",
-      "end_at": "2027-05-19T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-0ad5e910-d6a8-480b-829e-47e66d1bc1a7",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-05-26T14:30:00",
-      "end_at": "2027-05-26T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-0fc73f10-3be4-4715-a1af-30c36a22bb2a",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-06-02T14:30:00",
-      "end_at": "2027-06-02T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-5dd17f93-8bf6-4e40-8b58-35e800424751",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-06-09T14:30:00",
-      "end_at": "2027-06-09T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-effda0cc-6cf7-40a8-98a0-31979ae980b2",
-      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
-      "start_at": "2027-06-16T14:30:00",
-      "end_at": "2027-06-16T16:00:00",
-      "is_free": true,
-      "location_name": "1- etasje",
-      "address": "Vestmoa, 6018 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46625109999999,
-      "longitude": 6.3478486,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
-      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
-      "tags": [],
-      "age_groups": [
-        "teenager"
-      ],
-      "is_recurring": true,
-      "category_ids": []
-    },
     {
       "source": "friskus",
       "source_id": "friskus-28b10f66-dbb2-4b34-9f50-238530aa24d5",
@@ -567,6 +38,29 @@
       "organizer": "Aksla Vel",
       "image_url": "https://ucarecdn.com/1119cf43-d7c5-44cd-a96c-83cbe9b347b6/-/crop/1525x416/0,104/-/preview/",
       "url": "https://alesund.friskus.com/events/f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
+      "tags": [],
+      "age_groups": [
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-fb482108-e841-4933-856c-6ea9de65b87c",
+      "title": "Vi ser etter Frivillige som kan bidra på dagsenter for hjemmeboende personer med demens",
+      "start_at": "2026-06-15",
+      "end_at": "2027-06-18",
+      "is_free": true,
+      "location_name": "Borgundheimen dagsenter",
+      "address": "Borgundgavlen 52, 6015 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46525689999999,
+      "longitude": 6.2317746,
+      "organizer": "Dagplass for personer med demens",
+      "image_url": "https://ucarecdn.com/005dfadf-c7b6-4bb6-ac57-41e06d82142c/friskusdefaultcover1.png",
+      "url": "https://alesund.friskus.com/events/fb482108-e841-4933-856c-6ea9de65b87c",
       "tags": [],
       "age_groups": [
         "senior",
@@ -8724,6 +8218,490 @@
       "category_ids": [
         "kultur"
       ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-d9841904-aa03-40ba-8092-a40a99c065e0",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-01-06T14:30:00",
+      "end_at": "2027-01-06T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-42ca4467-119a-4eb5-8b02-8313d4ee9061",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-01-13T14:30:00",
+      "end_at": "2027-01-13T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-eddbe8d5-11eb-4a4b-bdcd-f5926aca6796",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-01-20T14:30:00",
+      "end_at": "2027-01-20T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-c71b7e03-991f-49fe-9f74-6baf4c3de9e6",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-01-27T14:30:00",
+      "end_at": "2027-01-27T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-54db4680-bb69-4f4a-9f15-208c2f5c15c5",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-02-03T14:30:00",
+      "end_at": "2027-02-03T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-b9e109c8-9077-4f45-b6f5-d1d07a36921f",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-02-10T14:30:00",
+      "end_at": "2027-02-10T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-ee7bb0db-a30b-4f88-a7dd-68c79bb3e5fb",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-02-17T14:30:00",
+      "end_at": "2027-02-17T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-00290227-cc62-42cd-97ab-bfd7376866a4",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-03-03T14:30:00",
+      "end_at": "2027-03-03T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-9e472d50-0c28-4452-bb69-2700c1b56ce7",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-03-10T14:30:00",
+      "end_at": "2027-03-10T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-f1e7ca42-2bf8-49e6-8cd2-b9a596c762f1",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-03-17T14:30:00",
+      "end_at": "2027-03-17T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-37a8a5f5-9a3e-474d-9c33-6687951d2424",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-03-31T14:30:00",
+      "end_at": "2027-03-31T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-9f7c4b9b-79e8-4898-9650-7e14001b4b0d",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-04-07T14:30:00",
+      "end_at": "2027-04-07T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-ee6a2bf4-f385-4db3-9d44-808f1ba2d3e5",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-04-14T14:30:00",
+      "end_at": "2027-04-14T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-f600be77-28f8-40ad-bd60-2697e1fe0578",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-04-21T14:30:00",
+      "end_at": "2027-04-21T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-10a0a712-25c2-4656-b840-4bba709b6dd2",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-04-28T14:30:00",
+      "end_at": "2027-04-28T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-af8e832f-042b-4439-835a-7e670b73d6f7",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-05-05T14:30:00",
+      "end_at": "2027-05-05T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-ca722858-26d8-4e1c-a208-96157e154e24",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-05-12T14:30:00",
+      "end_at": "2027-05-12T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-734c4d03-e491-4d8d-b2ec-80d6df4f2bf9",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-05-19T14:30:00",
+      "end_at": "2027-05-19T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-0ad5e910-d6a8-480b-829e-47e66d1bc1a7",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-05-26T14:30:00",
+      "end_at": "2027-05-26T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-0fc73f10-3be4-4715-a1af-30c36a22bb2a",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-06-02T14:30:00",
+      "end_at": "2027-06-02T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-5dd17f93-8bf6-4e40-8b58-35e800424751",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-06-09T14:30:00",
+      "end_at": "2027-06-09T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-633e4bab-2a82-421f-9b29-1ed6e0e1747c-effda0cc-6cf7-40a8-98a0-31979ae980b2",
+      "title": "Sjef i mitt liv. Gruppetilbud for ungdom i videregående alder. Gruppestart onsdag 25.11.26",
+      "start_at": "2027-06-16T14:30:00",
+      "end_at": "2027-06-16T16:00:00",
+      "is_free": true,
+      "location_name": "1- etasje",
+      "address": "Vestmoa, 6018 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46625109999999,
+      "longitude": 6.3478486,
+      "organizer": "Ålesund kommune",
+      "image_url": "https://ucarecdn.com/1f0fdb3a-572f-4b48-b74b-62370a8b7a9f/-/crop/623x326/0,32/-/preview/",
+      "url": "https://alesund.friskus.com/events/633e4bab-2a82-421f-9b29-1ed6e0e1747c",
+      "tags": [],
+      "age_groups": [
+        "teenager"
+      ],
+      "is_recurring": true,
+      "category_ids": []
     },
     {
       "source": "friskus",
@@ -20669,7 +20647,7 @@
     {
       "source": "tikkio",
       "source_id": "tikkio-85dd3c1facc869f34b9eb3e79a3cd675",
-      "title": "FÅ BILL! Vassendgutane // Terminalen Byscene",
+      "title": "Utsolgt! Vassendgutane // Terminalen Byscene",
       "description": "<p>Romjulskonsert med Vassendgutane på Terminalen!</p><p>Tradisjonen fortsetter! 27. desember er Vassendgutane tilbake på Terminalen med 100 % live festcountry. Forvent råning, ungkarer, hjortejakt og slagerne Granada, Ungkar med Dobbelseng og Longt Inne I En Fjord. Dette blir en helaften med allsang, energi og fest – akkurat slik romjula skal være!</p><p>Sikre deg billett – det blir utsolgt!</p><hr><p>VASSENDGUTANE – 30-ÅRS JUBILEUMSTURNÉ!</p><p>I 30 år har Vassendgutane levert fest, allsang og uforglemmelige konsertopplevelser over hele landet, nå reiser de ut på 30-års jubileumsturné!</p><p>Forvent en kveld fylt med publikumsfavoritter, god stemning og den helt spesielle energien som har gjort Vassendgutane til et av Norges mest folkekjære liveband. Enten du har fulgt dem siden starten eller oppdaget dem nylig, ligger alt til rette for en skikkelig festkveld.</p><p>Bli med og feir 30 år med Vassendgutane – en kveld med allsang, festcountry og minner for livet!</p>",
       "start_at": "2026-12-27T20:00:00",
       "end_at": "2026-12-27T23:00:00",
@@ -23028,82 +23006,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-32362-2026-12-23",
-      "title": "Sommerfuglen Aktivitet",
-      "start_at": "2026-12-23T10:00:00",
-      "end_at": "2026-12-23T15:00:00",
-      "location_name": "Sommerfuglen Aktivitet",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/sommerfuglen-aktivitet/?occurrence=2026-12-23",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-35112-2026-12-23",
-      "title": "Aalesunds Museum er åpent hver dag, hele året!",
-      "start_at": "2026-12-23T10:00:00",
-      "end_at": "2026-12-23T16:00:00",
-      "location_name": "Aalesunds Museum",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/aalesunds-museum-er-apent-hver-dag-hele-aret/?occurrence=2026-12-23",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43013-2026-12-23",
-      "title": "Valeria Duca «Home» – Kunstutstilling på Forum",
-      "start_at": "2026-12-23",
-      "location_name": "Forum Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/valeria-duca-home-kunstutstilling-pa-forum/?occurrence=2026-12-23",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-30716-2026-12-23",
-      "title": "Åpen gård – Borgund Dyreklubb",
-      "start_at": "2026-12-23T12:00:00",
-      "end_at": "2026-12-23T18:00:00",
-      "location_name": "Borgund Dyreklubb",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/apen-gard-borgund-dyreklubb-2/?occurrence=2026-12-23",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-32363-2026-12-23",
-      "title": "Mental Helse Skodje og Ørskog",
-      "start_at": "2026-12-23T17:00:00",
-      "end_at": "2026-12-23T20:30:00",
-      "location_name": "Sommerfuglen Aktivitet",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/mental-helse-skodje-og-orskog/?occurrence=2026-12-23",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-22059-2026-12-24",
       "title": "Åpen barnehage",
       "start_at": "2026-12-24T09:00:00",
@@ -24165,273 +24067,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-3ad69d83-f9be-4198-96c4-0e8571c94bdd",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-23T15:00:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-78c39046-75e6-4bd0-9700-d5455c7c546c",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-23T15:00:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-007eed45-55c4-4a66-b790-673e2663372d",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-23T16:15:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-9b79fdfb-264d-4584-bb5c-8a31b70e70e6",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-23T16:30:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-154f7997-9b9f-48e4-9882-a6efd0eb162a",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-23T17:15:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "luxe",
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-cd23be78-b5d4-46fe-8647-6fa4bdc7e4d9",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-23T17:15:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-895c8ee8-73eb-4587-a8bd-f44971f4ea8f",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-23T18:30:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-a341f111-811f-4097-84d6-8bb12dc9bfe0",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-23T18:30:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-862ebfad-2c67-4c73-88e3-ae2f73fe4f51",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "start_at": "2026-12-23T19:15:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
-      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
-      "tags": [
-        "luxe",
-        "action",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-8db08c01-64a5-4663-9e18-0fe274ba3295",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-23T19:30:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-7f52cb4a-0401-4ad8-9c94-37e05fd15761",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-23T19:45:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-11f6bccc-a4c1-4d1c-904a-8b890707cb2b",
-      "title": "Violent Night 2",
-      "start_at": "2026-12-23T20:30:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0caa225ea96340079565ea36468b0ce1.jpg?w=1440&version=A54FFAEE3628A0E3A15B1C03232D85BF",
-      "url": "https://www.odeonkino.no/film/violent-night-2/",
-      "tags": [
-        "action",
-        "skrekkfilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
     },
     {
       "source": "odeon",
