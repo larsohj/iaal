@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T23:12:04.496804+00:00",
-  "total": 1244,
+  "generated_at": "2026-12-23T06:05:29.097170+00:00",
+  "total": 1242,
   "failed_sources": [],
   "events": [
     {
@@ -17013,6 +17013,33 @@
     },
     {
       "source": "friskus",
+      "source_id": "friskus-oaa-ToW9ybGPF",
+      "title": "Villreinforedrag med Norsk Villreinsenter",
+      "start_at": "2027-03-04T18:30:00",
+      "end_at": "2027-03-04T19:30:00",
+      "is_free": false,
+      "location_name": "Langelandsvegen 35",
+      "address": "Langelandsvegen 35, 6010 Ålesund",
+      "city": "Ålesund",
+      "organizer": "DNT Sunnmøre",
+      "image_url": "https://deltagerfiles.blob.core.windows.net/apistorage/event_title_image_629529",
+      "url": "https://alesund.friskus.com/events/dnt/oaa-ToW9ybGPF",
+      "tags": [
+        "friluftsliv",
+        "tur"
+      ],
+      "age_groups": [
+        "senior",
+        "pensioner",
+        "teenager"
+      ],
+      "is_recurring": false,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
       "source_id": "friskus-oaaNkgiCvCqx0",
       "title": "Miniekspedisjon med vintertelting",
       "start_at": "2027-03-05T17:00:00",
@@ -23133,6 +23160,22 @@
     },
     {
       "source": "bypatrioten",
+      "source_id": "bypatrioten-45254-2026-12-23-1798027200",
+      "title": "Juleverksted på Ålesund Bibliotek",
+      "start_at": "2026-12-23T12:00:00",
+      "end_at": "2026-12-23T14:00:00",
+      "location_name": "Ålesund bibliotek",
+      "city": "Ålesund",
+      "url": "https://bypatrioten.com/event/juleverksted-pa-alesund-bibliotek/?occurrence=2026-12-23&time=1798027200",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kultur"
+      ]
+    },
+    {
+      "source": "bypatrioten",
       "source_id": "bypatrioten-44692-2026-12-23",
       "title": "Dykkernissen til Atlanterhavsparken",
       "start_at": "2026-12-23T13:00:00",
@@ -23174,20 +23217,6 @@
       "category_ids": [
         "barn"
       ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-32362-2026-12-24",
-      "title": "Sommerfuglen Aktivitet",
-      "start_at": "2026-12-24T10:00:00",
-      "end_at": "2026-12-24T15:00:00",
-      "location_name": "Sommerfuglen Aktivitet",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/sommerfuglen-aktivitet/?occurrence=2026-12-24",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
     },
     {
       "source": "bypatrioten",
@@ -23253,13 +23282,13 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-32362-2026-12-25",
-      "title": "Sommerfuglen Aktivitet",
-      "start_at": "2026-12-25T10:00:00",
-      "end_at": "2026-12-25T15:00:00",
-      "location_name": "Sommerfuglen Aktivitet",
+      "source_id": "bypatrioten-45256-2026-12-24",
+      "title": "Åpen julefeiring i bystyresalen",
+      "start_at": "2026-12-24T16:30:00",
+      "end_at": "2026-12-24T20:00:00",
+      "location_name": "Ålesund rådhus",
       "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/sommerfuglen-aktivitet/?occurrence=2026-12-25",
+      "url": "https://bypatrioten.com/event/apen-julefeiring-i-bystyresalen/?occurrence=2026-12-24",
       "tags": [],
       "age_groups": [],
       "is_recurring": false,
@@ -23481,6 +23510,20 @@
     },
     {
       "source": "bypatrioten",
+      "source_id": "bypatrioten-45252-2026-12-26-1798322400",
+      "title": "KLUBB DAMP 2. juledag",
+      "start_at": "2026-12-26T22:00:00",
+      "location_name": "Dampsentralen",
+      "city": "Ålesund",
+      "url": "https://bypatrioten.com/event/damp-natt-3-179/?occurrence=2026-12-26&time=1798322400",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [],
+      "end_at": null
+    },
+    {
+      "source": "bypatrioten",
       "source_id": "bypatrioten-28717-2026-12-27",
       "title": "Helgeprogram i Atlanterhavsparken – akvarium og vitensenter",
       "start_at": "2026-12-27",
@@ -23617,20 +23660,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-32362-2026-12-28",
-      "title": "Sommerfuglen Aktivitet",
-      "start_at": "2026-12-28T10:00:00",
-      "end_at": "2026-12-28T15:00:00",
-      "location_name": "Sommerfuglen Aktivitet",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/sommerfuglen-aktivitet/?occurrence=2026-12-28",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-35112-2026-12-28",
       "title": "Aalesunds Museum er åpent hver dag, hele året!",
       "start_at": "2026-12-28T10:00:00",
@@ -23721,6 +23750,22 @@
     },
     {
       "source": "bypatrioten",
+      "source_id": "bypatrioten-45308-2026-12-28",
+      "title": "Julekonsert for Suppebilen",
+      "start_at": "2026-12-28T19:00:00",
+      "end_at": "2026-12-28T21:00:00",
+      "location_name": "Terminalen Byscene",
+      "city": "Ålesund",
+      "url": "https://bypatrioten.com/event/julekonsert-for-suppebilen/?occurrence=2026-12-28",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "konsert"
+      ]
+    },
+    {
+      "source": "bypatrioten",
       "source_id": "bypatrioten-22059-2026-12-29",
       "title": "Åpen barnehage",
       "start_at": "2026-12-29T09:00:00",
@@ -23734,20 +23779,6 @@
       "category_ids": [
         "barn"
       ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-32362-2026-12-29",
-      "title": "Sommerfuglen Aktivitet",
-      "start_at": "2026-12-29T10:00:00",
-      "end_at": "2026-12-29T15:00:00",
-      "location_name": "Sommerfuglen Aktivitet",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/sommerfuglen-aktivitet/?occurrence=2026-12-29",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
     },
     {
       "source": "bypatrioten",
@@ -23899,20 +23930,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-32362-2026-12-30",
-      "title": "Sommerfuglen Aktivitet",
-      "start_at": "2026-12-30T10:00:00",
-      "end_at": "2026-12-30T15:00:00",
-      "location_name": "Sommerfuglen Aktivitet",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/sommerfuglen-aktivitet/?occurrence=2026-12-30",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-35112-2026-12-30",
       "title": "Aalesunds Museum er åpent hver dag, hele året!",
       "start_at": "2026-12-30T10:00:00",
@@ -24021,20 +24038,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-32362-2026-12-31",
-      "title": "Sommerfuglen Aktivitet",
-      "start_at": "2026-12-31T10:00:00",
-      "end_at": "2026-12-31T15:00:00",
-      "location_name": "Sommerfuglen Aktivitet",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/sommerfuglen-aktivitet/?occurrence=2026-12-31",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-35112-2026-12-31",
       "title": "Aalesunds Museum er åpent hver dag, hele året!",
       "start_at": "2026-12-31T10:00:00",
@@ -24110,20 +24113,6 @@
       "category_ids": [
         "kultur"
       ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-32362-2027-01-01",
-      "title": "Sommerfuglen Aktivitet",
-      "start_at": "2027-01-01T10:00:00",
-      "end_at": "2027-01-01T15:00:00",
-      "location_name": "Sommerfuglen Aktivitet",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/sommerfuglen-aktivitet/?occurrence=2027-01-01",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
     },
     {
       "source": "bypatrioten",
