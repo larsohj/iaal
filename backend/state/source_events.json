@@ -21,28 +21,6 @@
     },
     {
       "source": "friskus",
-      "source_id": "friskus-f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
-      "title": "Dugnad hele året",
-      "start_at": "2026-11-09",
-      "end_at": "2027-12-31",
-      "is_free": false,
-      "location_name": "Aksla stadion",
-      "address": "Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.47601899999999,
-      "longitude": 6.184220100000001,
-      "organizer": "Aksla Vel",
-      "image_url": "https://ucarecdn.com/1119cf43-d7c5-44cd-a96c-83cbe9b347b6/-/crop/1525x416/0,104/-/preview/",
-      "url": "https://alesund.friskus.com/events/f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
-      "tags": [],
-      "age_groups": [
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false
-    },
-    {
-      "source": "friskus",
       "source_id": "friskus-fb482108-e841-4933-856c-6ea9de65b87c",
       "title": "Vi ser etter Frivillige som kan bidra på dagsenter for hjemmeboende personer med demens",
       "start_at": "2026-06-15",
@@ -4196,6 +4174,28 @@
         "pensioner"
       ],
       "is_recurring": true
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
+      "title": "Dugnad hele året",
+      "start_at": "2026-11-09",
+      "end_at": "2027-12-31",
+      "is_free": false,
+      "location_name": "Aksla stadion",
+      "address": "Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.47601899999999,
+      "longitude": 6.184220100000001,
+      "organizer": "Aksla Vel",
+      "image_url": "https://ucarecdn.com/1119cf43-d7c5-44cd-a96c-83cbe9b347b6/-/crop/1525x416/0,104/-/preview/",
+      "url": "https://alesund.friskus.com/events/f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
+      "tags": [],
+      "age_groups": [
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false
     },
     {
       "source": "friskus",
@@ -39355,7 +39355,7 @@
       "latitude": 62.577801,
       "longitude": 7.7922426,
       "organizer": "VOKSENKLUBBEN ISFJORDEN",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-2.jpeg?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-3.jpeg?class=w768",
       "url": "https://tikkio.com/events/67507-2dagdans-2026",
       "tags": [],
       "age_groups": [],
@@ -42063,114 +42063,6 @@
     }
   ],
   "odeon": [
-    {
-      "source": "odeon",
-      "source_id": "odeon-a405a699-9b51-452d-aa4e-4b6341b78032",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-24T09:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-c96f7aff-6ffb-4566-9d8f-eda31f141661",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-24T09:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-688f5148-6621-41ac-bcc9-9382f4c80460",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-24T09:30:00Z",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-6e66e10b-60e4-47ce-bfd3-dc30f8f0bba4",
-      "title": "Hexe: det magiske riket",
-      "start_at": "2026-12-24T09:30:00Z",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/b86f0e379cb14d4c8bf5b1ee8ded36b4.jpg?w=1440&version=3F6DE4BC51E1ABF2044B1889C6BEF005",
-      "url": "https://www.odeonkino.no/film/hexe-det-magiske-riket/",
-      "tags": [
-        "luxe",
-        "animasjon",
-        "familiefilm",
-        "eventyr",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-ce801f6e-6578-4b1e-9cec-04f7b61a70f7",
-      "title": "Asterix: Kongeriket Nubia",
-      "start_at": "2026-12-24T10:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/3267edecd53742249eca95a481460fc2.jpg?w=1440&version=3A6A5D694A295888C41E70801A0EBC23",
-      "url": "https://www.odeonkino.no/film/asterix-kongeriket-nubia/",
-      "tags": [
-        "luxe",
-        "familiefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-1ea974a0-eb25-4510-ad66-2e960ba3ddac",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-24T10:15:00Z",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
     {
       "source": "odeon",
       "source_id": "odeon-c786648d-3999-4403-9322-9a92968fa276",
