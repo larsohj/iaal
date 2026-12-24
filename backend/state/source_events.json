@@ -39355,7 +39355,7 @@
       "latitude": 62.577801,
       "longitude": 7.7922426,
       "organizer": "VOKSENKLUBBEN ISFJORDEN",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-1.jpeg?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-2.jpeg?class=w768",
       "url": "https://tikkio.com/events/67507-2dagdans-2026",
       "tags": [],
       "age_groups": [],
@@ -40195,7 +40195,8 @@
       "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F48269%2Fweb-square.webp?version=WMCjR+eTg6uC7zgZsm9t0w==",
       "url": "https://www.parkenkulturhus.no/program/48269-jorn-hoel-steinar-albrigtsen/",
       "tags": [
-        "musikk"
+        "musikk",
+        "få billetter igjen"
       ],
       "age_groups": [],
       "is_recurring": false
@@ -44437,6 +44438,23 @@
         "sci-fi",
         "drama",
         "action"
+      ],
+      "age_groups": [],
+      "is_recurring": false
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-d59f0df3-a3d3-4486-b2df-6e88e3dd107f",
+      "title": "King",
+      "start_at": "2027-01-02T19:00:00Z",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/a5967eeacae84a448bee908eb1a79c5c.jpg?w=1440&version=65B42764AE8874F8533CCF88ED20A5BB",
+      "url": "https://www.odeonkino.no/film/king/",
+      "tags": [
+        "flc",
+        "action",
+        "thriller"
       ],
       "age_groups": [],
       "is_recurring": false

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T23:01:27.443003+00:00",
-  "total": 1287,
+  "generated_at": "2026-12-24T06:09:16.180878+00:00",
+  "total": 1288,
   "failed_sources": [],
   "events": [
     {
@@ -22371,7 +22371,8 @@
       "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F48269%2Fweb-square.webp?version=WMCjR+eTg6uC7zgZsm9t0w==",
       "url": "https://www.parkenkulturhus.no/program/48269-jorn-hoel-steinar-albrigtsen/",
       "tags": [
-        "musikk"
+        "musikk",
+        "få billetter igjen"
       ],
       "age_groups": [],
       "is_recurring": false,
@@ -26975,6 +26976,27 @@
         "sci-fi",
         "drama",
         "action"
+      ],
+      "age_groups": [],
+      "is_recurring": false,
+      "category_ids": [
+        "kino"
+      ],
+      "end_at": null
+    },
+    {
+      "source": "odeon",
+      "source_id": "odeon-d59f0df3-a3d3-4486-b2df-6e88e3dd107f",
+      "title": "King",
+      "start_at": "2027-01-02T20:00:00",
+      "location_name": "ODEON Ålesund – Sal 4",
+      "city": "Ålesund",
+      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/a5967eeacae84a448bee908eb1a79c5c.jpg?w=1440&version=65B42764AE8874F8533CCF88ED20A5BB",
+      "url": "https://www.odeonkino.no/film/king/",
+      "tags": [
+        "flc",
+        "action",
+        "thriller"
       ],
       "age_groups": [],
       "is_recurring": false,
