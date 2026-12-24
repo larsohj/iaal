@@ -1,203 +1,8 @@
 {
-  "generated_at": "2026-12-24T13:58:29.195186+00:00",
-  "total": 1280,
+  "generated_at": "2026-12-24T23:00:16.661212+00:00",
+  "total": 1267,
   "failed_sources": [],
   "events": [
-    {
-      "source": "friskus",
-      "source_id": "friskus-28b10f66-dbb2-4b34-9f50-238530aa24d5",
-      "title": "Vil du hjelpe personer berørt av kreft?",
-      "start_at": "2024-02-08",
-      "end_at": "2027-12-31",
-      "is_free": true,
-      "location_name": "Vi har ikke egne lokaler i Ålesund",
-      "address": "Vi har ikke egne lokaler i Ålesund",
-      "city": "Ålesund",
-      "organizer": "Kreftforeningen",
-      "image_url": "https://ucarecdn.com/00920590-3bfb-40c1-b480-5d52aad6da65/-/crop/1181x322/0,103/-/preview/",
-      "url": "https://alesund.friskus.com/events/28b10f66-dbb2-4b34-9f50-238530aa24d5",
-      "tags": [],
-      "age_groups": [
-        "senior"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-fb482108-e841-4933-856c-6ea9de65b87c",
-      "title": "Vi ser etter Frivillige som kan bidra på dagsenter for hjemmeboende personer med demens",
-      "start_at": "2026-06-15",
-      "end_at": "2027-06-18",
-      "is_free": true,
-      "location_name": "Borgundheimen dagsenter",
-      "address": "Borgundgavlen 52, 6015 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46525689999999,
-      "longitude": 6.2317746,
-      "organizer": "Dagplass for personer med demens",
-      "image_url": "https://ucarecdn.com/005dfadf-c7b6-4bb6-ac57-41e06d82142c/friskusdefaultcover1.png",
-      "url": "https://alesund.friskus.com/events/fb482108-e841-4933-856c-6ea9de65b87c",
-      "tags": [],
-      "age_groups": [
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-e55174be-0faa-4560-8feb-3aa46b7e2121",
-      "title": "Frivillig på Åpen Julefeiring - feir julaften i godt lag.",
-      "start_at": "2026-12-24T15:30:00",
-      "end_at": "2026-12-24T21:00:00",
-      "is_free": true,
-      "location_name": "4. etasje i lavblokka, samme inngang som biblioteket",
-      "address": "Ålesund rådhus. Bystyresalen. Keiser Wilhelms g. 11, 6003 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4709477,
-      "longitude": 6.1538765,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/efc6a8bc-7feb-48f2-9a32-e0951aab1871/-/crop/3369x919/134,1072/-/preview/",
-      "url": "https://alesund.friskus.com/events/e55174be-0faa-4560-8feb-3aa46b7e2121",
-      "tags": [],
-      "age_groups": [
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-43fbfab6-6c15-4ee0-877b-f0fb5511f5d3",
-      "title": "Fellesverket søker frivillige: Vil du være der for ungdommene?",
-      "start_at": "2025-07-21",
-      "end_at": "2026-12-31",
-      "is_free": true,
-      "location_name": "Storgata 25, 6002 Ålesund, Norway",
-      "address": "Storgata 25, 6002 Ålesund, Norway",
-      "city": "Ålesund",
-      "latitude": 62.47438279999999,
-      "longitude": 6.1576276,
-      "organizer": "Fellesverket Dragen",
-      "image_url": "https://ucarecdn.com/86e08a04-1898-4c9e-adc7-b4789057f13b/-/crop/1536x419/0,246/-/preview/",
-      "url": "https://alesund.friskus.com/events/43fbfab6-6c15-4ee0-877b-f0fb5511f5d3",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-eb02c8c1-f5a3-4a9e-814b-0a855835e0d6",
-      "title": "Åpen Julefeiring i Ålesund",
-      "start_at": "2026-12-24T16:30:00",
-      "end_at": "2026-12-24T20:00:00",
-      "is_free": true,
-      "location_name": "Ålesund Rådhus. Bystyresalen: 4. etasje i lavblokka, samme inngang som biblioteket",
-      "address": "Ålesund Rådhus, Keiser Wilhelms g. 11, 6003 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4709477,
-      "longitude": 6.1538765,
-      "organizer": "Ålesund kommune",
-      "image_url": "https://ucarecdn.com/27baef4d-1832-4f6f-b6b2-daf708e4ead1/-/crop/3277x1715/175,214/-/preview/-/resize/x300/-/setfill/0d27a5/-/crop/1100x300/center/",
-      "url": "https://alesund.friskus.com/events/eb02c8c1-f5a3-4a9e-814b-0a855835e0d6",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-6953cdaf-666b-456a-8278-699075e72604-19aa8848-7a22-4020-b6dd-056137423eaa",
-      "title": "Vil du lære å spille biljard?",
-      "start_at": "2026-12-24T18:00:00",
-      "end_at": "2026-12-24T22:00:00",
-      "is_free": false,
-      "location_name": "2. etasje",
-      "address": "Kjøpmannsgata 23, 6005 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4675057,
-      "longitude": 6.1277693,
-      "organizer": "Ålesund biljardklubb",
-      "image_url": "https://ucarecdn.com/6cfb5d74-04b6-43a5-9968-bb9a7bc81306/-/crop/2048x558/0,613/-/preview/",
-      "url": "https://alesund.friskus.com/events/6953cdaf-666b-456a-8278-699075e72604",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "senior"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-6953cdaf-666b-456a-8278-699075e72604-87d74610-0111-46dd-bffe-34fa3a608681",
-      "title": "Vil du lære å spille biljard?",
-      "start_at": "2026-12-28T18:00:00",
-      "end_at": "2026-12-28T22:00:00",
-      "is_free": false,
-      "location_name": "2. etasje",
-      "address": "Kjøpmannsgata 23, 6005 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4675057,
-      "longitude": 6.1277693,
-      "organizer": "Ålesund biljardklubb",
-      "image_url": "https://ucarecdn.com/6cfb5d74-04b6-43a5-9968-bb9a7bc81306/-/crop/2048x558/0,613/-/preview/",
-      "url": "https://alesund.friskus.com/events/6953cdaf-666b-456a-8278-699075e72604",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "senior"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-6953cdaf-666b-456a-8278-699075e72604-c4d22e08-6c72-4acb-aeec-77ca8eb5f9cf",
-      "title": "Vil du lære å spille biljard?",
-      "start_at": "2026-12-31T18:00:00",
-      "end_at": "2026-12-31T22:00:00",
-      "is_free": false,
-      "location_name": "2. etasje",
-      "address": "Kjøpmannsgata 23, 6005 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4675057,
-      "longitude": 6.1277693,
-      "organizer": "Ålesund biljardklubb",
-      "image_url": "https://ucarecdn.com/6cfb5d74-04b6-43a5-9968-bb9a7bc81306/-/crop/2048x558/0,613/-/preview/",
-      "url": "https://alesund.friskus.com/events/6953cdaf-666b-456a-8278-699075e72604",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "senior"
-      ],
-      "is_recurring": true,
-      "category_ids": [
-        "sport"
-      ]
-    },
     {
       "source": "friskus",
       "source_id": "friskus-8618b420-f103-4ab7-a8df-834af4e92df0-6d4451ea-777c-45dd-8320-aa695dd01378",
@@ -1496,6 +1301,29 @@
         "pensioner"
       ],
       "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-fb482108-e841-4933-856c-6ea9de65b87c",
+      "title": "Vi ser etter Frivillige som kan bidra på dagsenter for hjemmeboende personer med demens",
+      "start_at": "2026-06-15",
+      "end_at": "2027-06-18",
+      "is_free": true,
+      "location_name": "Borgundheimen dagsenter",
+      "address": "Borgundgavlen 52, 6015 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46525689999999,
+      "longitude": 6.2317746,
+      "organizer": "Dagplass for personer med demens",
+      "image_url": "https://ucarecdn.com/005dfadf-c7b6-4bb6-ac57-41e06d82142c/friskusdefaultcover1.png",
+      "url": "https://alesund.friskus.com/events/fb482108-e841-4933-856c-6ea9de65b87c",
+      "tags": [],
+      "age_groups": [
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false,
       "category_ids": []
     },
     {
@@ -3098,6 +2926,83 @@
     },
     {
       "source": "friskus",
+      "source_id": "friskus-43fbfab6-6c15-4ee0-877b-f0fb5511f5d3",
+      "title": "Fellesverket søker frivillige: Vil du være der for ungdommene?",
+      "start_at": "2025-07-21",
+      "end_at": "2026-12-31",
+      "is_free": true,
+      "location_name": "Storgata 25, 6002 Ålesund, Norway",
+      "address": "Storgata 25, 6002 Ålesund, Norway",
+      "city": "Ålesund",
+      "latitude": 62.47438279999999,
+      "longitude": 6.1576276,
+      "organizer": "Fellesverket Dragen",
+      "image_url": "https://ucarecdn.com/86e08a04-1898-4c9e-adc7-b4789057f13b/-/crop/1536x419/0,246/-/preview/",
+      "url": "https://alesund.friskus.com/events/43fbfab6-6c15-4ee0-877b-f0fb5511f5d3",
+      "tags": [],
+      "age_groups": [
+        "teenager",
+        "family",
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-6953cdaf-666b-456a-8278-699075e72604-87d74610-0111-46dd-bffe-34fa3a608681",
+      "title": "Vil du lære å spille biljard?",
+      "start_at": "2026-12-28T18:00:00",
+      "end_at": "2026-12-28T22:00:00",
+      "is_free": false,
+      "location_name": "2. etasje",
+      "address": "Kjøpmannsgata 23, 6005 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4675057,
+      "longitude": 6.1277693,
+      "organizer": "Ålesund biljardklubb",
+      "image_url": "https://ucarecdn.com/6cfb5d74-04b6-43a5-9968-bb9a7bc81306/-/crop/2048x558/0,613/-/preview/",
+      "url": "https://alesund.friskus.com/events/6953cdaf-666b-456a-8278-699075e72604",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "senior"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-6953cdaf-666b-456a-8278-699075e72604-c4d22e08-6c72-4acb-aeec-77ca8eb5f9cf",
+      "title": "Vil du lære å spille biljard?",
+      "start_at": "2026-12-31T18:00:00",
+      "end_at": "2026-12-31T22:00:00",
+      "is_free": false,
+      "location_name": "2. etasje",
+      "address": "Kjøpmannsgata 23, 6005 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.4675057,
+      "longitude": 6.1277693,
+      "organizer": "Ålesund biljardklubb",
+      "image_url": "https://ucarecdn.com/6cfb5d74-04b6-43a5-9968-bb9a7bc81306/-/crop/2048x558/0,613/-/preview/",
+      "url": "https://alesund.friskus.com/events/6953cdaf-666b-456a-8278-699075e72604",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "senior"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "sport"
+      ]
+    },
+    {
+      "source": "friskus",
       "source_id": "friskus-b8a9b9e9-7c31-41a6-999e-feadc54176d4-b732cff7-cba8-4a7e-b276-bb965a431ea9",
       "title": "Strikkekafe kvar tysdag 12-15",
       "start_at": "2026-12-29T12:00:00",
@@ -3746,6 +3651,26 @@
       "category_ids": [
         "konsert"
       ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-28b10f66-dbb2-4b34-9f50-238530aa24d5",
+      "title": "Vil du hjelpe personer berørt av kreft?",
+      "start_at": "2024-02-08",
+      "end_at": "2027-12-31",
+      "is_free": true,
+      "location_name": "Vi har ikke egne lokaler i Ålesund",
+      "address": "Vi har ikke egne lokaler i Ålesund",
+      "city": "Ålesund",
+      "organizer": "Kreftforeningen",
+      "image_url": "https://ucarecdn.com/00920590-3bfb-40c1-b480-5d52aad6da65/-/crop/1181x322/0,103/-/preview/",
+      "url": "https://alesund.friskus.com/events/28b10f66-dbb2-4b34-9f50-238530aa24d5",
+      "tags": [],
+      "age_groups": [
+        "senior"
+      ],
+      "is_recurring": false,
+      "category_ids": []
     },
     {
       "source": "friskus",
@@ -17308,34 +17233,10 @@
     },
     {
       "source": "friskus",
-      "source_id": "friskus-618ff1e9-a42c-43dd-8fa5-2bbde8949263",
-      "title": "Julaftangudsteneste i Indre Sula kyrkje kl. 14.00",
-      "start_at": "2026-12-24T14:00:00",
-      "end_at": "2026-12-24T15:00:00",
-      "is_free": true,
-      "location_name": "Indre Sula kyrkje",
-      "address": "Indre Sula kyrkje",
-      "city": "Sula",
-      "organizer": "Sula sokn",
-      "image_url": "https://ucarecdn.com/064f2107-b161-4676-9674-3735a7e7ef5e/-/crop/1108x302/1,0/-/preview/",
-      "url": "https://alesund.friskus.com/events/618ff1e9-a42c-43dd-8fa5-2bbde8949263",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ba9f529c-387b-4174-a734-a316f8d5612a",
-      "title": "Julaftangudsteneste i Langevåg kyrkje kl. 14.00",
-      "start_at": "2026-12-24T14:00:00",
-      "end_at": "2026-12-24T15:00:00",
+      "source_id": "friskus-11e6d564-1b96-4a3f-92ce-f70a17c81182",
+      "title": "Høgtidsgudsteneste i Langevåg kyrkje kl. 11.00",
+      "start_at": "2026-12-25T11:00:00",
+      "end_at": "2026-12-25T12:00:00",
       "is_free": true,
       "location_name": "Langevåg kyrkje",
       "address": "Råsa 41, 6030 Langevåg, Norge",
@@ -17344,7 +17245,7 @@
       "longitude": 6.204922799999999,
       "organizer": "Sula sokn",
       "image_url": "https://ucarecdn.com/064f2107-b161-4676-9674-3735a7e7ef5e/-/crop/1108x302/1,0/-/preview/",
-      "url": "https://alesund.friskus.com/events/ba9f529c-387b-4174-a734-a316f8d5612a",
+      "url": "https://alesund.friskus.com/events/11e6d564-1b96-4a3f-92ce-f70a17c81182",
       "tags": [],
       "age_groups": [
         "children",
@@ -17358,78 +17259,25 @@
     },
     {
       "source": "friskus",
-      "source_id": "friskus-d27ec1f8-3813-439b-a7a4-5b95307e7dae",
-      "title": "Julaftangudsteneste i Indre Sula kyrkje kl. 15.30",
-      "start_at": "2026-12-24T15:30:00",
-      "end_at": "2026-12-24T16:30:00",
+      "source_id": "friskus-706f346a-b456-4868-96bc-ed63209a60e6",
+      "title": "Nattverdsgudsteneste på Sulatunet kl. 11.00",
+      "start_at": "2026-12-26T11:00:00",
+      "end_at": "2026-12-26T12:00:00",
       "is_free": true,
-      "location_name": "Indre Sula kyrkje",
-      "address": "Indre Sula kyrkje",
+      "location_name": "Sulatunet",
+      "address": "Stadsnesvegen 23, 6030 Langevåg, Norge",
       "city": "Sula",
+      "latitude": 62.4428295,
+      "longitude": 6.188339999999999,
       "organizer": "Sula sokn",
       "image_url": "https://ucarecdn.com/064f2107-b161-4676-9674-3735a7e7ef5e/-/crop/1108x302/1,0/-/preview/",
-      "url": "https://alesund.friskus.com/events/d27ec1f8-3813-439b-a7a4-5b95307e7dae",
+      "url": "https://alesund.friskus.com/events/706f346a-b456-4868-96bc-ed63209a60e6",
       "tags": [],
       "age_groups": [
-        "children",
-        "teenager",
-        "family",
         "senior",
         "pensioner"
       ],
       "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-ec0d5810-9a73-47f2-8993-d5a329cb76f5",
-      "title": "Julaftangudsteneste i Langevåg kyrkje kl. 15.30",
-      "start_at": "2026-12-24T15:30:00",
-      "end_at": "2026-12-24T16:30:00",
-      "is_free": true,
-      "location_name": "Langevåg kyrkje",
-      "address": "Råsa 41, 6030 Langevåg, Norge",
-      "city": "Sula",
-      "latitude": 62.4395725,
-      "longitude": 6.204922799999999,
-      "organizer": "Sula sokn",
-      "image_url": "https://ucarecdn.com/064f2107-b161-4676-9674-3735a7e7ef5e/-/crop/1108x302/1,0/-/preview/",
-      "url": "https://alesund.friskus.com/events/ec0d5810-9a73-47f2-8993-d5a329cb76f5",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-9431fe9b-7d5c-4c8f-9ca1-16e63fa3d8e6-798b6d58-16c5-4bd5-870a-d87d9231777d",
-      "title": "Sula sportsbibliotek",
-      "start_at": "2026-12-24T19:00:00",
-      "end_at": "2026-12-24T22:00:00",
-      "is_free": true,
-      "location_name": "Langevåg",
-      "address": "O.A. Devold-vegen, 6030 Langevåg, Norge",
-      "city": "Sula",
-      "latitude": 62.43986280000001,
-      "longitude": 6.1874416,
-      "organizer": "Sula frivilligsentral",
-      "image_url": "https://ucarecdn.com/2c6fd9b4-08d9-4639-87bb-fe01b5153ffe/-/crop/850x231/0,42/-/preview/",
-      "url": "https://alesund.friskus.com/events/9431fe9b-7d5c-4c8f-9ca1-16e63fa3d8e6",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
       "category_ids": []
     },
     {
@@ -17534,55 +17382,6 @@
         "pensioner"
       ],
       "is_recurring": true,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-11e6d564-1b96-4a3f-92ce-f70a17c81182",
-      "title": "Høgtidsgudsteneste i Langevåg kyrkje kl. 11.00",
-      "start_at": "2026-12-25T11:00:00",
-      "end_at": "2026-12-25T12:00:00",
-      "is_free": true,
-      "location_name": "Langevåg kyrkje",
-      "address": "Råsa 41, 6030 Langevåg, Norge",
-      "city": "Sula",
-      "latitude": 62.4395725,
-      "longitude": 6.204922799999999,
-      "organizer": "Sula sokn",
-      "image_url": "https://ucarecdn.com/064f2107-b161-4676-9674-3735a7e7ef5e/-/crop/1108x302/1,0/-/preview/",
-      "url": "https://alesund.friskus.com/events/11e6d564-1b96-4a3f-92ce-f70a17c81182",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-706f346a-b456-4868-96bc-ed63209a60e6",
-      "title": "Nattverdsgudsteneste på Sulatunet kl. 11.00",
-      "start_at": "2026-12-26T11:00:00",
-      "end_at": "2026-12-26T12:00:00",
-      "is_free": true,
-      "location_name": "Sulatunet",
-      "address": "Stadsnesvegen 23, 6030 Langevåg, Norge",
-      "city": "Sula",
-      "latitude": 62.4428295,
-      "longitude": 6.188339999999999,
-      "organizer": "Sula sokn",
-      "image_url": "https://ucarecdn.com/064f2107-b161-4676-9674-3735a7e7ef5e/-/crop/1108x302/1,0/-/preview/",
-      "url": "https://alesund.friskus.com/events/706f346a-b456-4868-96bc-ed63209a60e6",
-      "tags": [],
-      "age_groups": [
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
       "category_ids": []
     },
     {
@@ -22978,84 +22777,6 @@
         "sport"
       ],
       "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-22059-2026-12-24",
-      "title": "Åpen barnehage",
-      "start_at": "2026-12-24T09:00:00",
-      "end_at": "2026-12-24T15:00:00",
-      "location_name": "Steinbua",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/apen-barnehage/?occurrence=2026-12-24",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-35112-2026-12-24",
-      "title": "Aalesunds Museum er åpent hver dag, hele året!",
-      "start_at": "2026-12-24T10:00:00",
-      "end_at": "2026-12-24T16:00:00",
-      "location_name": "Aalesunds Museum",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/aalesunds-museum-er-apent-hver-dag-hele-aret/?occurrence=2026-12-24",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43013-2026-12-24",
-      "title": "Valeria Duca «Home» – Kunstutstilling på Forum",
-      "start_at": "2026-12-24",
-      "location_name": "Forum Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/valeria-duca-home-kunstutstilling-pa-forum/?occurrence=2026-12-24",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-30716-2026-12-24",
-      "title": "Åpen gård – Borgund Dyreklubb",
-      "start_at": "2026-12-24T12:00:00",
-      "end_at": "2026-12-24T18:00:00",
-      "location_name": "Borgund Dyreklubb",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/apen-gard-borgund-dyreklubb-2/?occurrence=2026-12-24",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-45256-2026-12-24",
-      "title": "Åpen julefeiring i bystyresalen",
-      "start_at": "2026-12-24T16:30:00",
-      "end_at": "2026-12-24T20:00:00",
-      "location_name": "Ålesund rådhus",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/apen-julefeiring-i-bystyresalen/?occurrence=2026-12-24",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
     },
     {
       "source": "bypatrioten",
