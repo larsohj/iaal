@@ -37677,25 +37677,6 @@
     },
     {
       "source": "tikkio",
-      "source_id": "tikkio-eff754c2c7a6f5f5c1e1d16c5b657abd",
-      "title": "Testarrangement ",
-      "description": "<p></p>",
-      "start_at": "2027-01-01T09:00:00+00:00",
-      "end_at": "2027-01-01T11:00:00+00:00",
-      "is_free": true,
-      "location_name": "Tollbugata 2",
-      "city": "Ålesund",
-      "latitude": 62.4750203,
-      "longitude": 6.1536567,
-      "organizer": "Tikkio demokonto",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_7cdd176f24b8372118006803e542c5ee.webp?class=w768",
-      "url": "https://tikkio.com/events/65597-testarrangement",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "tikkio",
       "source_id": "tikkio-a287e23a030e86adfef416eb8882b4f4",
       "title": "Romjulsdans med Steinar Engelbrektson og Sissel Lunde Sundby",
       "description": "<p>Lei av julefred? Finn fram danseskoene og gjør deg klar for en kveld med fengende country- og dansebandmusikk! 💃🕺</p><p>Lørdag 26. desember inviterer vi til romjulsdans med Steinar Engelbrektson og Sissel Lunde Sundby på Quality Hotel™ Ålesund. Med kjente melodier, trekkspill, vokal og rytmer som får dansefoten til å gå, ligger alt til rette for en trivelig kveld med god stemning og ekte danseglede. Samle vennegjengen og bli med på en av årets siste dansekvelder!</p><p>📅 Lørdag 26. desember<br>📍 Quality Hotel™ Ålesund<br>🕗 Dørene åpner: 20.00<br>🎤 Spillestart: 21.00</p><p>Sikre deg billett, og dans julen ut med oss!</p>",
@@ -38056,7 +38037,7 @@
       "source": "tikkio",
       "source_id": "tikkio-289b368230cff6f1aa3fc59234cb0fc1",
       "title": "Quiz med Eirik & Linus // Kaffebaren",
-      "description": "<p>ROMJULSQUIZ MED EIRIK &amp; LINUS!</p><p>Tirsdag 29. desember kl. 20:00 er det igjen klart for romjulsquiz på Kaffebaren!</p><p>I år er det Eirik &amp; Linus som tek styringa, og vi er spente på ka dei he kokt ihop!</p><p>Romjula er perfekt for å samle vennegjengen, treffe kjente fjes og teste kunnskapane etter nokre dagar med julemat og sofasliting.</p><p>Vi satsa på ein kveld med mykje latter, god stemning og litt sunn konkurranse!</p><p>Pris: 100 kr per person</p><p>Maks 8 personar per lag</p><p>Billetter kjøpast på Tikkio. Husk å skrive kva lagnavn du hører til i deltakarnotatet når du kjøper billett, slik at vi får registrert laga riktig!</p><p>Quizstart kl. 20:00!</p>",
+      "description": "<p>ROMJULSQUIZ MED EIRIK &amp; LINUS!</p><p>2 LEDIGE BORD! Vi har lagt ut 12 ekstra enkeltbilletter på Tikkio.</p><p>Tirsdag 29. desember kl. 20:00 er det igjen klart for romjulsquiz på Kaffebaren!</p><p>I år er det Eirik &amp; Linus som tek styringa, og vi er spente på ka dei he kokt ihop!</p><p>Romjula er perfekt for å samle vennegjengen, treffe kjente fjes og teste kunnskapane etter nokre dagar med julemat og sofasliting.</p><p>Vi satsa på ein kveld med mykje latter, god stemning og litt sunn konkurranse!</p><p>Pris: 100 kr per person</p><p>Maks 6 personar per ekstrabord</p><p>Billetter kjøpast på Tikkio. Husk å skrive kva lagnavn du hører til i deltakarnotatet når du kjøper billett, slik at vi får registrert laga riktig!</p><p>Quizstart kl. 20:00!</p>",
       "start_at": "2026-12-29T17:00:00+00:00",
       "end_at": "2026-12-29T22:00:00+00:00",
       "is_free": false,
@@ -38066,7 +38047,7 @@
       "latitude": 62.3436188,
       "longitude": 5.8463904,
       "organizer": "Kaffebaren Ulsteinvik AS",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_39b2296819d4978f6bde5bda556d74cc.webp?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_2d9407b37efa1a85b6b5682bd5dea17e.webp?class=w768",
       "url": "https://tikkio.com/events/67089-romjuls-kviss-kaffebaren",
       "tags": [],
       "age_groups": [],
@@ -38356,7 +38337,7 @@
       "source_id": "tikkio-695a4baf81ba67489ae1d1b94c78ec8f",
       "title": "UTSOLGT! Øystein Eckhoff MED BAND! // Tredet 2. juledag",
       "description": "<p>2. juledag gjentek vi suksessen frå i fjor med Øystein Eckhoff &amp; Band. Forrige gong vart det stinn brakke og eit kokande liv inne på Tredet. Det ventast stort innrykk i år også, så ver snar og sikre deg billett til ein nydeleg festkveld med mykje kjentfolk, ei pulserande hitparade og rungande allsong. Bandet gler seg enormt til denne kvelden og er klare for å gi alt til det fantastiske Voldapublikumet!</p><p>Billettsalget startar søndag 15.11.2026 kl 21:00</p><p>Vel møtt!</p>",
-      "start_at": "2026-12-26T19:00:00+00:00",
+      "start_at": "2026-12-26T20:00:00+00:00",
       "end_at": "2026-12-27T01:00:00+00:00",
       "is_free": false,
       "price_text": "NOK 270.00",
@@ -38638,8 +38619,7 @@
       "description": "<p>VaksenDisko 2. juledag!</p><p>Dørene åpner: 20.00<br>Arrangementsstart: 22.00<br>Aldersgrense: 20 år<br>Bill. pris: 220kr + avg. (begrenset antall på forhåndssalg, resten selges i døra)</p><p>Det finst berre éin VaksenDisko! Igjen runger vi jula ut, med utvida heimefest på Tankstelle. Kanskje finn du ein gammal ven, kanskje finn du kjærleiken.Vi garanterer at du vil sjå (laser)lyset, vi lovar tung bass og ein liten bit Berlin – midt i Molde!<br><br></p>",
       "start_at": "2026-12-26T19:00:00+00:00",
       "end_at": "2026-12-27T01:00:00+00:00",
-      "is_free": false,
-      "price_text": "NOK 232.00",
+      "is_free": true,
       "location_name": "Die Tankstelle",
       "city": "Ålesund",
       "latitude": 62.7366654,
@@ -39072,26 +39052,6 @@
     },
     {
       "source": "tikkio",
-      "source_id": "tikkio-78c8ed2aba310054b76375bbb53ae280",
-      "title": "Kordfløyel // Fuzzy Molde",
-      "description": "<p></p>",
-      "start_at": "2026-12-26T18:00:00+00:00",
-      "end_at": "2026-12-26T20:30:00+00:00",
-      "is_free": false,
-      "price_text": "NOK 325.00",
-      "location_name": "Fuzzy Molde",
-      "city": "Ålesund",
-      "latitude": 62.7402591,
-      "longitude": 7.1808245,
-      "organizer": "Skeid Samvirkelag",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_33379fcb4e24933393a46d1d5f2d7eab.webp?class=w768",
-      "url": "https://tikkio.com/events/66385-kordfloyel-fuzzy-molde",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "tikkio",
       "source_id": "tikkio-8cdfbf7e4f059f89e30f60d9b18a4c1c",
       "title": "Julefest på Gamlefabrikken",
       "description": "<p>Den tradisjonelle julefesten er tilbake i Gamlefabrikken!<br>Dørene opnar kl. 2000<br>Klubben held liv i Kafe1890 utover kvelden med god musikk<br>Det blir sjølvsagt, og i god tradisjon, lynlotteri</p>",
@@ -39356,7 +39316,8 @@
       "image_url": "https://storage.googleapis.com/pim-ambio.appspot.com/clients%2F99quJPhXUw0ZIcexLfYv%2Fproductions%2F49424%2Fweb-square.webp?version=cdmyRmjIXUy1+/iBMzUT/g==",
       "url": "https://www.parkenkulturhus.no/program/49424-the-show-must-go-on/",
       "tags": [
-        "konsert"
+        "konsert",
+        "få billetter igjen"
       ],
       "age_groups": [],
       "is_recurring": false
@@ -41872,358 +41833,6 @@
     }
   ],
   "odeon": [
-    {
-      "source": "odeon",
-      "source_id": "odeon-ff510010-b2f0-444e-bbf3-d8f205112896",
-      "title": "ViQueens",
-      "start_at": "2026-12-26T12:30:00Z",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
-      "url": "https://www.odeonkino.no/film/viqueens/",
-      "tags": [
-        "familiefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-ce80bd71-96f4-434b-91ff-8271bc80c43c",
-      "title": "Bukkene Bruse drar til syden",
-      "start_at": "2026-12-26T13:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e3e34d6fc431450cb0a78720334e2feb.jpg?w=1440&version=823C642EB4F7247B9CC7F76B63BE509A",
-      "url": "https://www.odeonkino.no/film/bukkene-bruse-drar-til-syden/",
-      "tags": [
-        "isense",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-5232d810-dbbf-4a9f-9c8c-bb0af284af0e",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-26T13:15:00Z",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-19453fe0-4ef2-4a03-80bd-c711ff911601",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-26T13:45:00Z",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-c9d738fd-1145-4c2c-b90a-ed774ae16af0",
-      "title": "Jumanji: Open World",
-      "start_at": "2026-12-26T13:45:00Z",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0972cb2d2bac45a69f352186ba48517e.jpg?w=1440&version=4CED0E64BBB44C8CFC92830A0334A209",
-      "url": "https://www.odeonkino.no/film/jumanji-open-world/",
-      "tags": [
-        "luxe",
-        "action",
-        "eventyr",
-        "komedie"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-095cea4c-c33c-4b2c-bcd8-ada22c6b00c9",
-      "title": "Bukkene Bruse drar til syden",
-      "start_at": "2026-12-26T14:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e3e34d6fc431450cb0a78720334e2feb.jpg?w=1440&version=823C642EB4F7247B9CC7F76B63BE509A",
-      "url": "https://www.odeonkino.no/film/bukkene-bruse-drar-til-syden/",
-      "tags": [
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-235edf87-2731-475a-9657-bfa992f2b2c7",
-      "title": "ViQueens",
-      "start_at": "2026-12-26T14:45:00Z",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
-      "url": "https://www.odeonkino.no/film/viqueens/",
-      "tags": [
-        "familiefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-e9d4c3dd-97f8-460e-8513-7f41267f243c",
-      "title": "Bukkene Bruse drar til syden",
-      "start_at": "2026-12-26T15:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e3e34d6fc431450cb0a78720334e2feb.jpg?w=1440&version=823C642EB4F7247B9CC7F76B63BE509A",
-      "url": "https://www.odeonkino.no/film/bukkene-bruse-drar-til-syden/",
-      "tags": [
-        "isense",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-97e5aa78-8e2e-440e-ab70-238641b2c1b1",
-      "title": "Jumanji: Open World",
-      "start_at": "2026-12-26T16:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0972cb2d2bac45a69f352186ba48517e.jpg?w=1440&version=4CED0E64BBB44C8CFC92830A0334A209",
-      "url": "https://www.odeonkino.no/film/jumanji-open-world/",
-      "tags": [
-        "action",
-        "eventyr",
-        "komedie"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-8b57bc34-3035-4ed0-9d5a-640d6fb22190",
-      "title": "Wicker",
-      "start_at": "2026-12-26T16:30:00Z",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/26d17e294e6448629c5875335a9dfc94.jpg?w=1440&version=6603AE9C5E895A0F96D0E86FD35A1D88",
-      "url": "https://www.odeonkino.no/film/wicker/",
-      "tags": [
-        "luxe",
-        "komedie",
-        "fantasy",
-        "romantikk",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-bebec30e-3a93-4c63-a3c6-106057e723e1",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-26T16:30:00Z",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-d8256aab-8b49-48db-8873-926f1655150d",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "start_at": "2026-12-26T16:55:00Z",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
-      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
-      "tags": [
-        "luxe",
-        "action",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-8918ba2c-d0c4-41d7-9f15-24bfe3f4f12a",
-      "title": "ViQueens",
-      "start_at": "2026-12-26T17:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
-      "url": "https://www.odeonkino.no/film/viqueens/",
-      "tags": [
-        "familiefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-dad841a7-3a43-4609-8c57-41d82fea6ef9",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-26T17:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-93086c47-f390-4003-9597-7cce51239028",
-      "title": "Jumanji: Open World",
-      "start_at": "2026-12-26T18:45:00Z",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0972cb2d2bac45a69f352186ba48517e.jpg?w=1440&version=4CED0E64BBB44C8CFC92830A0334A209",
-      "url": "https://www.odeonkino.no/film/jumanji-open-world/",
-      "tags": [
-        "action",
-        "eventyr",
-        "komedie"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-465a0a38-6356-4e8d-bb44-92d0d054f20a",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "start_at": "2026-12-26T19:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
-      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
-      "tags": [
-        "luxe",
-        "action",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-5393ebf5-623e-4b36-9c9b-ee6d45bf1dce",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-26T19:20:00Z",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-c6edd52f-2ccf-4fa6-8595-71aac1be9b4a",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-26T19:45:00Z",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-58f2d68d-c8fe-4c11-bb86-140808d9e4e9",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-26T20:15:00Z",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-70228ef2-c8ae-41eb-a445-0596f2510a61",
-      "title": "I Play Rocky",
-      "start_at": "2026-12-26T20:15:00Z",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/02e6e74dfba54da8aff3770c7b16787e.jpg?w=1440&version=C6763C66F22C777F048ADD30390AAB89",
-      "url": "https://www.odeonkino.no/film/i-play-rocky/",
-      "tags": [
-        "luxe",
-        "drama",
-        "biografi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
     {
       "source": "odeon",
       "source_id": "odeon-2ec4be0b-ac3e-42b7-a0d7-f8df993511dd",
