@@ -23820,28 +23820,6 @@
     },
     {
       "source": "friskus",
-      "source_id": "friskus-706f346a-b456-4868-96bc-ed63209a60e6",
-      "title": "Nattverdsgudsteneste på Sulatunet kl. 11.00",
-      "start_at": "2026-12-26T10:00:00+0000",
-      "end_at": "2026-12-26T11:00:00+0000",
-      "is_free": true,
-      "location_name": "Sulatunet",
-      "address": "Stadsnesvegen 23, 6030 Langevåg, Norge",
-      "city": "Sula",
-      "latitude": 62.4428295,
-      "longitude": 6.188339999999999,
-      "organizer": "Sula sokn",
-      "image_url": "https://ucarecdn.com/064f2107-b161-4676-9674-3735a7e7ef5e/-/crop/1108x302/1,0/-/preview/",
-      "url": "https://alesund.friskus.com/events/706f346a-b456-4868-96bc-ed63209a60e6",
-      "tags": [],
-      "age_groups": [
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false
-    },
-    {
-      "source": "friskus",
       "source_id": "friskus-9431fe9b-7d5c-4c8f-9ca1-16e63fa3d8e6-f15be7b3-417a-4668-a523-2966a2d8b1b8",
       "title": "Sula sportsbibliotek",
       "start_at": "2024-02-26T18:00:00+0000",
@@ -38058,7 +38036,7 @@
       "source": "tikkio",
       "source_id": "tikkio-bebf3d8445628a0def5011897a7dbd47",
       "title": "Romjulsquiz // Kaffebaren Ulsteinvik ",
-      "description": "<p>ROMJULSQUIZ PÅ KAFFEBAREN – 27.12!</p><p>Ein ekte romjulstradisjon! Stappfullt kvart år, høg stemning og alltid nokon som trur dei kan mykje meir enn dei faktisk kan.</p><p>Som alltid er det vår eminente Werner Brandal som står for quizen, så kvaliteten er sikra!</p><p>Pris: 100 kr per person</p><p>Maks 8 personar per lag</p><p>Billetter kjøpast på Tikkio. Husk å skrive kva lagnavn du hører til i deltakarnotatet når du kjøper billett, slik at vi får registrert laga riktig!</p><p>Quizstart kl. 20:00!</p><p>Ver tidleg ute – her blir det fort fullt!</p>",
+      "description": "<p>ROMJULSQUIZ PÅ KAFFEBAREN – 27.12!</p><p>Ein ekte romjulstradisjon! Stappfullt kvart år, høg stemning og alltid nokon som trur dei kan mykje meir enn dei faktisk kan.</p><p>Som alltid er det vår eminente Werner Brandal som står for quizen, så kvaliteten er sikra!</p><p>Pris: 100 kr per person</p><p>Maks 6 personar per lag ved nye påmeldingar. Allereie avtalte større lag beheld plassane sine.</p><p>Billetter kjøpast på Tikkio. Husk å skrive kva lagnavn du hører til i deltakarnotatet når du kjøper billett, slik at vi får registrert laga riktig!</p><p>Quizstart kl. 20:00!</p><p>Ver tidleg ute – her blir det fort fullt!</p>",
       "start_at": "2026-12-27T19:00:00+00:00",
       "end_at": "2026-12-27T22:00:00+00:00",
       "is_free": false,
@@ -39186,7 +39164,7 @@
       "latitude": 62.577801,
       "longitude": 7.7922426,
       "organizer": "VOKSENKLUBBEN ISFJORDEN",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-1.jpeg?class=w768",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/images/tikkio-placeholder-3.jpeg?class=w768",
       "url": "https://tikkio.com/events/67507-2dagdans-2026",
       "tags": [],
       "age_groups": [],
@@ -41894,177 +41872,6 @@
     }
   ],
   "odeon": [
-    {
-      "source": "odeon",
-      "source_id": "odeon-3e1dfb1e-c3a7-4b92-b3b2-30fa1278d9fb",
-      "title": "Bukkene Bruse drar til syden",
-      "start_at": "2026-12-26T09:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e3e34d6fc431450cb0a78720334e2feb.jpg?w=1440&version=823C642EB4F7247B9CC7F76B63BE509A",
-      "url": "https://www.odeonkino.no/film/bukkene-bruse-drar-til-syden/",
-      "tags": [
-        "isense",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-66c33991-79f9-4c47-80cc-9591960248e8",
-      "title": "Angry Birds 3",
-      "start_at": "2026-12-26T09:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/43e99abf94a24825a59765991376b505.jpg?w=1440&version=26339A7ADF983AAFD10CF8C5F05700C1",
-      "url": "https://www.odeonkino.no/film/angry-birds-3/",
-      "tags": [
-        "luxe",
-        "animasjon",
-        "familiefilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-dc3cf2ee-eecc-4f6a-82ef-8e4a03d13704",
-      "title": "Julenissens verksted",
-      "start_at": "2026-12-26T09:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/2a6905b1dd1a409ba3a3769ecbe57412.jpg?w=1440&version=22D1CDB3AFFAC866E822ECD6E7D4E950",
-      "url": "https://www.odeonkino.no/film/julenissens-verksted/",
-      "tags": [
-        "luxe",
-        "familiefilm",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-65ff2283-b0c8-41f9-be0c-b809aa708e03",
-      "title": "Bukkene Bruse drar til syden",
-      "start_at": "2026-12-26T10:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e3e34d6fc431450cb0a78720334e2feb.jpg?w=1440&version=823C642EB4F7247B9CC7F76B63BE509A",
-      "url": "https://www.odeonkino.no/film/bukkene-bruse-drar-til-syden/",
-      "tags": [
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-a0e49ed4-1a14-4003-9585-e92effc8d673",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-26T10:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-09911d70-9b14-497b-b792-c495143b76c8",
-      "title": "ViQueens",
-      "start_at": "2026-12-26T10:10:00Z",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
-      "url": "https://www.odeonkino.no/film/viqueens/",
-      "tags": [
-        "familiefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-3f66f5c1-fc88-4661-bf16-744faf1f7c99",
-      "title": "Jumanji: Open World",
-      "start_at": "2026-12-26T11:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0972cb2d2bac45a69f352186ba48517e.jpg?w=1440&version=4CED0E64BBB44C8CFC92830A0334A209",
-      "url": "https://www.odeonkino.no/film/jumanji-open-world/",
-      "tags": [
-        "luxe",
-        "action",
-        "eventyr",
-        "komedie"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-da8c7fea-2214-4d0a-a671-4688568cafa1",
-      "title": "Bukkene Bruse drar til syden",
-      "start_at": "2026-12-26T11:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e3e34d6fc431450cb0a78720334e2feb.jpg?w=1440&version=823C642EB4F7247B9CC7F76B63BE509A",
-      "url": "https://www.odeonkino.no/film/bukkene-bruse-drar-til-syden/",
-      "tags": [
-        "isense",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-e68dd97c-633c-49ee-80cf-efaf159d1079",
-      "title": "Angry Birds 3",
-      "start_at": "2026-12-26T11:20:00Z",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/43e99abf94a24825a59765991376b505.jpg?w=1440&version=26339A7ADF983AAFD10CF8C5F05700C1",
-      "url": "https://www.odeonkino.no/film/angry-birds-3/",
-      "tags": [
-        "luxe",
-        "animasjon",
-        "familiefilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-e669ac90-448c-49c0-b6f7-557f425216a1",
-      "title": "Bukkene Bruse drar til syden",
-      "start_at": "2026-12-26T12:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e3e34d6fc431450cb0a78720334e2feb.jpg?w=1440&version=823C642EB4F7247B9CC7F76B63BE509A",
-      "url": "https://www.odeonkino.no/film/bukkene-bruse-drar-til-syden/",
-      "tags": [
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
     {
       "source": "odeon",
       "source_id": "odeon-ff510010-b2f0-444e-bbf3-d8f205112896",
