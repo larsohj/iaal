@@ -1,34 +1,8 @@
 {
-  "generated_at": "2026-12-26T21:55:20.165779+00:00",
-  "total": 1361,
+  "generated_at": "2026-12-27T05:49:46.260532+00:00",
+  "total": 1356,
   "failed_sources": [],
   "events": [
-    {
-      "source": "friskus",
-      "source_id": "friskus-869529c2-eb1c-4f58-93da-a3f804fd9f6c",
-      "title": "Romjulsdans Gomerhuset, Skodje",
-      "start_at": "2026-12-26T21:00:00",
-      "end_at": "2026-12-27T02:00:00",
-      "is_free": false,
-      "location_name": "Gomerhuset",
-      "address": "Stadionvegen 25, 6260 Skodje, Norge",
-      "city": "Ålesund",
-      "latitude": 62.5043392,
-      "longitude": 6.6770214,
-      "organizer": "Skodje Blandakor",
-      "image_url": "https://ucarecdn.com/7adffde5-60b9-4a0b-8427-e0adbf3dc737/-/crop/1886x403/36,0/-/preview/",
-      "url": "https://alesund.friskus.com/events/869529c2-eb1c-4f58-93da-a3f804fd9f6c",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
     {
       "source": "friskus",
       "source_id": "friskus-stikk-ut-vinter-2026-12-01-ålesund",
@@ -20323,27 +20297,6 @@
     },
     {
       "source": "tikkio",
-      "source_id": "tikkio-bcae517d561b4e3eefebd4b2aec8f313",
-      "title": "KLUBB 2. juledag // Terminalen",
-      "description": "<p>Andre juledag er Luis Salto tilbake på Terminalen!</p><p>I fjor gikk billettene fortere enn ribba på julaften, så denne gangen lønner det seg å være tidlig ute.</p><p>Finn frem nisselua, børst snøen av sleden og ta turen innom. Luis Salto tar seg av musikken, og vi står for julestemningen.</p><p>Lørdag 26. desember<br>Dørene åpner kl. 22:00<br>CC: 250 kr<br>ID: 20 år</p>",
-      "start_at": "2026-12-26T22:00:00",
-      "end_at": "2026-12-27T02:30:00",
-      "is_free": false,
-      "price_text": "NOK 250.00",
-      "location_name": "Terminalen",
-      "city": "Ålesund",
-      "latitude": 62.4702872,
-      "longitude": 6.1533313,
-      "organizer": "Terminalen Byscene",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_d35c036c2cf931c98f6573d4540fdcb2.webp?class=w768",
-      "url": "https://tikkio.com/events/67508-klubb-2-juledag-terminalen",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "tikkio",
       "source_id": "tikkio-85dd3c1facc869f34b9eb3e79a3cd675",
       "title": "Utsolgt! Vassendgutane // Terminalen Byscene",
       "description": "<p>Romjulskonsert med Vassendgutane på Terminalen!</p><p>Tradisjonen fortsetter! 27. desember er Vassendgutane tilbake på Terminalen med 100 % live festcountry. Forvent råning, ungkarer, hjortejakt og slagerne Granada, Ungkar med Dobbelseng og Longt Inne I En Fjord. Dette blir en helaften med allsang, energi og fest – akkurat slik romjula skal være!</p><p>Sikre deg billett – det blir utsolgt!</p><hr><p>VASSENDGUTANE – 30-ÅRS JUBILEUMSTURNÉ!</p><p>I 30 år har Vassendgutane levert fest, allsang og uforglemmelige konsertopplevelser over hele landet, nå reiser de ut på 30-års jubileumsturné!</p><p>Forvent en kveld fylt med publikumsfavoritter, god stemning og den helt spesielle energien som har gjort Vassendgutane til et av Norges mest folkekjære liveband. Enten du har fulgt dem siden starten eller oppdaget dem nylig, ligger alt til rette for en skikkelig festkveld.</p><p>Bli med og feir 30 år med Vassendgutane – en kveld med allsang, festcountry og minner for livet!</p>",
@@ -20872,29 +20825,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "tikkio",
-      "source_id": "tikkio-a287e23a030e86adfef416eb8882b4f4",
-      "title": "Romjulsdans med Steinar Engelbrektson og Sissel Lunde Sundby",
-      "description": "<p>Lei av julefred? Finn fram danseskoene og gjør deg klar for en kveld med fengende country- og dansebandmusikk! 💃🕺</p><p>Lørdag 26. desember inviterer vi til romjulsdans med Steinar Engelbrektson og Sissel Lunde Sundby på Quality Hotel™ Ålesund. Med kjente melodier, trekkspill, vokal og rytmer som får dansefoten til å gå, ligger alt til rette for en trivelig kveld med god stemning og ekte danseglede. Samle vennegjengen og bli med på en av årets siste dansekvelder!</p><p>📅 Lørdag 26. desember<br>📍 Quality Hotel™ Ålesund<br>🕗 Dørene åpner: 20.00<br>🎤 Spillestart: 21.00</p><p>Sikre deg billett, og dans julen ut med oss!</p>",
-      "start_at": "2026-12-26T20:00:00",
-      "end_at": "2026-12-27T01:00:00",
-      "is_free": false,
-      "price_text": "NOK 380.00",
-      "location_name": "Quality Hotel Ålesund",
-      "city": "Ålesund",
-      "latitude": 62.4756342,
-      "longitude": 6.155319,
-      "organizer": "Quality Hotel™",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_250a852fcb2b4ea11de997d49b6835be.webp?class=w768",
-      "url": "https://tikkio.com/events/66898-romjulsdans-med-steinar-engelbrektson-og-sissel-lunde-sundby",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
     },
     {
       "source": "tikkio",
@@ -22681,36 +22611,6 @@
       "category_ids": [
         "kultur",
         "sport"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-28717-2026-12-26",
-      "title": "Helgeprogram i Atlanterhavsparken – akvarium og vitensenter",
-      "start_at": "2026-12-26",
-      "location_name": "Atlanterhavsparken Akvarium og Vitensenter",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/helgeprogram-i-atlanterhavsparken-akvarium-og-vitensenter-2/?occurrence=2026-12-26",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43013-2026-12-26",
-      "title": "Valeria Duca «Home» – Kunstutstilling på Forum",
-      "start_at": "2026-12-26",
-      "location_name": "Forum Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/valeria-duca-home-kunstutstilling-pa-forum/?occurrence=2026-12-26",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
       ],
       "end_at": null
     },
