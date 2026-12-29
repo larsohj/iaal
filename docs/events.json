@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T22:34:04.916326+00:00",
-  "total": 1291,
+  "generated_at": "2026-12-29T07:11:52.768278+00:00",
+  "total": 1289,
   "failed_sources": [],
   "events": [
     {
@@ -21386,28 +21386,6 @@
     },
     {
       "source": "tikkio",
-      "source_id": "tikkio-b5cbe7b8f1e7140b62cd0d15380e78e2",
-      "title": "Quiz & musikkbingo med Iselin & Stig Erik",
-      "description": "<ol start=\"28\"><li><p>Desember blir det romjulsmoro med årets siste Quiz og Musikkbingo!</p></li></ol><p>Kom og test kunnskapen og hellet med Iselin og Stig Erik! De utfordrer de små grå med quiz om alt mulig rart og alltid med en liten vri, før de avslutter med musikkbingo der det er hæla i taket og tenna i tapeten! Vi lover premier og absolutt stemningsgaranti! 💃🕺</p><p>Dørene åpner kl 18</p><p>Quiz start kl 19.30</p><p>Kjøkkenet er åpent til kl 22.</p><p>Baren er åpen til kl 24.00… fordi det faktisk er en hverdag…</p>",
-      "start_at": "2026-12-28T18:00:00",
-      "end_at": "2026-12-29T00:00:00",
-      "is_free": true,
-      "location_name": "Rorbua under Vegsundbroa ",
-      "city": "Sula",
-      "latitude": 62.4315995,
-      "longitude": 6.3564497,
-      "organizer": "Fole Festlig Rorbua",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_09fa2ba43cd091d26be3e4e7331e1693.jpeg?class=w768",
-      "url": "https://tikkio.com/events/68106-quiz-musikkbingo-med-iselin-stig-erik",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "tikkio",
       "source_id": "tikkio-ad3054e6f9e7f4d6aefa19b4a79f153a",
       "title": "Fole Festlig Strikkehelg",
       "description": "<p>Fredag 05.02 og Lørdag 06.02 blir det Strikkehelg på Rorbua🤩</p><p>Fredag kl 17.00-24</p><p>(Inkluderer kaffe &amp; kake pause,samt brennsnut med godt brød utpå kvelden.</p><p>*drikke handler hver enkelt i baren.</p><p>Lørdag kl 12-24</p><p>(Inkluderer kaffe&amp;kake pause, god lunsj, buffet, dessert og salt snacks)</p><p>*drikke handler hver enkelt i baren.</p><p>Lørdag fra kl 12-16, vil her også bli utstillere tilstede med garn, utstyr, kompetanse og tilbud.</p>",
@@ -22889,22 +22867,6 @@
       "category_ids": [
         "kultur",
         "sport"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43013-2026-12-28",
-      "title": "Valeria Duca «Home» – Kunstutstilling på Forum",
-      "start_at": "2026-12-28",
-      "location_name": "Forum Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/valeria-duca-home-kunstutstilling-pa-forum/?occurrence=2026-12-28",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
       ],
       "end_at": null
     },
