@@ -1,35 +1,8 @@
 {
-  "generated_at": "2026-12-29T20:03:48.556269+00:00",
-  "total": 1486,
+  "generated_at": "2026-12-30T06:32:09.557887+00:00",
+  "total": 1476,
   "failed_sources": [],
   "events": [
-    {
-      "source": "friskus",
-      "source_id": "friskus-b2b3b364-5588-4cfb-a7bf-7bdd7d248c0e",
-      "title": "JULEJAZZ 26",
-      "start_at": "2026-12-29T19:00:00",
-      "end_at": "2026-12-30T01:00:00",
-      "is_free": false,
-      "location_name": "Fabrikken Kulturscene",
-      "address": "Molovegen 22, 6004 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.4733509,
-      "longitude": 6.1456947,
-      "organizer": "Jazzsirkelen 04",
-      "image_url": "https://ucarecdn.com/bb404f45-685f-4eb8-b841-1a015752d1ea/-/crop/1185x620/0,222/-/preview/",
-      "url": "https://alesund.friskus.com/events/b2b3b364-5588-4cfb-a7bf-7bdd7d248c0e",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
-    },
     {
       "source": "friskus",
       "source_id": "friskus-fb482108-e841-4933-856c-6ea9de65b87c",
@@ -26165,27 +26138,6 @@
     },
     {
       "source": "tikkio",
-      "source_id": "tikkio-d6dd35cc30fadb417e79509c6241fdfb",
-      "title": "Singeltreff Ålesund romjulsfest 30 - 45 år",
-      "description": "<p>Bypatrioten gjentar den store suksessen med eget Singeltreff i romjulen. Bor du vekke og skal hjem i jula, eller har du bare lyst å være sammen med andre? Da kan denne møteplassen være stedet for deg! – Ta sjansen! Kom alene, ta med deg en god venn, en nabo, eller ei søster og kom.</p><p> Vi er nemlig klare med det 12. arrangementet i rekken og Singeltreffet har blitt en sosial møteplass, der du i trygge rammer treffer hyggelige mennesker på en ny måte.</p><p> - Bonusen kan fort bli både en ny date og kjæreste, sier prosjektleder Anette Lied Krumsvik som legger til at dette først og fremst handler om det å gå ut av komfortsonen for å møte andre.</p><p> – Alle som kommer denne kvelden kjenner på det samme, og vi lover deg at det går kun minutter før du kjenner at du er på trygg grunn, sier hun om kvelden med en rekke hyggelige aktiviteter.</p><p> - Vi kjører på med speeddate, singelbingo, mingling, og dryss av romjulsmagi, legger hun til om eventet med anbefalt alder 30-45 år.</p><p> - Den er ikke absolutt grense, men vi holder oss til pluss minus tre år. Det har vi svært god erfaring med, sier hun om det som betyr at du på 29 og 48 kan avgjøre selv.</p><p> - Det kommer an på hvor man er i livet, og det viktige for oss er å samle mennesker som kan møtes for god prat og bare være sammen for å bli kjent, sier hun.</p><p> <strong>Slipper 60 billetter og håper på fullt hus! </strong></p><p><strong> </strong>Fjoråret ble helt utsolgt, og vi sier som vi alltid sier. Her må mannfolkene komme på bana jo fortere jo heller.</p><p> – De er litt avventende, og det er jo veldig dumt når det venter masse flotte damer som ønsker å treffe de. Det har alltid ordnet seg og vi har hatt veldig god balanse, men de er litt trege, ler hun.</p><p><strong>Tid:</strong> tirsdag 29. desember</p><p><strong>Sted:</strong> Thon Hotel Ålesund i Moloveien</p><p><strong>Pris:</strong> 270,- inkluderer velkomstdrink.</p><p>Dørene åpner <strong>19.30</strong> og arrangementet starter<strong> kl. 20.00 presis. </strong></p><p> Varer til kl. 23.00 (Hotellbaren er åpen om dere ønsker å være lengre)</p><p> <strong>Arrangør:</strong> Bypatrioten</p><p><strong>Støttet av:</strong> Sparebank 1 SMN</p>",
-      "start_at": "2026-12-29T19:30:00",
-      "end_at": "2026-12-29T23:00:00",
-      "is_free": false,
-      "price_text": "NOK 270.00",
-      "location_name": "Thon Hotel Ålesund",
-      "city": "Ålesund",
-      "latitude": 62.4731576,
-      "longitude": 6.1514608,
-      "organizer": "Bypatrioten AS",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_ea27392d7af76f9e95ac34d380f8508b.webp?class=w768",
-      "url": "https://tikkio.com/events/67475-singeltreff-alesund-30-45-ar",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "tikkio",
       "source_id": "tikkio-204c0ce734b3748cae579e83ba6585af",
       "title": "Musikkprat med Musikkprisen, panelsamtale med juryen // Terminalen Byscene",
       "description": "<p>KVELDEN FØR FINALEN, 14.JANUAR</p><p>Dagen før finalen inviterer vi alle som er interessert i Musikkbransjen til en essensiell panelsamtale, der jurymedlemmene vil gi råd og tips om den ofte uoversiktlige musikkbransjen.</p><p>Dette blir et event fylt til randen av viktig kunnskap, opplysende samtaler og selvfølgelig underholdning - en unik mulighet for innblikk og forsprang i musikkbransjen.</p><p>En sjanse du ikke bør la gå fra deg!</p><p>Arrangementet er åpent for alle, reserver din plass med en gratisbillett.</p>",
@@ -26696,28 +26648,6 @@
     },
     {
       "source": "tikkio",
-      "source_id": "tikkio-3aba0333c8dda42b93a76068ebd2584c",
-      "title": "Julejazz 26",
-      "description": "<p><strong>Julejazz26</strong> på Fabrikken Kulturscene er årets store høgdepunkt.</p><p>I år stiller Jazzsirkelen med mer program enn noen gang: 2 scener, 6 band, 50 musikere + jam</p><p>Det blir variert program hele kvelden - fra dørene åpner til stengetid.</p><p><strong><u>Artister</u></strong>: Olive Branch, Birth of the Cool, Galemathias, Aalesund Big Band, Recess Riot, Sirkelen Jazz Orchestra + div gjesteartister.</p><p>Kvelden slutter med jam, der lokale og nasjonale, unge og eldre, amatører og profesjonelle musikere møtes til spontant samspill, sang, improvisasjon og morro.</p><p><strong>Dørene åpnes kl 18.30</strong></p><p></p><p><a href=\"https://youtu.be/OX0x74ij9-o\">https://youtu.be/OX0x74ij9-o</a></p><p></p><p></p><p></p><p></p><p></p><p></p>",
-      "start_at": "2026-12-29T18:30:00",
-      "end_at": "2026-12-30T01:00:00",
-      "is_free": true,
-      "location_name": "Fabrikken kulturscene",
-      "city": "Ålesund",
-      "latitude": 62.4733509,
-      "longitude": 6.1456947,
-      "organizer": "JAZZSIRKELEN 04",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_fff050c7f5c71e8d5a303a7893ec728f.webp?class=w768",
-      "url": "https://tikkio.com/events/67806-julejazz-26",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
-    },
-    {
-      "source": "tikkio",
       "source_id": "tikkio-c2e4482c6be6ccb291cbbf0d382ab66b",
       "title": "ÅLESUND LIVE / KARPE / TOBIAS STEN ++",
       "description": "<p>KARPE MED STORKONSERT I ÅLESUND, EN SISTE GANG! ❤️</p><p>Lørdag 19. juni 2027 står Karpe på scenen i Skutvika Havn, og dette blir duoens siste store konsert i Ålesund.</p><p>Denne kvelden gjøres Skutvika Havn om til en spektakulær konsertarena ved sjøen, med Karpe på scenen og Ålesund som kulisse.</p><p>En SISTE stor konsert. <br>Et SISTE minne.</p><p>Ikke gå glipp av den siste mulighet til å oppleve duoen på en stor utendørsscene i Ålesund.<br><br>TOBIAS STEN SOLGTE UT OSLO SPEKTRUM PÅ ÉN TIME - NÅ KOMMER HAN TIL ÅLESUND</p><p>Fredag 18. juni inntar Tobias Sten spektakulære Skutvika havn.</p><p>En av Norges største artister akkurat nå kommer til Ålesund Live for en kveld du ikke vil gå glipp av. Nylig solgte han ut alle billettene til konserten i Oslo Spektrum på én time!</p><p>Kjøper du 2-dagerspass får du med deg både konserten med Tobias Sten fredag og Karpe lørdag! Flere artister annonseres.</p><p>PRAKTISK INFORMASJON</p><p>Det er fri aldersgrense på konserten. Barn under 15 år må være i følge med en voksen. Bruk vergeskjema som du finner på nettsiden vår (<a href=\"http://alesundlive.no\">alesundlive.no</a>) og ta med til inngangen. Det er egne billetter for personer under 18 år.</p><p>Lørdag 19. juni 2027<br>KARPE</p><p>Fredag 18. juni 2027:<br>TOBIAS STEN<br>KJARTAN LAURTIZEN<br>MARIA MENA<br>RAMÓN<br>ZIMMERMANN<br>SEBB OTTESEN<br><br>Skutvika Havn, Ålesund<br>Fri aldersgrense</p><p>Ledsagerbevis er akseptert. Personen med ledsagerbevis kjøper ordinær billett, mens én ledsager får gratis inngang mot fremvisning av gyldig ledsagerbevis.</p><p>Programendringer kan forekomme. Kansellering av artist/band og følgende programendringer vil ikke medføre rett til refusjon av billett. Refusjon gis kun ved avlysning av hele arrangementet. Billettavgiften blir ikke refundert ved avlysning.</p>",
@@ -26883,27 +26813,6 @@
       "organizer": "Borgund Dyreklubb",
       "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_d24dd6213b91235132c9a0a540e742b6.jpg?class=w768",
       "url": "https://tikkio.com/events/68216-arskort-010127-311227",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "tikkio",
-      "source_id": "tikkio-93a79f91da481fa2f7ab21d2423442e1",
-      "title": "Nestunquizen, romjula 2026",
-      "description": "<p>Giske IL inviterer til romjulsquiz</p><p>Nestunquizen i romjula blir 29 desember.</p><p>Dørene åpner kl 19:30, og Quizen starter kl 20.00</p><p>600 kr per bord, maks 6 stk per lag</p><p>Salg av pølser, chips og brus</p><p>Bring your own beer</p><p>Vel møtt!</p>",
-      "start_at": "2026-12-29T19:30:00",
-      "end_at": "2026-12-30T01:00:00",
-      "is_free": false,
-      "price_text": "NOK 600.00",
-      "location_name": "Nestun, Giske Stsdion",
-      "city": "Giske",
-      "latitude": 62.5122909,
-      "longitude": 6.062143,
-      "organizer": "GISKE IL",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_0fc4593863b8f574a0aa599306484874.jpeg?class=w768",
-      "url": "https://tikkio.com/events/68023-nestunquizen-romjula-2026",
       "tags": [],
       "age_groups": [],
       "is_recurring": false,
@@ -28420,36 +28329,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-43013-2026-12-29",
-      "title": "Valeria Duca «Home» – Kunstutstilling på Forum",
-      "start_at": "2026-12-29",
-      "location_name": "Forum Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/valeria-duca-home-kunstutstilling-pa-forum/?occurrence=2026-12-29",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-44046-2026-12-29",
-      "title": "Singeltreff Ålesund, ROMJULSSPESIAL , 30-45 år",
-      "start_at": "2026-12-29T20:00:00",
-      "end_at": "2026-12-29T23:00:00",
-      "location_name": "Thon Hotel Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/singeltreff-alesund-romjulsfest/?occurrence=2026-12-29",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-35112-2026-12-30",
       "title": "Aalesunds Museum er åpent hver dag, hele året!",
       "start_at": "2026-12-30T10:00:00",
@@ -28785,92 +28664,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-5ffd223e-c7d9-4a81-8e77-c505a0162927",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-29T21:30:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "isense",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-74203957-d864-4e3d-bdbf-69f44f954653",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "start_at": "2026-12-29T21:40:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
-      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
-      "tags": [
-        "luxe",
-        "action",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-380ff9f8-af2a-4543-a49f-f8512beaee9e",
-      "title": "I Play Rocky",
-      "start_at": "2026-12-29T21:50:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/02e6e74dfba54da8aff3770c7b16787e.jpg?w=1440&version=C6763C66F22C777F048ADD30390AAB89",
-      "url": "https://www.odeonkino.no/film/i-play-rocky/",
-      "tags": [
-        "luxe",
-        "drama",
-        "biografi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-771c55f3-c4d6-4f80-bcec-6af3ee56fca2",
-      "title": "Jumanji: Open World",
-      "start_at": "2026-12-29T22:15:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0972cb2d2bac45a69f352186ba48517e.jpg?w=1440&version=4CED0E64BBB44C8CFC92830A0334A209",
-      "url": "https://www.odeonkino.no/film/jumanji-open-world/",
-      "tags": [
-        "action",
-        "eventyr",
-        "komedie"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
     },
     {
       "source": "odeon",
