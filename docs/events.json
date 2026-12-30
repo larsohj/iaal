@@ -1,31 +1,8 @@
 {
-  "generated_at": "2026-12-30T06:32:09.557887+00:00",
-  "total": 1476,
+  "generated_at": "2026-12-30T19:37:44.129978+00:00",
+  "total": 1446,
   "failed_sources": [],
   "events": [
-    {
-      "source": "friskus",
-      "source_id": "friskus-fb482108-e841-4933-856c-6ea9de65b87c",
-      "title": "Vi ser etter Frivillige som kan bidra på dagsenter for hjemmeboende personer med demens",
-      "start_at": "2026-06-15",
-      "end_at": "2027-06-18",
-      "is_free": true,
-      "location_name": "Borgundheimen dagsenter",
-      "address": "Borgundgavlen 52, 6015 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46525689999999,
-      "longitude": 6.2317746,
-      "organizer": "Dagplass for personer med demens",
-      "image_url": "https://ucarecdn.com/005dfadf-c7b6-4bb6-ac57-41e06d82142c/friskusdefaultcover1.png",
-      "url": "https://alesund.friskus.com/events/fb482108-e841-4933-856c-6ea9de65b87c",
-      "tags": [],
-      "age_groups": [
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
     {
       "source": "friskus",
       "source_id": "friskus-28b10f66-dbb2-4b34-9f50-238530aa24d5",
@@ -63,6 +40,53 @@
       "url": "https://alesund.friskus.com/events/f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
       "tags": [],
       "age_groups": [
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-fb482108-e841-4933-856c-6ea9de65b87c",
+      "title": "Vi ser etter Frivillige som kan bidra på dagsenter for hjemmeboende personer med demens",
+      "start_at": "2026-06-15",
+      "end_at": "2027-06-18",
+      "is_free": true,
+      "location_name": "Borgundheimen dagsenter",
+      "address": "Borgundgavlen 52, 6015 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46525689999999,
+      "longitude": 6.2317746,
+      "organizer": "Dagplass for personer med demens",
+      "image_url": "https://ucarecdn.com/005dfadf-c7b6-4bb6-ac57-41e06d82142c/friskusdefaultcover1.png",
+      "url": "https://alesund.friskus.com/events/fb482108-e841-4933-856c-6ea9de65b87c",
+      "tags": [],
+      "age_groups": [
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-9cdd3dd8-79de-461f-a6b2-e72e5aaa102f",
+      "title": "Nyttårsbad",
+      "start_at": "2026-12-31T11:30:00",
+      "end_at": "2026-12-31T12:30:00",
+      "is_free": true,
+      "location_name": "Prestefjøra",
+      "address": "Prestøyra Ørskog",
+      "city": "Ålesund",
+      "organizer": "Ørskog Frivilligsentral",
+      "image_url": "https://ucarecdn.com/df29849a-61c3-447e-8ccf-0ceedadd811d/-/crop/1023x279/0,197/-/preview/",
+      "url": "https://alesund.friskus.com/events/9cdd3dd8-79de-461f-a6b2-e72e5aaa102f",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "teenager",
+        "family",
         "senior",
         "pensioner"
       ],
@@ -28329,22 +28353,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-35112-2026-12-30",
-      "title": "Aalesunds Museum er åpent hver dag, hele året!",
-      "start_at": "2026-12-30T10:00:00",
-      "end_at": "2026-12-30T16:00:00",
-      "location_name": "Aalesunds Museum",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/aalesunds-museum-er-apent-hver-dag-hele-aret/?occurrence=2026-12-30",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-43013-2026-12-30",
       "title": "Valeria Duca «Home» – Kunstutstilling på Forum",
       "start_at": "2026-12-30",
@@ -28358,66 +28366,6 @@
         "kultur"
       ],
       "end_at": null
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-30716-2026-12-30",
-      "title": "Åpen gård – Borgund Dyreklubb",
-      "start_at": "2026-12-30T12:00:00",
-      "end_at": "2026-12-30T18:00:00",
-      "location_name": "Borgund Dyreklubb",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/apen-gard-borgund-dyreklubb-2/?occurrence=2026-12-30",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-44692-2026-12-30",
-      "title": "Dykkernissen til Atlanterhavsparken",
-      "start_at": "2026-12-30T13:00:00",
-      "end_at": "2026-12-30T13:30:00",
-      "location_name": "Atlanterhavsparken Akvarium og Vitensenter",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/dykkernissen-til-atlanterhavsparken/?occurrence=2026-12-30",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-32363-2026-12-30",
-      "title": "Mental Helse Skodje og Ørskog",
-      "start_at": "2026-12-30T17:00:00",
-      "end_at": "2026-12-30T20:30:00",
-      "location_name": "Sommerfuglen Aktivitet",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/mental-helse-skodje-og-orskog/?occurrence=2026-12-30",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-42507-2026-12-30-1798653600",
-      "title": "Brosundet ETTER SEKS – konsert foran peisen",
-      "start_at": "2026-12-30T18:00:00",
-      "end_at": "2026-12-30T20:00:00",
-      "location_name": "Hotel Brosundet",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/brosundet-etter-seks-5-677/?occurrence=2026-12-30&time=1798653600",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "konsert"
-      ]
     },
     {
       "source": "bypatrioten",
@@ -28664,562 +28612,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-23abc902-6cbb-486b-aeb2-c46a61043cdc",
-      "title": "Bukkene Bruse drar til syden",
-      "start_at": "2026-12-30T10:00:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e3e34d6fc431450cb0a78720334e2feb.jpg?w=1440&version=823C642EB4F7247B9CC7F76B63BE509A",
-      "url": "https://www.odeonkino.no/film/bukkene-bruse-drar-til-syden/",
-      "tags": [
-        "isense",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-57c503c3-6c03-4849-afe3-28240be5df4b",
-      "title": "Hexe: det magiske riket",
-      "start_at": "2026-12-30T10:10:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/b86f0e379cb14d4c8bf5b1ee8ded36b4.jpg?w=1440&version=3F6DE4BC51E1ABF2044B1889C6BEF005",
-      "url": "https://www.odeonkino.no/film/hexe-det-magiske-riket/",
-      "tags": [
-        "luxe",
-        "animasjon",
-        "familiefilm",
-        "eventyr",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-56deddc3-64cd-45f6-b8eb-07f41fb0d5a3",
-      "title": "ViQueens",
-      "start_at": "2026-12-30T10:30:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
-      "url": "https://www.odeonkino.no/film/viqueens/",
-      "tags": [
-        "familiefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-ab692752-67d5-492f-87fb-fa18c225c99a",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-30T11:00:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-b0fc5f68-9623-4b55-b317-ef534f3f7af2",
-      "title": "Bukkene Bruse drar til syden",
-      "start_at": "2026-12-30T11:00:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e3e34d6fc431450cb0a78720334e2feb.jpg?w=1440&version=823C642EB4F7247B9CC7F76B63BE509A",
-      "url": "https://www.odeonkino.no/film/bukkene-bruse-drar-til-syden/",
-      "tags": [
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-c8c4511e-6c47-4292-9f93-af0e02410a07",
-      "title": "Angry Birds 3",
-      "start_at": "2026-12-30T11:20:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/43e99abf94a24825a59765991376b505.jpg?w=1440&version=26339A7ADF983AAFD10CF8C5F05700C1",
-      "url": "https://www.odeonkino.no/film/angry-birds-3/",
-      "tags": [
-        "luxe",
-        "animasjon",
-        "familiefilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-cedc85dc-2a38-4404-86cf-d1fe4d089b6e",
-      "title": "Bukkene Bruse drar til syden",
-      "start_at": "2026-12-30T12:00:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e3e34d6fc431450cb0a78720334e2feb.jpg?w=1440&version=823C642EB4F7247B9CC7F76B63BE509A",
-      "url": "https://www.odeonkino.no/film/bukkene-bruse-drar-til-syden/",
-      "tags": [
-        "isense",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-ae474df2-05f9-4f3b-8389-6d0daf626934",
-      "title": "Jumanji: Open World",
-      "start_at": "2026-12-30T12:45:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0972cb2d2bac45a69f352186ba48517e.jpg?w=1440&version=4CED0E64BBB44C8CFC92830A0334A209",
-      "url": "https://www.odeonkino.no/film/jumanji-open-world/",
-      "tags": [
-        "luxe",
-        "action",
-        "eventyr",
-        "komedie"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-d6501d53-9d4c-456f-8fee-4249bdd468e4",
-      "title": "ViQueens",
-      "start_at": "2026-12-30T12:50:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
-      "url": "https://www.odeonkino.no/film/viqueens/",
-      "tags": [
-        "familiefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-5eafa692-89be-4ef4-9723-2df814cc1e2d",
-      "title": "Bukkene Bruse drar til syden",
-      "start_at": "2026-12-30T13:00:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e3e34d6fc431450cb0a78720334e2feb.jpg?w=1440&version=823C642EB4F7247B9CC7F76B63BE509A",
-      "url": "https://www.odeonkino.no/film/bukkene-bruse-drar-til-syden/",
-      "tags": [
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-ed6db956-494f-4c48-9c51-a9d35c46801f",
-      "title": "Angry Birds 3",
-      "start_at": "2026-12-30T13:40:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/43e99abf94a24825a59765991376b505.jpg?w=1440&version=26339A7ADF983AAFD10CF8C5F05700C1",
-      "url": "https://www.odeonkino.no/film/angry-birds-3/",
-      "tags": [
-        "luxe",
-        "animasjon",
-        "familiefilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-c192a34c-b389-4b39-88b0-21c08a84a7e5",
-      "title": "Bukkene Bruse drar til syden",
-      "start_at": "2026-12-30T14:00:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e3e34d6fc431450cb0a78720334e2feb.jpg?w=1440&version=823C642EB4F7247B9CC7F76B63BE509A",
-      "url": "https://www.odeonkino.no/film/bukkene-bruse-drar-til-syden/",
-      "tags": [
-        "isense",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-6776c0e6-8d7d-443a-8231-b4ef57d7a2c1",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-30T14:15:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-919380fe-0871-4d5a-a2cb-c9c4aecf4f98",
-      "title": "Bukkene Bruse drar til syden",
-      "start_at": "2026-12-30T15:00:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e3e34d6fc431450cb0a78720334e2feb.jpg?w=1440&version=823C642EB4F7247B9CC7F76B63BE509A",
-      "url": "https://www.odeonkino.no/film/bukkene-bruse-drar-til-syden/",
-      "tags": [
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-f2b41f16-7e62-41d0-b239-03f478abc96b",
-      "title": "ViQueens",
-      "start_at": "2026-12-30T15:10:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
-      "url": "https://www.odeonkino.no/film/viqueens/",
-      "tags": [
-        "familiefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-be7cbc56-7cd7-48e1-9fec-cc1028df6fa6",
-      "title": "Jumanji: Open World",
-      "start_at": "2026-12-30T15:30:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0972cb2d2bac45a69f352186ba48517e.jpg?w=1440&version=4CED0E64BBB44C8CFC92830A0334A209",
-      "url": "https://www.odeonkino.no/film/jumanji-open-world/",
-      "tags": [
-        "luxe",
-        "action",
-        "eventyr",
-        "komedie"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-60a7ce29-eab5-43fe-9a50-6d2d678abdb7",
-      "title": "Bukkene Bruse drar til syden",
-      "start_at": "2026-12-30T16:00:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e3e34d6fc431450cb0a78720334e2feb.jpg?w=1440&version=823C642EB4F7247B9CC7F76B63BE509A",
-      "url": "https://www.odeonkino.no/film/bukkene-bruse-drar-til-syden/",
-      "tags": [
-        "isense",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-77a99dc7-b82a-4b0b-b257-ce1e1b810326",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-30T16:00:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-aa50223b-5cb1-44fa-8df4-bc61363d7fd7",
-      "title": "Jumanji: Open World",
-      "start_at": "2026-12-30T17:00:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0972cb2d2bac45a69f352186ba48517e.jpg?w=1440&version=4CED0E64BBB44C8CFC92830A0334A209",
-      "url": "https://www.odeonkino.no/film/jumanji-open-world/",
-      "tags": [
-        "action",
-        "eventyr",
-        "komedie"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-29c7aa3e-9b50-452e-8e84-a94085afa44e",
-      "title": "ViQueens",
-      "start_at": "2026-12-30T17:30:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
-      "url": "https://www.odeonkino.no/film/viqueens/",
-      "tags": [
-        "familiefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-a17c7240-ec02-4707-8460-1af37d67c496",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-30T17:30:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "luxe",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-23b2aeb4-7e2d-4333-a2d3-a72f4da60aa6",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-30T18:00:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "isense",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-cc1808f2-179e-4ce4-b302-35df2db58953",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "start_at": "2026-12-30T18:15:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
-      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
-      "tags": [
-        "luxe",
-        "action",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-4c0d6e98-14c4-49ce-acde-03a82741584c",
-      "title": "Wicker",
-      "start_at": "2026-12-30T19:20:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/26d17e294e6448629c5875335a9dfc94.jpg?w=1440&version=6603AE9C5E895A0F96D0E86FD35A1D88",
-      "url": "https://www.odeonkino.no/film/wicker/",
-      "tags": [
-        "luxe",
-        "komedie",
-        "fantasy",
-        "romantikk",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-52b9c5ed-bd1f-46f5-a8f8-6e60cd891873",
-      "title": "Jumanji: Open World",
-      "start_at": "2026-12-30T19:50:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0972cb2d2bac45a69f352186ba48517e.jpg?w=1440&version=4CED0E64BBB44C8CFC92830A0334A209",
-      "url": "https://www.odeonkino.no/film/jumanji-open-world/",
-      "tags": [
-        "action",
-        "eventyr",
-        "komedie"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-409389db-363b-4849-901e-d29b9a8d8841",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-30T20:00:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
     },
     {
       "source": "odeon",
