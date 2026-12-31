@@ -38120,6 +38120,26 @@
     },
     {
       "source": "friskus",
+      "source_id": "friskus-oaabHZ-Az3Vks",
+      "title": "Tilrettelagt tur til Taustuhytta i samarbeid med Blindeforbundet Møre og Romsdal",
+      "start_at": "2027-09-19T09:00:00.000000Z",
+      "end_at": "2027-09-19T13:00:00.000000Z",
+      "is_free": true,
+      "location_name": "Grova, Eikrem",
+      "address": "Grova, Eikrem",
+      "city": "Sula",
+      "organizer": "DNT Sunnmøre",
+      "image_url": "https://deltagerfiles.blob.core.windows.net/apistorage/event_title_image_637488",
+      "url": "https://alesund.friskus.com/events/dnt/oaabHZ-Az3Vks",
+      "tags": [
+        "friluftsliv",
+        "tur"
+      ],
+      "age_groups": [],
+      "is_recurring": false
+    },
+    {
+      "source": "friskus",
       "source_id": "friskus-cb765ce4-6205-4627-95c9-32f0215b1e2c-2c3fe943-1a86-4287-8beb-83368b8b65c0",
       "title": "Formiddagstreff",
       "start_at": "2026-01-22T10:00:00+0000",
@@ -42954,6 +42974,26 @@
     },
     {
       "source": "tikkio",
+      "source_id": "tikkio-b44b4876f6e4f1d9192d3e0f38755c38",
+      "title": "Quiz med Kristoffer",
+      "description": "<p></p>",
+      "start_at": "2027-01-15T18:00:00+00:00",
+      "end_at": "2027-01-15T22:59:00+00:00",
+      "is_free": false,
+      "price_text": "NOK 600.00",
+      "location_name": "KaaB Bryggeri",
+      "city": "Ålesund",
+      "latitude": 62.4407847,
+      "longitude": 6.1915121,
+      "organizer": "Kaab Bryggeri",
+      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_87a3c610a7bdfd3928ba2d6196789587.webp?class=w768",
+      "url": "https://tikkio.com/events/68299-quiz-med-kristoffer",
+      "tags": [],
+      "age_groups": [],
+      "is_recurring": false
+    },
+    {
+      "source": "tikkio",
       "source_id": "tikkio-71210b1a2347c8d199dbb04ad93b5958",
       "title": "Ølsmaking på KaaB ",
       "description": "<p></p>",
@@ -43467,26 +43507,6 @@
       "organizer": "Koie Lavvo",
       "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_48bd0d18b39eb27f077c8968a9e23e87.webp?class=w768",
       "url": "https://tikkio.com/events/67040-roar-brekke-standup-show",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "tikkio",
-      "source_id": "tikkio-c7f351f0d9061cd4cf0ff0f9a37e4f89",
-      "title": "Juletrøkk med First Cut, Bausk og Rabagasta",
-      "description": "<p></p>",
-      "start_at": "2026-12-30T19:00:00+00:00",
-      "end_at": "2026-12-31T01:00:00+00:00",
-      "is_free": false,
-      "price_text": "NOK 310.00",
-      "location_name": "Die Kneipe, Gossen",
-      "city": "Ålesund",
-      "latitude": 62.8046786,
-      "longitude": 6.8864981,
-      "organizer": "Kafé Skravl",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_8b025670f42824c14543a77955aac1ff.webp?class=w768",
-      "url": "https://tikkio.com/events/68057-juletrokk-med-first-cut-bausk-og-rabagasta",
       "tags": [],
       "age_groups": [],
       "is_recurring": false
@@ -46352,130 +46372,6 @@
     }
   ],
   "odeon": [
-    {
-      "source": "odeon",
-      "source_id": "odeon-52b9c5ed-bd1f-46f5-a8f8-6e60cd891873",
-      "title": "Jumanji: Open World",
-      "start_at": "2026-12-30T18:50:00Z",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0972cb2d2bac45a69f352186ba48517e.jpg?w=1440&version=4CED0E64BBB44C8CFC92830A0334A209",
-      "url": "https://www.odeonkino.no/film/jumanji-open-world/",
-      "tags": [
-        "action",
-        "eventyr",
-        "komedie"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-409389db-363b-4849-901e-d29b9a8d8841",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-30T19:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-a548c2e7-26c7-4b72-a09c-aeb3674c8ef3",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-30T20:00:00Z",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "luxe",
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-bfaa78e4-35c8-4e8b-badf-83f0e7ca3be9",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-30T20:30:00Z",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "isense",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-65886fb8-1dd2-4ea6-897f-a60096994575",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "start_at": "2026-12-30T20:40:00Z",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
-      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
-      "tags": [
-        "luxe",
-        "action",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-67a747d7-75a5-4518-a36f-2dca428a0ee1",
-      "title": "I Play Rocky",
-      "start_at": "2026-12-30T20:50:00Z",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/02e6e74dfba54da8aff3770c7b16787e.jpg?w=1440&version=C6763C66F22C777F048ADD30390AAB89",
-      "url": "https://www.odeonkino.no/film/i-play-rocky/",
-      "tags": [
-        "luxe",
-        "drama",
-        "biografi"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-e8b07178-e9fb-4c4b-9a04-29153cf96b93",
-      "title": "Jumanji: Open World",
-      "start_at": "2026-12-30T21:30:00Z",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0972cb2d2bac45a69f352186ba48517e.jpg?w=1440&version=4CED0E64BBB44C8CFC92830A0334A209",
-      "url": "https://www.odeonkino.no/film/jumanji-open-world/",
-      "tags": [
-        "action",
-        "eventyr",
-        "komedie"
-      ],
-      "age_groups": [],
-      "is_recurring": false
-    },
     {
       "source": "odeon",
       "source_id": "odeon-34d72e75-56eb-490c-ad94-49d08b41ecf7",
