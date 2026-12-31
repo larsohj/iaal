@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T06:27:14.722314+00:00",
-  "total": 1442,
+  "generated_at": "2026-12-31T19:56:45.030209+00:00",
+  "total": 1430,
   "failed_sources": [],
   "events": [
     {
@@ -19,101 +19,6 @@
       "tags": [],
       "age_groups": [
         "senior"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
-      "title": "Dugnad hele året",
-      "start_at": "2026-11-09",
-      "end_at": "2027-12-31",
-      "is_free": false,
-      "location_name": "Aksla stadion",
-      "address": "Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.47601899999999,
-      "longitude": 6.184220100000001,
-      "organizer": "Aksla Vel",
-      "image_url": "https://ucarecdn.com/1119cf43-d7c5-44cd-a96c-83cbe9b347b6/-/crop/1525x416/0,104/-/preview/",
-      "url": "https://alesund.friskus.com/events/f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
-      "tags": [],
-      "age_groups": [
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-fb482108-e841-4933-856c-6ea9de65b87c",
-      "title": "Vi ser etter Frivillige som kan bidra på dagsenter for hjemmeboende personer med demens",
-      "start_at": "2026-06-15",
-      "end_at": "2027-06-18",
-      "is_free": true,
-      "location_name": "Borgundheimen dagsenter",
-      "address": "Borgundgavlen 52, 6015 Ålesund, Norge",
-      "city": "Ålesund",
-      "latitude": 62.46525689999999,
-      "longitude": 6.2317746,
-      "organizer": "Dagplass for personer med demens",
-      "image_url": "https://ucarecdn.com/005dfadf-c7b6-4bb6-ac57-41e06d82142c/friskusdefaultcover1.png",
-      "url": "https://alesund.friskus.com/events/fb482108-e841-4933-856c-6ea9de65b87c",
-      "tags": [],
-      "age_groups": [
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-9cdd3dd8-79de-461f-a6b2-e72e5aaa102f",
-      "title": "Nyttårsbad",
-      "start_at": "2026-12-31T11:30:00",
-      "end_at": "2026-12-31T12:30:00",
-      "is_free": true,
-      "location_name": "Prestefjøra",
-      "address": "Prestøyra Ørskog",
-      "city": "Ålesund",
-      "organizer": "Ørskog Frivilligsentral",
-      "image_url": "https://ucarecdn.com/df29849a-61c3-447e-8ccf-0ceedadd811d/-/crop/1023x279/0,197/-/preview/",
-      "url": "https://alesund.friskus.com/events/9cdd3dd8-79de-461f-a6b2-e72e5aaa102f",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-43fbfab6-6c15-4ee0-877b-f0fb5511f5d3",
-      "title": "Fellesverket søker frivillige: Vil du være der for ungdommene?",
-      "start_at": "2025-07-21",
-      "end_at": "2026-12-31",
-      "is_free": true,
-      "location_name": "Storgata 25, 6002 Ålesund, Norway",
-      "address": "Storgata 25, 6002 Ålesund, Norway",
-      "city": "Ålesund",
-      "latitude": 62.47438279999999,
-      "longitude": 6.1576276,
-      "organizer": "Fellesverket Dragen",
-      "image_url": "https://ucarecdn.com/86e08a04-1898-4c9e-adc7-b4789057f13b/-/crop/1536x419/0,246/-/preview/",
-      "url": "https://alesund.friskus.com/events/43fbfab6-6c15-4ee0-877b-f0fb5511f5d3",
-      "tags": [],
-      "age_groups": [
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
       ],
       "is_recurring": false,
       "category_ids": []
@@ -1420,6 +1325,29 @@
     },
     {
       "source": "friskus",
+      "source_id": "friskus-fb482108-e841-4933-856c-6ea9de65b87c",
+      "title": "Vi ser etter Frivillige som kan bidra på dagsenter for hjemmeboende personer med demens",
+      "start_at": "2026-06-15",
+      "end_at": "2027-06-18",
+      "is_free": true,
+      "location_name": "Borgundheimen dagsenter",
+      "address": "Borgundgavlen 52, 6015 Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.46525689999999,
+      "longitude": 6.2317746,
+      "organizer": "Dagplass for personer med demens",
+      "image_url": "https://ucarecdn.com/005dfadf-c7b6-4bb6-ac57-41e06d82142c/friskusdefaultcover1.png",
+      "url": "https://alesund.friskus.com/events/fb482108-e841-4933-856c-6ea9de65b87c",
+      "tags": [],
+      "age_groups": [
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
       "source_id": "friskus-02d0d512-2ac3-4f3c-8727-bf9f9b8ecc7d",
       "title": "Juletrefest på Godtemplaren",
       "start_at": "2027-01-02T16:00:00",
@@ -2341,6 +2269,29 @@
         "pensioner"
       ],
       "is_recurring": true,
+      "category_ids": []
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
+      "title": "Dugnad hele året",
+      "start_at": "2026-11-09",
+      "end_at": "2027-12-31",
+      "is_free": false,
+      "location_name": "Aksla stadion",
+      "address": "Ålesund, Norge",
+      "city": "Ålesund",
+      "latitude": 62.47601899999999,
+      "longitude": 6.184220100000001,
+      "organizer": "Aksla Vel",
+      "image_url": "https://ucarecdn.com/1119cf43-d7c5-44cd-a96c-83cbe9b347b6/-/crop/1525x416/0,104/-/preview/",
+      "url": "https://alesund.friskus.com/events/f0cf0e1b-8516-4d9c-9299-aae7f4a67072",
+      "tags": [],
+      "age_groups": [
+        "senior",
+        "pensioner"
+      ],
+      "is_recurring": false,
       "category_ids": []
     },
     {
@@ -24415,6 +24366,167 @@
     },
     {
       "source": "friskus",
+      "source_id": "friskus-53746076-7139-4c8a-9559-bfe46daa3e9f-60425d19-2e31-440c-88bd-5616e53adbea",
+      "title": "Søndagsskule",
+      "start_at": "2027-01-17T11:00:00",
+      "end_at": "2027-01-17T12:00:00",
+      "is_free": true,
+      "location_name": "Langevåg bedehus",
+      "address": "Geilnesvegen",
+      "city": "Sula",
+      "organizer": "Langevåg søndagsskule",
+      "image_url": "https://ucarecdn.com/e7ff5c08-6fa9-48b3-a5f9-01f6b5b66004/-/crop/3024x826/0,922/-/preview/-/resize/x300/",
+      "url": "https://alesund.friskus.com/events/53746076-7139-4c8a-9559-bfe46daa3e9f",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "family"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-53746076-7139-4c8a-9559-bfe46daa3e9f-88d995e8-b7b5-4f1e-811d-b1f47bb605db",
+      "title": "Søndagsskule",
+      "start_at": "2027-01-31T11:00:00",
+      "end_at": "2027-01-31T12:00:00",
+      "is_free": true,
+      "location_name": "Langevåg bedehus",
+      "address": "Geilnesvegen",
+      "city": "Sula",
+      "organizer": "Langevåg søndagsskule",
+      "image_url": "https://ucarecdn.com/e7ff5c08-6fa9-48b3-a5f9-01f6b5b66004/-/crop/3024x826/0,922/-/preview/-/resize/x300/",
+      "url": "https://alesund.friskus.com/events/53746076-7139-4c8a-9559-bfe46daa3e9f",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "family"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-53746076-7139-4c8a-9559-bfe46daa3e9f-f4e003a0-2142-4950-8c71-fa003fa30459",
+      "title": "Søndagsskule",
+      "start_at": "2027-02-14T11:00:00",
+      "end_at": "2027-02-14T12:00:00",
+      "is_free": true,
+      "location_name": "Langevåg bedehus",
+      "address": "Geilnesvegen",
+      "city": "Sula",
+      "organizer": "Langevåg søndagsskule",
+      "image_url": "https://ucarecdn.com/e7ff5c08-6fa9-48b3-a5f9-01f6b5b66004/-/crop/3024x826/0,922/-/preview/-/resize/x300/",
+      "url": "https://alesund.friskus.com/events/53746076-7139-4c8a-9559-bfe46daa3e9f",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "family"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-53746076-7139-4c8a-9559-bfe46daa3e9f-700f2f4c-4d96-45eb-8846-f692b460e39b",
+      "title": "Søndagsskule",
+      "start_at": "2027-02-28T11:00:00",
+      "end_at": "2027-02-28T12:00:00",
+      "is_free": true,
+      "location_name": "Langevåg bedehus",
+      "address": "Geilnesvegen",
+      "city": "Sula",
+      "organizer": "Langevåg søndagsskule",
+      "image_url": "https://ucarecdn.com/e7ff5c08-6fa9-48b3-a5f9-01f6b5b66004/-/crop/3024x826/0,922/-/preview/-/resize/x300/",
+      "url": "https://alesund.friskus.com/events/53746076-7139-4c8a-9559-bfe46daa3e9f",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "family"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-53746076-7139-4c8a-9559-bfe46daa3e9f-e0895b40-1132-403e-a518-cdaff091f6ed",
+      "title": "Søndagsskule",
+      "start_at": "2027-03-14T11:00:00",
+      "end_at": "2027-03-14T12:00:00",
+      "is_free": true,
+      "location_name": "Langevåg bedehus",
+      "address": "Geilnesvegen",
+      "city": "Sula",
+      "organizer": "Langevåg søndagsskule",
+      "image_url": "https://ucarecdn.com/e7ff5c08-6fa9-48b3-a5f9-01f6b5b66004/-/crop/3024x826/0,922/-/preview/-/resize/x300/",
+      "url": "https://alesund.friskus.com/events/53746076-7139-4c8a-9559-bfe46daa3e9f",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "family"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-53746076-7139-4c8a-9559-bfe46daa3e9f-cb53b4cc-fc5c-4d26-99ac-e5157e51a381",
+      "title": "Søndagsskule",
+      "start_at": "2027-04-11T11:00:00",
+      "end_at": "2027-04-11T12:00:00",
+      "is_free": true,
+      "location_name": "Langevåg bedehus",
+      "address": "Geilnesvegen",
+      "city": "Sula",
+      "organizer": "Langevåg søndagsskule",
+      "image_url": "https://ucarecdn.com/e7ff5c08-6fa9-48b3-a5f9-01f6b5b66004/-/crop/3024x826/0,922/-/preview/-/resize/x300/",
+      "url": "https://alesund.friskus.com/events/53746076-7139-4c8a-9559-bfe46daa3e9f",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "family"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
+      "source_id": "friskus-53746076-7139-4c8a-9559-bfe46daa3e9f-a2aaf918-a41c-4b8d-908a-3db6e31ddd2a",
+      "title": "Søndagsskule",
+      "start_at": "2027-04-25T11:00:00",
+      "end_at": "2027-04-25T12:00:00",
+      "is_free": true,
+      "location_name": "Langevåg bedehus",
+      "address": "Geilnesvegen",
+      "city": "Sula",
+      "organizer": "Langevåg søndagsskule",
+      "image_url": "https://ucarecdn.com/e7ff5c08-6fa9-48b3-a5f9-01f6b5b66004/-/crop/3024x826/0,922/-/preview/-/resize/x300/",
+      "url": "https://alesund.friskus.com/events/53746076-7139-4c8a-9559-bfe46daa3e9f",
+      "tags": [],
+      "age_groups": [
+        "children",
+        "family"
+      ],
+      "is_recurring": true,
+      "category_ids": [
+        "barn"
+      ]
+    },
+    {
+      "source": "friskus",
       "source_id": "friskus-1c03961d-14cd-4aba-8e71-5c7b0b27e624",
       "title": "Næringslivsfrokost 28. januar 2027 (Kopi)",
       "start_at": "2027-01-28T08:15:00",
@@ -24502,32 +24614,6 @@
       "category_ids": [
         "sport"
       ]
-    },
-    {
-      "source": "friskus",
-      "source_id": "friskus-cb765ce4-6205-4627-95c9-32f0215b1e2c-dbf193b9-56d7-4990-aae9-9adebfae7854",
-      "title": "Formiddagstreff",
-      "start_at": "2026-12-31T11:00:00",
-      "end_at": "2026-12-31T14:00:00",
-      "is_free": false,
-      "location_name": "Vigra",
-      "address": "Postvegen 615, 6040 Vigra",
-      "city": "Giske",
-      "latitude": 62.5819217,
-      "longitude": 6.1254902,
-      "organizer": "Vigra Aktivitets og Frivillighetssentral VAF",
-      "image_url": "https://ucarecdn.com/1a2a6ea2-a5a0-4192-a3a5-7df8680151dc/-/scale_crop/1100x300/smart/-/resize/x300/-/setfill/6E37CB/-/crop/1100x300/center/",
-      "url": "https://alesund.friskus.com/events/cb765ce4-6205-4627-95c9-32f0215b1e2c",
-      "tags": [],
-      "age_groups": [
-        "children",
-        "teenager",
-        "family",
-        "senior",
-        "pensioner"
-      ],
-      "is_recurring": true,
-      "category_ids": []
     },
     {
       "source": "friskus",
@@ -26848,27 +26934,6 @@
     },
     {
       "source": "tikkio",
-      "source_id": "tikkio-20fbba74ef06541a3f36e0aaf6a3fd5e",
-      "title": "Myokard medlemsskap 2026/2027",
-      "description": "<p>Myokard er linjeforeningen for helsevitenskap ved NTNU Ålesund -her får du både faglig påfyll og sosiale høydepunkter gjennom skoleåret! Bli medlem  i dag og få tilgang til spennende arrangementer, nye venner og unike muligheter til å vokse både faglig og sosialt. Ikke gå glipp av sjansen til å bli en del av fellesskapet -meld deg inn nå!</p>",
-      "start_at": "2026-09-19T09:00:00",
-      "end_at": "2026-12-31T12:00:00",
-      "is_free": false,
-      "price_text": "NOK 199.00",
-      "location_name": "NTNU Ålesund",
-      "city": "Ålesund",
-      "latitude": 62.4721365,
-      "longitude": 6.2355224,
-      "organizer": "Myokard",
-      "image_url": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_d6c463aba2cf0195fadf0bebe64bfe7c.JPEG?class=w768",
-      "url": "https://tikkio.com/events/66430-myokard-medlemsskap-20262027",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "tikkio",
       "source_id": "tikkio-4ad60aece5603f1e3e064bc28ed8732a",
       "title": "Årskort 01.01.27 - 31.12.27",
       "description": "<p>Borgund Dyreklubb er en kommunal aktivitets- og besøksgård i Ålesund og på gården bor det hester og ponnier, griser, kaniner, marsvin,  chinchilla,  høner, kalkuner, vaktler,  fugler og katten Figaro. Dyreklubben ligger sentralt mellom Moa og Ålesund sentrum. Flotte opplevelser for små og store venter på gården - en plass for alle som elsker dyr og natur.</p><p>Kom og hils på dyrene som tasser rundt på tunet, bruk litt tid og slapp av med utsikt over fjord og fjell, ha med niste og kos deg på terrassen eller gapahuk på ridebane, fin en bok på gårdsbibliotek, eller kjøp deg en deilig is, kake og kaffe i kiosken (åpent på helg i sommersesongen/avhengig av vær).</p><p>For de minste har vi lekeområde med hytte og traktor, utebibliotek og tegnebord i ponnistallen. Vi tilbyr spennende aktiviteter og arrangement for hele familien.  Åpen gård hver dag kl. 12-18.</p><p>Med årskort har du gratis inngang hele året i åpningstider (kl. 12-18), inkl. inngang eller rabattert pris til utvalgte arrangement (årskort på tikkio må vises fram) og rabattert pris på barneridning.</p><p>Ingen refusjon eller bytting av årskort ved feilbestilling. Årskort er digitalt og QR-koden fra tikkio vises fram til vakt på gården i tilfelle billettkontroll.</p>",
@@ -28399,84 +28464,6 @@
     },
     {
       "source": "bypatrioten",
-      "source_id": "bypatrioten-22059-2026-12-31",
-      "title": "Åpen barnehage",
-      "start_at": "2026-12-31T09:00:00",
-      "end_at": "2026-12-31T15:00:00",
-      "location_name": "Steinbua",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/apen-barnehage/?occurrence=2026-12-31",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-35112-2026-12-31",
-      "title": "Aalesunds Museum er åpent hver dag, hele året!",
-      "start_at": "2026-12-31T10:00:00",
-      "end_at": "2026-12-31T16:00:00",
-      "location_name": "Aalesunds Museum",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/aalesunds-museum-er-apent-hver-dag-hele-aret/?occurrence=2026-12-31",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-43013-2026-12-31",
-      "title": "Valeria Duca «Home» – Kunstutstilling på Forum",
-      "start_at": "2026-12-31T00:00:00",
-      "end_at": "2026-12-31T17:00:00",
-      "location_name": "Forum Ålesund",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/valeria-duca-home-kunstutstilling-pa-forum/?occurrence=2026-12-31",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kultur"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-30716-2026-12-31",
-      "title": "Åpen gård – Borgund Dyreklubb",
-      "start_at": "2026-12-31T12:00:00",
-      "end_at": "2026-12-31T18:00:00",
-      "location_name": "Borgund Dyreklubb",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/apen-gard-borgund-dyreklubb-2/?occurrence=2026-12-31",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "barn"
-      ]
-    },
-    {
-      "source": "bypatrioten",
-      "source_id": "bypatrioten-44692-2026-12-31",
-      "title": "Dykkernissen til Atlanterhavsparken",
-      "start_at": "2026-12-31T13:00:00",
-      "end_at": "2026-12-31T13:30:00",
-      "location_name": "Atlanterhavsparken Akvarium og Vitensenter",
-      "city": "Ålesund",
-      "url": "https://bypatrioten.com/event/dykkernissen-til-atlanterhavsparken/?occurrence=2026-12-31",
-      "tags": [],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": []
-    },
-    {
-      "source": "bypatrioten",
       "source_id": "bypatrioten-24475-2026-12-31",
       "title": "Quiz hos O’Connor’s",
       "start_at": "2026-12-31T20:00:00",
@@ -28642,219 +28629,6 @@
       "age_groups": [],
       "is_recurring": false,
       "category_ids": []
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-34d72e75-56eb-490c-ad94-49d08b41ecf7",
-      "title": "ViQueens",
-      "start_at": "2026-12-31T10:00:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/726fb973cb8248bf9fd2eab05f0fe9b6.jpg?w=1440&version=913B7424B7F23AC23999EA870E74EB3C",
-      "url": "https://www.odeonkino.no/film/viqueens/",
-      "tags": [
-        "familiefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-e2f6abc9-db09-4dbd-8c24-61213f7d0a93",
-      "title": "Bukkene Bruse drar til syden",
-      "start_at": "2026-12-31T10:00:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e3e34d6fc431450cb0a78720334e2feb.jpg?w=1440&version=823C642EB4F7247B9CC7F76B63BE509A",
-      "url": "https://www.odeonkino.no/film/bukkene-bruse-drar-til-syden/",
-      "tags": [
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-c6cf72b7-89d6-41b4-8dd9-9693d479de60",
-      "title": "Hexe: det magiske riket",
-      "start_at": "2026-12-31T10:10:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/b86f0e379cb14d4c8bf5b1ee8ded36b4.jpg?w=1440&version=3F6DE4BC51E1ABF2044B1889C6BEF005",
-      "url": "https://www.odeonkino.no/film/hexe-det-magiske-riket/",
-      "tags": [
-        "luxe",
-        "animasjon",
-        "familiefilm",
-        "eventyr",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-3ed52ae3-70a9-4b2b-9a9a-a9315412b62f",
-      "title": "Bukkene Bruse drar til syden",
-      "start_at": "2026-12-31T11:00:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e3e34d6fc431450cb0a78720334e2feb.jpg?w=1440&version=823C642EB4F7247B9CC7F76B63BE509A",
-      "url": "https://www.odeonkino.no/film/bukkene-bruse-drar-til-syden/",
-      "tags": [
-        "luxe",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-322a3b28-619d-4b60-9cf5-789a3f3dd643",
-      "title": "Dune: Part Three",
-      "description": "Alt har ledet til dette øyeblikket.",
-      "start_at": "2026-12-31T11:30:00",
-      "location_name": "ODEON Ålesund – Sal 1 - iSense",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/615eacf16c624213a204af3217bc548d.jpg?w=1440&version=394AC4DF02E5F1C3A4ED4DD8CB3498BE",
-      "url": "https://www.odeonkino.no/film/dune-part-three/",
-      "tags": [
-        "isense",
-        "sci-fi",
-        "drama",
-        "action"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-65015a0c-6503-4c10-8987-1502dcf90ab7",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "start_at": "2026-12-31T11:45:00",
-      "location_name": "ODEON Ålesund – Sal 5 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0df57bbf4f924c35b27a4f2fbcbebdb1.jpg?w=1440&version=737F6BEAC51523F9F88D8DFB9326B338",
-      "url": "https://www.odeonkino.no/film/the-hunger-games-sunrise-on-the-reaping/",
-      "tags": [
-        "luxe",
-        "action",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-c2555dbe-38cf-48b7-9c74-1c45db92aa57",
-      "title": "Avengers: Doomsday",
-      "start_at": "2026-12-31T12:00:00",
-      "location_name": "ODEON Ålesund – Sal 4",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/1e0670b785344f2c971521be1c705a83.jpg?w=1440&version=79C71A4F41C8165722814874DD184A17",
-      "url": "https://www.odeonkino.no/film/avengers-doomsday/",
-      "tags": [
-        "superheltfilm",
-        "action",
-        "eventyr",
-        "sci-fi"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-69b168ee-986b-41f1-9c72-6efe6d5ebff9",
-      "title": "Jumanji: Open World",
-      "start_at": "2026-12-31T12:30:00",
-      "location_name": "ODEON Ålesund – Sal 3",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/0972cb2d2bac45a69f352186ba48517e.jpg?w=1440&version=4CED0E64BBB44C8CFC92830A0334A209",
-      "url": "https://www.odeonkino.no/film/jumanji-open-world/",
-      "tags": [
-        "action",
-        "eventyr",
-        "komedie"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-f0dd1e66-2555-48f4-a5f3-9c6663184e22",
-      "title": "Angry Birds 3",
-      "start_at": "2026-12-31T12:45:00",
-      "location_name": "ODEON Ålesund – Sal 6 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/43e99abf94a24825a59765991376b505.jpg?w=1440&version=26339A7ADF983AAFD10CF8C5F05700C1",
-      "url": "https://www.odeonkino.no/film/angry-birds-3/",
-      "tags": [
-        "luxe",
-        "animasjon",
-        "familiefilm"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
-    },
-    {
-      "source": "odeon",
-      "source_id": "odeon-48bf6e93-01d3-47d8-ba98-cab85ad28df8",
-      "title": "Bukkene Bruse drar til syden",
-      "start_at": "2026-12-31T13:00:00",
-      "location_name": "ODEON Ålesund – Sal 2 LUXE",
-      "city": "Ålesund",
-      "image_url": "https://iaal-odeon-proxy.larsolehjelkrem.workers.dev/cf/images/ncg-images/e3e34d6fc431450cb0a78720334e2feb.jpg?w=1440&version=823C642EB4F7247B9CC7F76B63BE509A",
-      "url": "https://www.odeonkino.no/film/bukkene-bruse-drar-til-syden/",
-      "tags": [
-        "luxe",
-        "barnefilm",
-        "animasjon"
-      ],
-      "age_groups": [],
-      "is_recurring": false,
-      "category_ids": [
-        "kino"
-      ],
-      "end_at": null
     },
     {
       "source": "odeon",
